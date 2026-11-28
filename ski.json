@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T15:39:01+01:00",
+  "updated": "2026-11-28T22:38:01+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
@@ -215,10 +215,10 @@
       }
     ],
     "naechstes": {
-      "datum": "2026-11-28",
+      "datum": "2026-11-29",
       "ort": "Copper Mountain",
       "land": "USA",
-      "disziplin": "Super-G",
+      "disziplin": "Riesenslalom",
       "wettbewerb": "Weltcup"
     },
     "gesamt": [
@@ -244,6 +244,51 @@
   },
   "damen": {
     "rennen": [
+      {
+        "datum": "2026-11-28",
+        "ort": "Killington",
+        "land": "USA",
+        "disziplin": "Riesenslalom",
+        "wettbewerb": "Weltcup",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Alice Robinson",
+            "nation": "NZL",
+            "zeit": "2:03,02"
+          },
+          {
+            "rang": 2,
+            "name": "Mikaela Shiffrin",
+            "nation": "USA",
+            "rueckstand": "+0,11"
+          },
+          {
+            "rang": 3,
+            "name": "Paula Moltzan",
+            "nation": "USA",
+            "rueckstand": "+0,54"
+          },
+          {
+            "rang": 4,
+            "name": "Zrinka Ljutić",
+            "nation": "CRO",
+            "rueckstand": "+0,67"
+          },
+          {
+            "rang": 5,
+            "name": "Camille Rast",
+            "nation": "SUI",
+            "rueckstand": "+0,91"
+          },
+          {
+            "rang": 6,
+            "name": "Jana Fritz",
+            "nation": "GER"
+          }
+        ],
+        "url": "https://skiracing.com/alice-robinson-edges-shiffrin-by-0-11-in-killington-giant-slalom/"
+      },
       {
         "datum": "2026-11-21",
         "ort": "Gurgl",
@@ -379,97 +424,21 @@
           }
         ],
         "url": "https://hurbra.se/resultat-levi-slalom-14-november-2026/"
-      },
-      {
-        "datum": "2026-10-24",
-        "ort": "Sölden",
-        "land": "AUT",
-        "disziplin": "Riesenslalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Paula Moltzan",
-            "nation": "USA",
-            "zeit": "2:14,82"
-          },
-          {
-            "rang": 2,
-            "name": "Lara Colturi",
-            "nation": "ALB",
-            "rueckstand": "+0,01"
-          },
-          {
-            "rang": 3,
-            "name": "Emma Aicher",
-            "nation": "GER",
-            "rueckstand": "+0,52"
-          },
-          {
-            "rang": 4,
-            "name": "Sara Hector",
-            "nation": "SWE",
-            "rueckstand": "+0,63"
-          },
-          {
-            "rang": 5,
-            "name": "Asja Zenere",
-            "nation": "ITA",
-            "rueckstand": "+0,72"
-          },
-          {
-            "rang": 6,
-            "name": "Camille Rast",
-            "nation": "SUI",
-            "rueckstand": "+0,81"
-          },
-          {
-            "rang": 7,
-            "name": "Mikaela Shiffrin",
-            "nation": "USA",
-            "rueckstand": "+0,83"
-          },
-          {
-            "rang": 8,
-            "name": "Alice Robinson",
-            "nation": "NZL",
-            "rueckstand": "+1,01"
-          },
-          {
-            "rang": 9,
-            "name": "Franziska Gritsch",
-            "nation": "AUT",
-            "rueckstand": "+1,12"
-          },
-          {
-            "rang": 9,
-            "name": "Maryna Gasienica-Daniel",
-            "nation": "POL",
-            "rueckstand": "+1,12"
-          }
-        ],
-        "url": "https://www.plattformj.ch/artikel/247889/"
       }
     ],
     "naechstes": {
-      "datum": "2026-11-28",
+      "datum": "2026-11-29",
+      "uhrzeit": "16:30",
       "ort": "Killington",
       "land": "USA",
-      "disziplin": "Riesenslalom",
+      "disziplin": "Slalom",
       "wettbewerb": "Weltcup"
     },
     "gesamt": [
       {
         "rang": 1,
         "name": "Lara Colturi",
-        "nation": "ALB",
-        "punkte": 260
-      },
-      {
-        "rang": 2,
-        "name": "Emma Aicher",
-        "nation": "GER",
-        "punkte": 192
+        "nation": "ALB"
       }
     ]
   }
