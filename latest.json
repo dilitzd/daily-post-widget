@@ -1,85 +1,37 @@
 {
- "issue": 54,
- "date": "Samstag, 28. November 2026",
- "updated": "2026-11-28T05:51:35Z",
+ "issue": 55,
+ "date": "Sonntag, 29. November 2026",
+ "updated": "2026-11-29T05:51:25Z",
  "items": [
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · DETRAZIONE",
-   "title": "Corte Ue: detrazione IVA solo con fattura ricevuta entro fine anno",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/iva-anticipare-fatture-fine-anno-AJJPs5UC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "FÖRDERUNG · ITALIEN",
-   "title": "Transizione 5.0: Über neun Milliarden Euro Investitionen, Bozen unter den Spitzenprovinzen",
-   "url": "https://en.ilsole24ore.com/art/transition-50-five-months-investments-13-billion-veneto-AJL7PFVC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "DICHIARAZIONI · CPB",
-   "title": "Ravvedimento speciale 2020-2023 per chi rinnova il concordato: codici e rate",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/dichiarazioni/ravvedimento-cpb-2026-2027-codici-tributo-rate-e-versamenti-per-gli-anni-2020-2023/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "MANOVRA 2027 · LOCAZIONI",
-   "title": "Cedolare secca per i negozi e canone concordato al 5%",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-sul-reddito/ddl-bilancio-2027-le-proposte-sulla-cedolare-per-negozi-e-abitazioni/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · ORARIO",
-   "title": "Corte Ue: il viaggio in trasferta può essere orario di lavoro",
-   "url": "https://www.ecnews.it/lavoro/rapporto-di-lavoro/gestione-del-rapporto/trasferte-e-orario-di-lavoro-la-corte-ue-amplia-la-tutela-anche-per-chi-ha-una-sede-fissa/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "TRIBUTI LOCALI · IMU",
-   "title": "Fotovoltaico in autoconsumo sul capannone: niente IMU autonoma",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/l-impianto-fotovoltaico-autoconsumo-capannone-non-paga-un-imu-autonoma-AJaE2QSC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ADEMPIMENTI · LOCAZIONI BREVI",
-   "title": "Locazioni brevi e turistiche: nuovo modulo standard di inizio attività",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133673_nuovo_modulo_standardizzato_comunicazione_di_inizio_attivita_per.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "BONUS EDILIZI · CONDOMINIO",
-   "title": "Spese accollate a un condomino: detrazione al 50% sulla sua quota",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/al-condomino-che-paga-tutti-detrazione-bonus-50percento-quota-accollata-AJHcM4UC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "BILANCIO · IMPRESE MINORI",
-   "title": "Bilanci di micro e piccole imprese: semplificare senza omettere",
-   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/bilanci-delle-imprese-minori-la-semplificazione-va-governata/"
-  },
   {
    "block": "Wirtschaftsnews",
    "kicker": "STEUERN · ITALIEN",
-   "title": "Pauschalregelung: Meloni verteidigt höhere Umsatzgrenze von 100.000 Euro",
-   "url": "https://en.ilsole24ore.com/art/flat-tax-of-100000-euros-meloni-on-the-offensive-the-left-confuses-turnover-with-salary-AJamrgGC"
+   "title": "Steuervorauszahlungen 2026: Am Montag ist die zweite Rate fällig",
+   "url": "https://en.ilsole24ore.com/art/deposits-those-who-pay-by-monday-surcharges-those-entering-into-an-arrangement-for-the-first-time-AJ1HOkUC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Fincantieri und Leonardo erhalten 500-Millionen-Auftrag der Marine",
-   "url": "https://en.ilsole24ore.com/art/fincantieri-secures-a-500-million-contract-with-the-navy-AJ1f2XUC"
+   "kicker": "FINANZPOLITIK · DEUTSCHLAND",
+   "title": "Bundestag beschließt Haushalt 2027 mit 556 Milliarden Euro Ausgaben",
+   "url": "https://www.wiwo.de/politik/deutschland/bundeshaushalt-2027-bundestag-beschliesst-haushalt/100273119.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "RÜSTUNG · DEUTSCHLAND",
-   "title": "Rheinmetall senkt Umsatzziel für 2030 auf 33 bis 37 Milliarden Euro",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/rheinmetall-umsatzziel-fuer-2030-sinkt-auf-33-bis-37-milliarden-euro/100273257.html"
+   "kicker": "JUSTIZ · ÖSTERREICH",
+   "title": "Benko muss nach weiterem Urteil drei Jahre in Haft",
+   "url": "https://www.handelsblatt.com/unternehmen/management/signa-drei-jahre-haft-fuer-benko-nach-weiterem-urteil/100273347.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "GELDPOLITIK · EU",
-   "title": "Pablo Hernández de Cos soll Lagarde an der EZB-Spitze folgen",
-   "url": "https://www.wiwo.de/politik/konjunktur/ezb-spanier-hernandez-de-cos-soll-ezb-chef-werden/100273039.html"
+   "kicker": "ARBEIT · ITALIEN",
+   "title": "EssilorLuxottica: Fast jeder zweite Mitarbeiter wird Aktionär",
+   "url": "https://en.ilsole24ore.com/art/essilux-employee-invests-in-the-group-and-becomes-a-shareholder-AJOv3TTC"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "LEBENSMITTEL · ITALIEN",
+   "title": "Princes verdoppelt Tomatenverarbeitung im apulischen Werk Foggia",
+   "url": "https://en.ilsole24ore.com/art/princes-industrial-tomato-processing-doubles-the-volume-processed-in-puglia-AJhVIsTC"
   }
  ]
 }
