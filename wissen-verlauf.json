@@ -968,5 +968,50 @@
     "datum": "2026-11-28",
     "typ": "bau",
     "wert": "Centre Georges-Pompidou"
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "artikel",
+    "wert": "https://www.scinexx.de/news/archaeologie/echsen-kaengurus-co-das-assen-steinzeitmenschen-in-australien-vor-rund-45-000-jahren/"
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "ort",
+    "wert": "Matterhorn"
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Laut UNFPA lebten 2025 weltweit rund 8,23 Milliarden Menschen."
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Südtirol zählte 2025 rund 38,2 Millionen Nächtigungen, 3,1 Prozent mehr als im Vorjahr."
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "fakt",
+    "wert": "Klima: Der Oktober 2026 war mit 15,35 °C global der wärmste Oktober seit Messbeginn."
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "wiki",
+    "wert": "Turandot (Puccini)"
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "bild",
+    "wert": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/1280px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg"
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "bildkat",
+    "wert": "Natur"
+  },
+  {
+    "datum": "2026-11-29",
+    "typ": "bau",
+    "wert": "Petronas Towers"
   }
 ]

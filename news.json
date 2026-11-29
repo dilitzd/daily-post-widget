@@ -1,397 +1,389 @@
 {
-  "updated": "2026-11-28T18:51:56+01:00",
+  "updated": "2026-11-29T03:57:49+01:00",
   "zitat": {
-    "text": "Am Tage, da ich meinen Pass verlor, entdeckte ich mit achtundfünfzig Jahren, dass man mit seiner Heimat mehr verliert als einen Fleck umgrenzter Erde.",
-    "original": "",
-    "person": "Stefan Zweig",
-    "info": "Schriftsteller, 1881–1942",
-    "quelle": "Erinnerungen",
-    "url": "https://de.wikiquote.org/wiki/Heimat",
-    "datum": "2026-11-28"
+    "text": "Es dauert lange, bis Menschen den Unterschied zwischen Talent und Genie lernen, besonders ehrgeizige junge Männer und Frauen.",
+    "original": "It takes people a long time to learn the difference between talent and genius, especially ambitious young men and women.",
+    "person": "Louisa May Alcott",
+    "info": "US-amerikanische Schriftstellerin, 1832–1888",
+    "quelle": "Little Women (1868), Kapitel 22",
+    "url": "https://en.wikiquote.org/wiki/Louisa_May_Alcott",
+    "datum": "2026-11-29"
   },
   "artikel": {
-    "norm": "Art. 67 DPR 917/1986",
-    "gesetz": "Testo unico delle imposte sui redditi (TUIR, DPR 22 dicembre 1986, n. 917)",
-    "titel": "Redditi diversi",
-    "auszug": "1. Sono redditi diversi […]: […] b) al di fuori delle ipotesi di cui alla lettera b-bis), le plusvalenze realizzate mediante cessione a titolo oneroso di beni immobili acquistati o costruiti da non più di cinque anni […]",
-    "erklaerung": "Gewinne aus dem Verkauf privater Immobilien binnen fünf Jahren nach Erwerb oder Bau sind sonstige Einkünfte (redditi diversi). Ausgenommen sind ererbte Immobilien und überwiegend als Hauptwohnung (abitazione principale) genutzte Einheiten; Bauland ist stets erfasst, bei Schenkung zählt der Erwerb des Schenkers.",
-    "url": "https://www.brocardi.it/testo-unico-imposte-redditi/titolo-i/capo-vii/art67.html",
-    "stand": "2026-09-26",
-    "datum": "2026-11-28"
+    "norm": "Art. 19 DPR 602/1973",
+    "gesetz": "DPR 29 settembre 1973, n. 602 – Disposizioni sulla riscossione delle imposte sul reddito",
+    "titel": "Dilazione del pagamento",
+    "auszug": "Su semplice richiesta del contribuente che dichiara di versare in temporanea situazione di obiettiva difficoltà economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte […] di importo inferiore o pari a 120.000 euro […]",
+    "erklaerung": "Bei vorübergehenden Zahlungsschwierigkeiten gewährt die Agenzia delle entrate-Riscossione auf bloßen Antrag Ratenzahlung (rateazione) für Beträge bis 120.000 Euro: 84 Monatsraten bei Anträgen 2025–2026, 96 bei 2027–2028 (Fassung D.Lgs. 110/2024). Ab 1.1.2027 greift der Testo unico versamenti e riscossione.",
+    "url": "https://www.brocardi.it/disposizioni-riscossione-imposte-redditi/titolo-i/capo-ii/art19.html",
+    "stand": "2026-05-23",
+    "datum": "2026-11-29"
   },
   "wissen": {
-    "quelle": "wissenschaft.de",
-    "titel": "Erderwärmung könnte Blitzeinschläge verdoppeln",
-    "zusammenfassung": "Pro Grad Erwärmung nehmen Blitze, die den Boden treffen, heute um etwa zwölf Prozent zu, bis 2100 womöglich um dreißig. In kälteren Regionen könnte es bis zu siebenmal mehr Einschläge geben.",
-    "url": "https://wissenschaft.de/artikel/klimawandel-koennte-blitzeinschlaege-verdoppeln",
-    "datum": "2026-11-26"
+    "quelle": "scinexx",
+    "titel": "Was Steinzeitmenschen in Australien aßen",
+    "zusammenfassung": "Knochenfunde aus zwei australischen Höhlen zeigen: Vor rund 45.000 Jahren aßen Menschen vor allem kleine Wallabys, Echsen und Schlangen. Erst mit zunehmender Trockenheit wurden große Kängurus häufiger gejagt.",
+    "url": "https://www.scinexx.de/news/archaeologie/echsen-kaengurus-co-das-assen-steinzeitmenschen-in-australien-vor-rund-45-000-jahren/",
+    "datum": "2026-11-25"
   },
   "ort": {
-    "name": "Sossusvlei",
-    "land": "Namibia",
-    "lat": -24.733,
-    "lon": 15.283,
+    "name": "Matterhorn",
+    "land": "Schweiz/Italien",
+    "lat": 45.97638889,
+    "lon": 7.65861111,
     "zoom": 9,
-    "beschreibung": "Salz-Ton-Pfanne in der Namib, umgeben von orangeroten Dünen mit über 380 Metern Höhe; im benachbarten Deadvlei stehen abgestorbene Bäume.",
-    "url": "https://de.wikipedia.org/wiki/Sossusvlei",
-    "datum": "2026-11-28"
+    "beschreibung": "Der 4478 Meter hohe Felsgipfel zwischen Zermatt und Breuil-Cervinia gilt als Wahrzeichen der Schweiz; 1865 gelang Edward Whymper die Erstbesteigung.",
+    "url": "https://de.wikipedia.org/wiki/Matterhorn",
+    "datum": "2026-11-29"
   },
   "fakten": [
     {
       "thema": "Bevölkerung",
-      "text": "ISTAT erwartet für Italien bis 2050 einen Rückgang von 58,9 Millionen (2025) auf 55,0 Millionen Einwohner.",
-      "quelle": "ISTAT",
-      "url": "https://www.istat.it/wp-content/uploads/2026/08/Previsioni-popolazione-residente-famiglie-forze-lavoro.pdf"
+      "text": "Laut UNFPA lebten 2025 weltweit rund 8,23 Milliarden Menschen.",
+      "quelle": "UNFPA",
+      "url": "https://www.unfpa.org/data/world-population/WORLD"
     },
     {
       "thema": "Wirtschaft",
-      "text": "Österreichs Inflationsrate lag im Oktober 2026 laut Schnellschätzung bei 3,6 Prozent.",
-      "quelle": "Statistik Austria",
-      "url": "https://www.statistik.at/fileadmin/announcement/2026/11/20261104VPIFlashEstimateOktober2026.pdf"
+      "text": "Südtirol zählte 2025 rund 38,2 Millionen Nächtigungen, 3,1 Prozent mehr als im Vorjahr.",
+      "quelle": "ASTAT",
+      "url": "https://astat.provinz.bz.it/de/publikationen/entwicklung-im-tourismus-2025"
     },
     {
       "thema": "Klima",
-      "text": "Laut WMO-Bericht 2026 haben 136 Länder (70 Prozent) Frühwarnsysteme für mehrere Naturgefahren.",
-      "quelle": "WMO",
-      "url": "https://wmo.int/news/media-centre/early-warning-protection-expands-worldwide"
+      "text": "Der Oktober 2026 war mit 15,35 °C global der wärmste Oktober seit Messbeginn.",
+      "quelle": "Copernicus C3S",
+      "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc"
     }
   ],
   "wiki": {
-    "titel": "Photosynthese",
-    "zusammenfassung": "Pflanzen, Algen und manche Bakterien nutzen Lichtenergie, um aus Kohlendioxid und Wasser energiereiche Stoffe aufzubauen. Dabei entsteht fast der gesamte Sauerstoff der Atmosphäre. Jan Ingenhousz wies 1779 nach, dass Blätter im Licht Sauerstoff abgeben.",
-    "url": "https://de.wikipedia.org/wiki/Photosynthese",
-    "datum": "2026-11-28"
+    "titel": "Turandot (Puccini)",
+    "zusammenfassung": "Puccinis letzte Oper beruht auf Carlo Gozzis Märchenspiel von 1762. Der Komponist starb am 29. November 1924 vor der Vollendung; Franco Alfano ergänzte das Finale, Toscanini dirigierte 1926 die Uraufführung an der Mailänder Scala.",
+    "url": "https://de.wikipedia.org/wiki/Turandot_(Puccini)",
+    "datum": "2026-11-29"
   },
   "bild": {
-    "kurz": "Lower Manhattan",
-    "titel": "Skyline von Lower Manhattan aus Jersey City",
-    "beschreibung": "Das aus vier Aufnahmen zusammengesetzte Panorama zeigt die Skyline von Lower Manhattan, gesehen von Exchange Place in Jersey City.",
-    "kategorie": "Menschen",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg/1280px-Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg",
-    "fotograf": "King of Hearts",
-    "lizenz": "CC BY-SA 3.0",
-    "datum": "2026-11-28"
+    "kurz": "Pappeln Marokko",
+    "titel": "Schwarz-Pappeln im Abendlicht bei Taza",
+    "beschreibung": "Herbstlich leuchtende Schwarz-Pappeln stehen bei Sonnenuntergang in der Karstsenke Daya Chiker, während Schafe ihrem Hirten heimwärts folgen.",
+    "kategorie": "Natur",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/1280px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
+    "fotograf": "Timothy A. Gonsalves",
+    "lizenz": "CC BY-SA 4.0",
+    "datum": "2026-11-29"
   },
   "bau": {
-    "name": "Centre Pompidou",
-    "kurz": "Centre Pompidou",
-    "ort": "Paris, Frankreich",
-    "architekt": "Renzo Piano, Richard Rogers, Gianfranco Franchini",
-    "jahr": "1977",
-    "stil": "High-Tech-Architektur",
-    "beschreibung": "Das Kulturzentrum trägt Tragwerk, Rohre und Rolltreppen außen, farbig nach Funktion codiert, und gewinnt so stützenfreie Innenräume.",
-    "url": "https://de.wikipedia.org/wiki/Centre_Georges-Pompidou",
-    "datum": "2026-11-28",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Paris_Esplanade_Beaubourg_2014.jpg/1280px-Paris_Esplanade_Beaubourg_2014.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Paris_Esplanade_Beaubourg_2014.jpg",
-    "fotograf": "JLPC",
-    "lizenz": "CC BY-SA 3.0"
+    "name": "Petronas Towers",
+    "kurz": "Petronas Towers",
+    "ort": "Kuala Lumpur, Malaysia",
+    "architekt": "César Pelli",
+    "jahr": "1998",
+    "stil": "Moderne mit islamischen Motiven",
+    "beschreibung": "Die 452 Meter hohen Zwillingstürme mit achteckigem Sterngrundriss galten bis 2004 als höchste Gebäude der Welt und sind per Skybridge verbunden.",
+    "url": "https://de.wikipedia.org/wiki/Petronas_Towers",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/The_Twins_SE_Asia_2019_%2849171985716%29_%284to3-1%29.jpg/1280px-The_Twins_SE_Asia_2019_%2849171985716%29_%284to3-1%29.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_(49171985716)_(4to3-1).jpg",
+    "fotograf": "James Kerwin",
+    "lizenz": "CC BY 2.0",
+    "datum": "2026-11-29"
   },
   "themen": {
     "politik": {
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Attacco in Libia, Zelensky si scusa con Meloni",
-          "satz": "Il presidente ucraino ammette che i partner europei non erano stati avvisati dell'operazione a Bengasi.",
-          "text": "Kiev ha colpito due navi da guerra russe nel porto di Bengasi senza coordinarsi con gli alleati, irritando Roma. Dopo la telefonata di scuse Meloni chiede però garanzie Ue sul nuovo prestito da 45 miliardi per l'Ucraina. L'episodio potrebbe ritardare il rinnovo degli aiuti italiani per il 2027.",
+          "titel": "Crosetto: nessun Paese europeo può difendersi da solo",
+          "satz": "A Verdun il ministro della Difesa ha chiesto di unire capacità, tecnologie e investimenti oltre i confini Ue.",
+          "text": "Il ministro della Difesa Guido Crosetto è intervenuto a Verdun a un dibattito del think tank francese Les Gracques. Secondo lui nemmeno i grandi Stati europei possono affrontare da soli le minacce attuali. Per questo chiede una difesa di dimensione continentale, con capacità e investimenti condivisi per raggiungere una massa critica.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/libya-attack-zelenskyy-corrects-himself-and-meloni-apologises-AJ7KdfVC",
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_28.11.2026_12.43_232",
           "datum": "2026-11-28"
         },
         {
-          "titel": "Hormuz, l'Iran colpisce due volte le stesse navi",
-          "satz": "Secondo il Financial Times almeno sei navi sono state attaccate due volte negli ultimi due mesi.",
-          "text": "Teheran inasprisce la tattica per scoraggiare il transito nello Stretto di Hormuz, snodo chiave del petrolio mondiale. Ottobre e novembre registrano il maggior numero di attacchi dall'inizio dei raid di Usa e Israele a febbraio. A Gaza, intanto, Medici Senza Frontiere denuncia un raid israeliano contro una sua clinica.",
+          "titel": "Gaza, raid israeliano su una clinica di Msf",
+          "satz": "L'esercito afferma di aver ucciso due membri di Hamas impiegati come guardie nella struttura di Gaza City.",
+          "text": "Le forze israeliane hanno colpito una clinica di Medici senza frontiere a Gaza City. L'Idf sostiene di aver eliminato due operativi di Hamas che lavoravano come guardie e nega di aver preso di mira strutture sanitarie. Msf si dice sconvolta e parla di un attacco diretto, un nuovo caso che alimenta le tensioni sulla protezione dei civili.",
           "quelle": "Il Sole 24 Ore",
           "url": "https://en.ilsole24ore.com/art/iran-strikes-the-same-ships-twice-to-deter-transit-through-the-strait-of-hormuz-AJ5fccVC",
           "datum": "2026-11-28"
         },
         {
-          "titel": "Spagna al voto: futuro di Sánchez in bilico",
-          "satz": "La presidente del PSOE Cristina Narbona ammette errori di valutazione del governo nella crisi di Ceuta.",
-          "text": "Domenica gli spagnoli votano e il risultato deciderà se finisce la lunga stagione di Pedro Sánchez. Narbona accusa PP e Vox di sfruttare la crisi migratoria di Ceuta per dividere il Paese. Sul caro casa propone che lo Stato acquisti abitazioni esistenti e sovvenzioni gli affitti.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/spain-psoe-presidential-vote-on-ceuta-we-got-it-wrong-AJf2ofVC",
+          "titel": "Ukraine meldet Schlag gegen russische Drohneneinheit",
+          "satz": "Laut Kiew könnten in Berdjansk mehr als 30 Soldaten der Elite-Einheit Rubikon getötet worden sein.",
+          "text": "Die Ukraine hat nach eigenen Angaben in der besetzten Stadt Berdjansk eine Stellung der russischen Drohneneinheit Rubikon angegriffen. Zerstört worden seien ein Ausbildungslager, eine Unterkunft und ein Drohnenlager; die Opferzahlen sind nicht unabhängig bestätigt. Russische Angriffe auf Kiew töteten zugleich eine Frau.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html",
           "datum": "2026-11-28"
         },
         {
-          "titel": "Schweiz stimmt über lockerere Waffenexporte ab",
-          "satz": "36 westliche Partnerstaaten sollen Kriegsmaterial auch dann kaufen dürfen, wenn sie in Konflikte verwickelt sind.",
-          "text": "Am Sonntag entscheiden die Schweizer über eine vom Parlament beschlossene Lockerung der Exportregeln für Rüstungsgüter. Befürworter verweisen auf die Sicherheitslage seit Russlands Angriff, Linke und Grüne fürchten um die Neutralität. Lieferungen an die Ukraine blieben ausgeschlossen; Umfragen deuten auf ein knappes Ergebnis.",
-          "quelle": "ORF",
-          "url": "https://orf.at/stories/3449531",
+          "titel": "Drohnen über britischem US-Stützpunkt abgewehrt",
+          "satz": "Die Fluggeräte über RAF Lakenheath wurden laut Medienberichten nicht sichergestellt, ein Iran-Bezug wird vermutet.",
+          "text": "Das US-Militär hat laut Washington Post Mitte November Drohnen am Stützpunkt RAF Lakenheath in England abgewehrt. Weil die Drohnen nicht geborgen wurden, ist unklar, ob sie Waffen oder Spionagetechnik trugen. Auf der Basis sind rund 7.000 Soldaten stationiert; bereits im September gab es Terrorverdacht an einem anderen Stützpunkt.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/luftwaffenstuetzpunkt-usa-wehrten-offenbar-drohnen-an-britischer-militaerbasis-ab/100273458.html",
           "datum": "2026-11-28"
         }
       ],
-      "hinweis": "Spiegel, NZZ, SZ, Economist und www.ilsole24ore.com im Abendlauf nicht getestet. Il-Sole-Rubrikseite mondo verlangte Freigabe; Il-Sole-Artikel über Suche (en.ilsole24ore.com) geöffnet. Ersatz: ORF. tagesschau/ORF-Startseite verlangten Freigabe; Suche für tagesschau, Reuters, Deutschlandfunk: Proxy-Fehler 400."
+      "hinweis": "Alle Rubrikseiten (Il Sole, Spiegel, NZZ, SZ, Economist, tagesschau, ORF, ANSA, Reuters) verlangten eine Freigabe; Il-Sole-Artikel (englische Ausgabe) über Suche gefunden, ital. Ausgabe nicht abrufbar. Ersatz: ANSA, Handelsblatt."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Francia in recessione tecnica per un soffio",
-          "satz": "L'Insee rivede al ribasso il Pil: due trimestri consecutivi di lieve calo dell'attività economica.",
-          "text": "Il Pil francese è sceso dello 0,2% nel terzo trimestre e dello 0,02% nel secondo, secondo i dati rivisti. Pesano il calo degli investimenti e delle esportazioni, mentre il deficit pubblico sale al 5,6% del Pil. Per il 2026 la crescita stimata è appena dello 0,1%.",
+          "titel": "Borse, Milano chiude la settimana in rialzo",
+          "satz": "Piazza Affari guadagna l'1,9% venerdì, meglio d'Europa; Anthropic torna sopra il prezzo dell'Ipo.",
+          "text": "Venerdì Piazza Affari è salita dell'1,9%, trainata da banche, tecnologici e beni di consumo, con UniCredit in rialzo del 4,3%. Wall Street ha chiuso la sua settimana migliore da aprile 2025. Lo spread Btp-Bund è sceso a 104 punti, mentre i mercati si attendono rialzi dei tassi da Fed e Bce a dicembre.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/france-a-technical-recession-by-a-whisker-AJeVvEVC",
+          "url": "https://en.ilsole24ore.com/art/chinese-stock-markets-soar-shanghai-up-32-per-cent-shenzhen-up-63-per-cent-AJro4PUC",
           "datum": "2026-11-27"
         },
         {
-          "titel": "Unternehmen enttäuscht von der Bundesregierung",
-          "satz": "Neun von zehn Firmen finden laut ifo-Umfrage, dass die Regierung ihre Wirtschaftsreformen zu langsam umsetzt.",
-          "text": "Die Umfrage im Auftrag der Stiftung Familienunternehmen zeigt wachsenden Frust: Die Note für die Regierung fiel von 3,0 auf 4,5. Drei Viertel erwarten bis Ende der Legislatur keinen spürbaren Bürokratieabbau. Viele Firmen wollen deshalb Investitionen in Deutschland zurückfahren.",
+          "titel": "Il caso Huang svela i limiti della governance",
+          "satz": "Il ritorno del fondatore alla guida di Nvidia dopo dodici giorni mostra quanto sia difficile sostituire un fondatore.",
+          "text": "Jensen Huang si era dimesso da Nvidia l'11 novembre ed è tornato al vertice il 23, con il consiglio che ha citato indicazioni del governo Usa. Secondo il commento, il board ha agito senza un piano di successione. Il caso ricorda quello di Sam Altman in OpenAI nel 2023, e l'autore invita Huang a preparare la propria successione.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/entrepreneurs-1-corporate-governance-0-AJEEVgUC",
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "EU will Plug-in-Hybride länger schonen",
+          "satz": "Die strengere CO2-Berechnung soll erst ab 2030 statt ab diesem Sonntag gelten.",
+          "text": "Die EU-Kommission will die Anpassung des sogenannten Utility Factors für Plug-in-Hybride auf 2030 verschieben. Er bestimmt, wie viel Fahrleistung als elektrisch gilt, und damit den offiziellen CO2-Wert. Deutschland und der VDA hatten gegen den frühen Start protestiert; Umweltschützer kritisieren den Aufschub, Mitgliedstaaten und Parlament müssen noch zustimmen.",
           "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/deutschland/umfrage-grosse-enttaeuschung-in-der-wirtschaft-ueber-bundesregierung/100273427.html",
+          "url": "https://www.handelsblatt.com/politik/deutschland/verkehr-eu-kommission-will-mehr-zeit-fuer-plug-in-hybrid-hersteller/100273452.html",
           "datum": "2026-11-28"
         },
         {
-          "titel": "Basisgewerkschaften rufen Generalstreik in Italien aus",
-          "satz": "Am 4. Dezember wollen Basisgewerkschaften wie Cub landesweit für höhere Löhne und Renten streiken.",
-          "text": "Gefordert werden Lohnerhöhungen von mindestens 20 Prozent, ein Mindestlohn von 12 Euro brutto pro Stunde und automatischer Inflationsausgleich. Zudem richten sich die Gewerkschaften gegen Kürzungen bei Gesundheit und Schulen sowie gegen Aufrüstung. Kundgebungen sind unter anderem in Mailand, Rom und Neapel geplant.",
-          "quelle": "ANSA",
-          "url": "https://ansa.it/lombardia/notizie/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_9c834279-d3a7-4948-91f3-6e8fa1c3ce02.html",
+          "titel": "Österreichs Handel mit Weihnachtsstart zufrieden",
+          "satz": "Winterwetter und Black-Week-Aktionen sorgten am ersten Einkaufssamstag für gute Umsätze.",
+          "text": "Der österreichische Handel zieht nach dem ersten Weihnachtseinkaufssamstag eine positive Bilanz. Kälte und Schnee steigerten die Nachfrage nach Mänteln, Schuhen und Wintersportartikeln. Die Kundenfrequenz lag laut Handelsverband nur leicht unter dem sehr hohen Vorjahresniveau; manche Händler erwarten spätere Weihnachtskäufe.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3449550/",
           "datum": "2026-11-28"
-        },
-        {
-          "titel": "Fincantieri vola con la commessa della Marina",
-          "satz": "Il contratto da 500 milioni per una nuova nave logistica va al consorzio guidato da Fincantieri con Leonardo.",
-          "text": "La Marina militare ha affidato a Fincantieri e Leonardo una terza nave di supporto logistico, da costruire a Castellammare di Stabia entro il 2030. A Fincantieri spettano 414 milioni e il titolo è salito in Borsa. Per gli analisti l'ordine conferma lo slancio del gruppo nella difesa.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/fincantieri-secures-a-500-million-contract-with-the-navy-AJ1f2XUC",
-          "datum": "2026-11-27"
         }
       ],
-      "hinweis": "NZZ, SZ, Economist, WSJ und www.ilsole24ore.com im Abendlauf nicht getestet. Il-Sole-Rubrikseiten economia/finanza verlangten Freigabe; Artikel über Suche geöffnet (Fincantieri ca. 33 h alt, 36-h-Ausnahme). Ersatz: Handelsblatt, ANSA; tagesschau-Wirtschaft verlangte Freigabe."
+      "hinweis": "Il-Sole-Rubriken, NZZ, SZ, Economist, WSJ, tagesschau verlangten Freigabe; Il Sole Finanza nach Suche lesbar, Börsenbericht vom 27.11. (Update 19:27). Ersatz: Handelsblatt, ORF."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Hera zeigt riesigen Krater auf Dimorphos",
-          "satz": "Der Einschlag der Nasa-Sonde DART 2022 wirkte also weit stärker als von vielen erwartet.",
-          "text": "Die ESA-Sonde Hera hat Mitte November den Asteroidenmond Dimorphos fotografiert. Der Krater bedeckt etwa ein Drittel bis die Hälfte der getroffenen Seite des nur 151 Meter großen Körpers. Hunderte Felsbrocken umkreisen seither das Didymos-System.",
-          "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/spuren-des-einschlags-hera-entdeckt-riesigen-krater-auf-dimorphos/2356073",
-          "datum": "2026-11-25"
-        },
-        {
-          "titel": "Molekularer Kleber soll Eizellen stabilisieren",
-          "satz": "Bei alten Mäuse-Eizellen stieg der Anteil fehlerfreier Zellen von 47 auf 74 Prozent.",
-          "text": "Ein Team um Melina Schuh vom Max-Planck-Institut hat das künstliche System TALhesin entwickelt, das Chromosomen zusammenhält. Mit dem Alter lässt dieser Zusammenhalt nach, was Schwangerschaften erschwert. Ob es beim Menschen wirkt, ist offen; eine klinische Anwendung dürfte Jahre dauern.",
+          "titel": "Erstmals eine ganze Woche über zwei Grad",
+          "satz": "Vom 18. bis 24. November lag die globale Temperatur über dem Niveau von 1850 bis 1900.",
+          "text": "Der EU-Klimadienst Copernicus bestätigte den Rekord, am 23. November lag die Abweichung sogar bei 2,25 Grad. Das ist noch kein Bruch der Pariser Zweigradschwelle, gilt aber als deutlicher Vorgeschmack. Ein womöglich rekordstarker El Niño verstärkt die Hitze, Copernicus fordert rasch weniger Emissionen.",
           "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238396",
+          "url": "https://science.orf.at/stories/3238392/",
           "datum": "2026-11-27"
         },
         {
-          "titel": "Gel mit Viren gegen resistente Wundkeime",
-          "satz": "Phagen und Milchsäurebakterien besiegten den Problemkeim Pseudomonas aeruginosa im Labor binnen 24 Stunden.",
-          "text": "Forschende der Schweizer Empa betten beide Mikroorganismen in ein Gel, das direkt auf Wunden kommt. Die Phagen töten die Erreger, die Milchsäurebakterien verhindern schützende Biofilme. Vor dem Einsatz an Patienten sind weitere Studien nötig.",
+          "titel": "WHO warnt vor schweren Masernausbrüchen",
+          "satz": "2025 hatten 59 Länder schwere Ausbrüche, Österreich verlor seinen Status als masernfrei.",
+          "text": "Seit 2000 sanken die Maserntodesfälle weltweit um 91 Prozent, doch Impflücken gefährden diesen Erfolg. Nur 77 Prozent der Kinder erhielten 2025 die zweite Dosis, nötig wären 95 Prozent. Als Ursachen nennt die WHO Impfskepsis durch Falschinformationen und ausgefallene Impfungen in der Pandemie.",
           "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238379/",
-          "datum": "2026-11-26"
+          "url": "https://science.orf.at/stories/3238411/",
+          "datum": "2026-11-27"
         },
         {
-          "titel": "Schwarzes Loch könnte Neutrinos erzeugen",
-          "satz": "Zwanzig Jahre Messdaten des Blazars PKS 2155-304 passen nicht zu einfachen Strahlungsmodellen.",
-          "text": "Ein Team aus Krakau und Heidelberg wertete Daten der Nasa-Teleskope Swift und Fermi von 2005 bis 2024 aus. Eine einzige Emissionszone erklärt das Verhalten des 1,5 Milliarden Lichtjahre entfernten Objekts nicht. Hadronische Prozesse wären möglich, ein Nachweis von Neutrinos fehlt aber.",
+          "titel": "Uralte Zähne deuten auf unbekannte Menschenlinie",
+          "satz": "Zahnproteine aus südchinesischen Höhlen sind mindestens 100.800 Jahre alt und passen zu keiner bekannten Art.",
+          "text": "Ein Team um Qiaomei Fu analysierte vier Zähne aus Guangxi, zwei davon zeigen Hinweise auf Denisova-Verwandte. Die übrigen könnten eine eigene Schwesterlinie zu Neandertalern, Denisovanern und Homo sapiens bilden. Eine neue Art ist damit aber nicht belegt, weitere Funde sind nötig.",
           "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/kosmos/supermassereiches-schwarzes-loch-kann-hochenergetische-neutrinos-erzeugen/",
+          "url": "https://www.scinexx.de/news/archaeologie/fossile-zaehne-aus-china-liefern-hinweise-auf-eine-unbekannte-menschenlinie/",
           "datum": "2026-11-28"
+        },
+        {
+          "titel": "207 Gene beeinflussen die Körpergröße",
+          "satz": "Seltene Genvarianten können die Größe um mehrere Zentimeter pro Genkopie verändern.",
+          "text": "Forschende des Regeneron Genetics Center werteten das Erbgut von über 1,45 Millionen Menschen aus. Seltene Varianten erklären nur rund vier Prozent der Größenunterschiede, verbessern bei Trägern aber die Prognose deutlich. Weitere Studien sollen die Mechanismen klären, die Studie finanzierte Regeneron selbst.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/medizin/seltene-genvarianten-erklaeren-deutliche-groessenunterschiede-des-menschen/",
+          "datum": "2026-11-27"
         }
       ],
-      "hinweis": "NZZ, heise, SZ und Spiegel im Abendlauf nicht getestet (gesperrt). Ersatz: science.ORF, Spektrum, scinexx (Rubrikseiten verlangten Freigabe, Artikel über Suche). tagesschau/Deutschlandfunk nicht nutzbar (Freigabe bzw. Proxy-Fehler 400)."
+      "hinweis": "NZZ, heise, Süddeutsche und Spiegel gesperrt (Freigabe verlangt). Auch die Startseiten der Ersatzquellen verlangten Freigabe; Artikel per Suche gefunden. Verwendet: science.ORF, scinexx."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "BGH stärkt Mieter bei Balkonkraftwerken",
-          "satz": "Sichtbare Module an der Balkonaußenseite rechtfertigen allein kein Verbot durch den Vermieter.",
-          "text": "Der Bundesgerichtshof hat entschieden, dass eine Wohnungsgenossenschaft den Rückbau eines außen montierten Balkonkraftwerks nicht verlangen kann. Optische Bedenken oder eine bloß mögliche Blendung reichen nicht aus. Einzelne Montagearten können Vermieter weiter untersagen, eine Erlaubnis bleibt nötig.",
+          "titel": "Gmail beendet ab 2027 den POP-Abruf",
+          "satz": "Auch Mails unter fremden Absenderadressen lassen sich dann nicht mehr über Gmail verschicken.",
+          "text": "Google stellt ab Januar 2027 den Abruf externer Postfächer im Web sowie die Funktion Gmailify ein. In der Android-App funktionieren Fremdkonten weiter, das Senden als andere Adresse entfällt aber auch dort. Betroffene können auf Apps wie Thunderbird oder Outlook für Android ausweichen.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/smart-home/balkonkraftwerke-bgh-setzt-vermietern-bei-verboten-enge-grenzen.100570/",
+          "url": "https://www.computerbase.de/news/apps/ab-2027-gmail-beendet-pop-abruf-und-versand-ueber-fremde-adressen.100569/",
           "datum": "2026-11-27"
         },
         {
-          "titel": "Vodafone darf Verträge nicht einseitig ändern",
-          "satz": "Das OLG Düsseldorf erklärte eine AGB-Klausel für unwirksam, was die Sammelklage gegen Preiserhöhungen stärkt.",
-          "text": "Geklagt hatte der Verbraucherzentrale Bundesverband, gestützt auf ein EuGH-Urteil vom September. An der Sammelklage gegen Vodafones Preiserhöhungen beteiligen sich über 121.000 Menschen. Geld gibt es nicht automatisch zurück, das Urteil ist noch nicht rechtskräftig.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/wirtschaft/vodafone-verliert-vor-olg-einseitige-agb-aenderungen-fuer-unwirksam-erklaert.100566/",
-          "datum": "2026-11-27"
-        },
-        {
-          "titel": "Roter HomePod mini 2 schon im Laden gesichtet",
-          "satz": "Fotos zeigen die Verpackung, Apple soll die (RED)-Modelle um den Welt-Aids-Tag am 1. Dezember vorstellen.",
-          "text": "Auf Bildern aus den USA ist ein HomePod mini 2 mit rotem Gewebe und weißer Oberseite zu sehen. Berichten zufolge plant Apple auch rote AirPods Max 2 und Armbänder. Ob ein roter AirTag folgt, ist offen.",
+          "titel": "Telegram warnt iPhone-Nutzer vor Angriffen",
+          "satz": "Gründer Pawel Durow spricht von massenhaften Hacks, schon ein Websitebesuch könne reichen.",
+          "text": "Telegram fordert Nutzer älterer iOS-Versionen per Warnung auf, sofort zu aktualisieren. Details zu den Lücken nannte Durow nicht. Apple hat 2026 bereits 707 Schwachstellen behoben, mehr als doppelt so viele wie 2025, aktuell ist etwa iOS 27.2.1.",
           "quelle": "9to5Mac",
-          "url": "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/",
+          "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
           "datum": "2026-11-28"
         },
         {
-          "titel": "GTA VI läuft inoffiziell auf Apple-Macs",
-          "satz": "Bastler bringen die Xbox-Version lokal auf Apple-Silicon-Macs, allerdings nur mit wenigen Bildern pro Sekunde.",
-          "text": "Auf einem MacBook Pro mit M4 Pro erreicht das Projekt Halfwave drei bis sechs Bilder pro Sekunde. Es kombiniert Rosetta 2, CrossOver und Apples D3DMetal. Eine offizielle Mac-Version hat Rockstar nicht angekündigt, Take-Two geht gegen inoffizielle Portierungen vor.",
+          "titel": "Analysten erwarten Ende der hohen RAM-Preise",
+          "satz": "TrendForce rechnet ab 2028 mit fallenden DRAM-Vertragspreisen, im schlechten Fall schon Ende 2027.",
+          "text": "Gründe sind unter anderem sinkende Nachfrage chinesischer Rechenzentren und schwächere Verkäufe von Unterhaltungselektronik. Kurzfristig sollen die Preise aber noch um 10 bis 15 Prozent steigen. GF Securities erwartet bis 2028 Rückgänge um 25 bis 75 Prozent gegenüber 2027.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/wirtschaft/dram-markt-2028-analysten-warnen-vor-sinkenden-vertragspreisen.100572/",
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "Apple repariert iPhone Duo statt Austausch",
+          "satz": "Bei gebrochenem Innendisplay sollen Techniker das Klapp-iPhone nun zuerst reparieren.",
+          "text": "Apple hatte Betroffenen zunächst ein neues Gerät zugesagt, inzwischen können Stores Ersatzteile bestellen. Getauscht werden offenbar Innendisplay samt Scharnier und beide Akkus. AppleCare+-Kunden können weiter einen Express-Austausch wählen, der in den USA 99 Dollar kostet.",
           "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/11/27/gta-vi-on-apple-silicon-macs/",
-          "datum": "2026-11-27"
+          "url": "https://macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen",
+          "datum": "2026-11-28"
         }
       ],
-      "hinweis": "heise und CHIP im Abendlauf nicht getestet. MacRumors-Startseite verlangte Freigabe, Artikel über Suche geöffnet. Ersatz: ComputerBase, 9to5Mac. The Verge: Startseite Freigabe, Suche Proxy-Fehler 400."
+      "hinweis": "heise und CHIP gesperrt (Freigabe verlangt); MacRumors-Startseite verlangte Freigabe, Artikel per Suche. Verwendet: ComputerBase, 9to5Mac, MacRumors."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Anthropic baut Claude-Schnittstelle in Rust neu",
-          "satz": "Claude schrieb über 80 Prozent des Codes, der Rechenaufwand pro Anfrage sank um rund 70 Prozent.",
-          "text": "Anthropic hat seine Messages-API von Python auf Rust umgestellt, weil der Verkehr seit Anfang 2024 etwa 1.800-fach wuchs. Die erste Antwort kommt nun im Mittel 20 Prozent schneller. Agenten von Claude prüften den Gleichlauf mit dem alten System, Menschen kontrollierten die Korrekturen.",
-          "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-          "datum": "2026-11-25"
-        },
-        {
-          "titel": "SAP plant offenbar Abbau von 10.000 Stellen",
-          "satz": "Laut Bloomberg betrifft der KI-Umbau mindestens neun Prozent der weltweiten Belegschaft.",
-          "text": "Alle Bereiche sollen Einsparungen prüfen, vor allem Entwicklung, Technik und Vertrieb. Die genaue Zahl hängt noch von Gesprächen mit Arbeitnehmervertretern ab; in Deutschland gilt eine Jobgarantie bis 2028. SAP äußerte sich nicht zu möglichen Kürzungen.",
+          "titel": "OpenAI verklagt Apple",
+          "satz": "Vorwurf: Diebstahl von Geschäftsgeheimnissen und Unterdrückung des Wettbewerbs über gemeinsame Zulieferer.",
+          "text": "OpenAI reichte laut Financial Times in Kalifornien eine Gegenklage zu Apples Klage vom Sommer ein. Ein Ex-Mitarbeiter soll nach seinem Wechsel zu Apple Produktpläne weitergegeben haben. Der Streit spitzt sich zu, weil OpenAI mit dem übernommenen Studio io eigene Geräte gegen Apple vorbereitet.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/ki-umbau-sap-plant-laut-bericht-den-abbau-von-mindestens-10-000-stellen/",
+          "url": "https://the-decoder.de/openai-verklagt-apple-wegen-diebstahls-von-geschaeftsgeheimnissen-und-unfairer-wettbewerbspraktiken/",
           "datum": "2026-11-27"
         },
         {
-          "titel": "Verbotene Nvidia-Chips in Shanghai aufgetaucht",
-          "satz": "Bloomberg fand Blackwell-Server in Kreditunterlagen zweier chinesischer Firmen trotz US-Exportsperre.",
-          "text": "Ein Rack diente als Sicherheit für einen Kredit über rund 14 Millionen Dollar. Die Spur führt zur Firma Megaspeed, die die USA kürzlich wegen Schmuggelverdachts auf eine Sperrliste setzten. Nvidia-Chef Jensen Huang hatte die Racks für zu groß zum Schmuggeln gehalten.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/verbotene-nvidia-chips-landeten-trotz-us-exportsperre-in-chinesischem-rechenzentrum/",
-          "datum": "2026-11-27"
-        },
-        {
-          "titel": "Verbraucherschützer verklagen OpenAI wegen ChatGPT-Abos",
-          "satz": "Die Verbraucherzentrale Brandenburg kritisiert umständliche Kündigungen und einseitige Preiserhöhungen.",
-          "text": "Die Klage liegt seit 23. November beim Brandenburgischen Oberlandesgericht. OpenAI hatte auf eine Abmahnung vom Juli keine Unterlassungserklärung abgegeben. Die Preisklausel soll auch für bestehende Abos in Deutschland nicht mehr gelten.",
+          "titel": "Berlin will KI-Anbieter für Werke zahlen lassen",
+          "satz": "Die Bundesregierung schlägt ein EU-weites Vergütungsmodell für generative KI vor.",
+          "text": "Zahlen sollen Anbieter, deren KI Inhalte erzeugt, die mit menschlichen Werken konkurrieren, das Geld soll über Verwertungsgesellschaften fließen. Zudem sollen Anbieter die Einhaltung des EU-Urheberrechts nachweisen. Die EU-Kommission plant ein Gesetzespaket für das zweite Quartal 2027.",
           "quelle": "t3n",
-          "url": "https://t3n.de/news/verbraucherzentrale-verklagt-openai-1775427/",
-          "datum": "2026-11-25"
+          "url": "https://t3n.de/news/ki-geld-bundesregierung-1775669/",
+          "datum": "2026-11-27"
+        },
+        {
+          "titel": "OpenAI baut Datenplattform Athena für Agenten",
+          "satz": "Die Plattform soll KI-Agenten Geschäftskontext liefern, damit sie weniger raten müssen.",
+          "text": "Laut The Information reagiert OpenAI damit auf Kritik an der Genauigkeit seines Datenanalyse-Agenten in ChatGPT Work. Athena soll Geschäftsregeln sammeln und aktuell halten, ähnlich wie Lösungen von Snowflake und Databricks. Zeitplan und Preise nannte OpenAI noch nicht.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/codename-athena-openai-baut-datenmanagement-plattform-fuer-genauere-business-agenten/",
+          "datum": "2026-11-27"
         }
       ],
-      "hinweis": "heise im Abendlauf nicht getestet. anthropic.com/news verlangte Freigabe; Anthropic-Research-Seite über Suche lesbar (Rust-Umbau 25.11.). Ersatz: The Decoder, t3n. Reuters/The Verge: Suche Proxy-Fehler 400."
+      "hinweis": "heise KI gesperrt (Freigabe verlangt). Keine neue Anthropic-Meldung in 7 Tagen. Verwendet: The Decoder, t3n; Verge/Reuters-Suche scheiterte (Proxy 400). Nur 3 Meldungen."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Mehr Busse im Pustertal",
-          "satz": "Ab dem Fahrplanwechsel am 13. Dezember fahren mehrere Linien ganzjährig im Halbstundentakt.",
-          "text": "Im Antholzer Tal und zwischen Sexten und Toblach gilt der dichtere Takt künftig auch außerhalb der Saison. Innichen erhält eine neue Citybus-Linie zwischen Bahnhof und Zentrum. Im Ahrntal reicht der Viertelstundentakt nun bis St. Peter.",
+          "titel": "Skiverbindung Sexten–Sillian vorerst gestoppt",
+          "satz": "Die Osttiroler Betreiberfirma zog ihren Antrag in der laufenden Umweltverträglichkeitsprüfung zurück.",
+          "text": "Die geplante Skiverbindung zwischen Sillian und Sexten liegt auf Eis, weil die Hochgruben Seilbahnen GmbH ihren UVP-Antrag zurückgezogen hat. Bedenken wegen Raufußhühnern und Fragen der Rettungssicherheit hatten das Verfahren gebremst. Die 3 Zinnen AG bedauert den Schritt, die Projektgesellschaft prüft ein angepasstes Projekt.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/wirtschaft/mehr-busse-im-pustertal",
+          "url": "https://www.suedtirolnews.it/politik/skiverbindung-zwischen-sexten-und-sillian-ausgesetzt",
           "datum": "2026-11-28"
         },
         {
-          "titel": "Sprachprobleme im Südtiroler Gesundheitswesen",
-          "satz": "Landtagsanfragen berichten von Patienten, die in Gesundheitseinrichtungen nicht auf Deutsch behandelt wurden.",
-          "text": "Fälle gab es in Gemeinschaftshäusern in Naturns und Brixen sowie in der Notaufnahme Meran. Landesrat Messner verweist auf den Fachkräftemangel, weshalb manche Ärzte ohne Zweisprachigkeitspflicht angestellt werden. 2025 gingen 122 Beschwerden zum Sprachgebrauch ein, 118 davon wegen Deutsch.",
+          "titel": "Mehr als ein Viertel der Senioren armutsgefährdet",
+          "satz": "Laut ASTAT-Vorstudie sind 27,5 Prozent der über 65-Jährigen betroffen, bei Alleinlebenden 43,5 Prozent.",
+          "text": "Die Armutsgefährdung in Südtirol liegt laut ASTAT-Daten für 2024 bei 12,1 Prozent, im Alter deutlich höher. Kritisiert wird die ISEE-Berechnung, bei der die eigene Wohnung zählt und Senioren mit niedriger Rente von Hilfen ausschließt. Ab 2027 wird die Landesleistung neu geregelt, Andreas Leiter Reber fordert Änderungen.",
           "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/11/28/krank-in-suedtirol-hoffentlich-koennen-sie-italienisch/",
+          "url": "https://www.unsertirol24.com/2026/11/28/sie-haben-unser-land-aufgebaut-heute-droht-ihnen-die-armut/",
           "datum": "2026-11-28"
         },
         {
-          "titel": "Brixner Bauernmarkt bekommt neue Ordnung",
-          "satz": "Ab September 2027 organisiert das Stadtmarketing den Markt, Standplätze werden öffentlich ausgeschrieben.",
-          "text": "Der Gemeinderat hat die neue Marktordnung einstimmig beschlossen. Vorgesehen sind bis zu 20 Stände am Hartmannplatz, 90 Prozent des Angebots sollen bäuerlich und regional sein. Eine Marktkommission soll die Qualität sichern.",
-          "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/28112026/loesung-fuer-brixner-bauernmarkt-gefunden",
-          "datum": "2026-11-28"
-        },
-        {
-          "titel": "Einbruchserie trifft Bozner Lokale",
-          "satz": "In einer Nacht wurden zwei Lokale aufgebrochen und ein drittes beschädigt, die Beute war gering.",
-          "text": "Betroffen waren eine Snackbar in der Rosminstraße, eine Bar an der Meraner Straße und ein Café in Gries. Der Schaden übersteigt die Beute deutlich, allein eine Reparatur kostet über 2.000 Euro. Carabinieri und Staatspolizei ermitteln.",
+          "titel": "Skitourengeher stirbt auf der Plose",
+          "satz": "Der 59-jährige Südtiroler erlitt vermutlich einen Herz-Kreislauf-Stillstand auf rund 2.200 Metern Höhe.",
+          "text": "Drei vorbeikommende Tourengeher fanden den allein unterwegs gewesenen Mann am Samstagnachmittag zwischen Pfannspitz und Rossalm und begannen mit der Wiederbelebung. Trotz Einsatz von Bergrettung und Notarzt des Pelikan 2 konnte nur noch der Tod festgestellt werden. Die Finanzwache ermittelt zum genauen Hergang.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/einbrecher-terrorisieren-bozner-lokale",
+          "url": "https://www.suedtirolnews.it/chronik/59-jaehriger-skitourengeher-stirbt-auf-der-plose",
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "Südtirols Freiberufler verdienen italienweit am meisten",
+          "satz": "13.501 Pauschalbesteuerte meldeten 2024 im Schnitt 20.450 Euro, rund 19 Prozent über dem Staatsschnitt.",
+          "text": "Laut Cgia Mestre auf Basis von Daten des Wirtschaftsministeriums liegt Südtirol bei Einkünften im Pauschalregime vorne, italienweit sind es 17.190 Euro. Viele arbeiten jedoch prekär, oft für nur einen Auftraggeber und ohne Abfertigung. Der Haushalt 2027 soll die Umsatzgrenze von 85.000 auf 100.000 Euro anheben.",
+          "quelle": "Alto Adige",
+          "url": "https://www.altoadige.it/cronaca/partite-iva-bolzano-al-top-in-italia-reddito-medio-di-20450-euro-dh30leyz",
           "datum": "2026-11-28"
         }
       ],
-      "hinweis": "Rai Südtirol und stol.it im Abendlauf nicht getestet. salto.bz-Startseite verlangte Freigabe, Artikel über Suche gelesen. Ersatz: Südtirol News, UnserTirol24 (über Suche); Alto Adige ohne Meldungen unter 24 h."
+      "hinweis": "salto.bz, Rai Südtirol und stol.it nicht lesbar (Freigabe verlangt, nicht erteilt); salto.bz-Startseite über Such-URL salto.bz/de einsehbar, Artikel jedoch gesperrt. Ersatz: Südtirol News, UnserTirol24, Alto Adige."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Kimmich sieht Rot, Bayern nur 0:0 beim HSV",
-          "satz": "Der Kapitän zog Gegenspieler Rössing-Lelesiit kurz vor der Pause an den Haaren.",
-          "text": "Der FC Bayern kam am 11. Spieltag in Hamburg nicht über ein 0:0 hinaus und blieb damit zum dritten Mal in Folge sieglos. Joshua Kimmich flog in der 44. Minute wegen einer Tätlichkeit vom Platz. Kane, Olise, Neuer und Musiala fehlten den Münchnern.",
-          "quelle": "Sport1",
-          "url": "https://wp.sport1.de/news/fussball/bundesliga/2026/11/kimmich-sieht-rot-bayern-verpassen-sieg-in-hamburg",
-          "datum": "2026-11-28"
-        },
-        {
-          "titel": "Alcaraz führt Spanien ins Davis-Cup-Finale",
-          "satz": "Am Sonntag kommt es in Bologna zur Neuauflage des Vorjahresfinales gegen Titelverteidiger Italien.",
-          "text": "Spanien besiegte im Halbfinale Großbritannien: Rafael Jodar schlug Cameron Norrie, Carlos Alcaraz danach Arthur Fery 6:2, 6:1. Für Alcaraz war es der 15. Sieg in Serie. Italien hatte Tschechien am Freitag 2:1 bezwungen und strebt den vierten Titel in Folge an.",
-          "quelle": "tennisnet",
-          "url": "https://www.tennisnet.com/news/davis-cup-carlos-alcaraz-fixiert-traumfinale-gegen-italien",
-          "datum": "2026-11-28"
-        },
-        {
-          "titel": "Shiffrin führt Riesenslalom in Killington an",
-          "satz": "Bei ihrem Comeback liegt die US-Amerikanerin nach dem ersten Lauf 0,39 Sekunden vor Robinson.",
-          "text": "Mikaela Shiffrin führt den Riesenslalom in Killington zur Halbzeit vor Alice Robinson und Sara Hector an. Emma Aicher liegt als beste Deutsche nur auf Rang 21, auch Jana Fritz und Lena Dürr sind im zweiten Lauf dabei. Ein Sieg wäre Shiffrins 111. Weltcuperfolg.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/wintersport/ski-alpin/2026/11/riesenslalom-aicher-nur-auf-rang-21-shiffrin-fuehrt-zur-halbzeit",
-          "datum": "2026-11-28"
-        },
-        {
-          "titel": "Glasners Nottingham schlägt Chelsea 3:2",
-          "satz": "Es ist Forests erster Ligasieg gegen Chelsea seit 1979.",
-          "text": "Nottingham Forest gewann am Freitag in der Premier League 3:2 gegen Chelsea, Morgan Gibbs-White traf doppelt. Xaver Schlager bereitete das dritte Tor vor. Chelsea unter Xabi Alonso verlor vier der letzten fünf Ligaspiele.",
+          "titel": "Robinson siegt in Killington, Shiffrin wird Zweite",
+          "satz": "Die zur Halbzeit führende Shiffrin lag am Ende 0,11 Sekunden zurück, Paula Moltzan wurde Dritte.",
+          "text": "Alice Robinson gewann den zweiten Riesentorlauf der Saison, Mikaela Shiffrin verpasste ihren 111. Weltcupsieg knapp. Titelverteidigerin Julia Scheib schied wie in Sölden aus, beste Österreicherin war Franziska Gritsch auf Rang 18. Am Sonntag folgt in Killington ein Slalom, bei dem Shiffrin ihr Saisondebüt gibt.",
           "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3165524/",
-          "datum": "2026-11-27"
+          "url": "https://sport.orf.at/stories/3165567",
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "Union Berlin entlässt Trainer Lustrinelli",
+          "satz": "Nach dem 1:2 in Mainz ist Union Vorletzter, auch Geschäftsführer Horst Heldt geht nach Saisonende.",
+          "text": "Union hat Mauro Lustrinelli samt Co-Trainern freigestellt, weil Spielweise und Ergebnisse laut Präsident Dirk Zingler den Klassenerhalt gefährden. Ein Nachfolger wurde noch nicht genannt. Maximilian Hoffmann übernimmt den neuen Posten des Sportdirektors und soll mit Heldt den Abstieg verhindern.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/11/trainerentlassung-bei-union-berlin-heldt-geht-nach-saisonende",
+          "datum": "2026-11-28"
+        },
+        {
+          "titel": "FC Bayern: Debatte um Musialas neue Verletzung",
+          "satz": "Sportvorstand Max Eberl sprach in Hamburg von einer menschlichen Tragödie und will dem Spieler Ruhe gönnen.",
+          "text": "Jamal Musiala hat sich erneut einen Muskelfaserriss zugezogen, laut Sport1 hatte er schon nach seinem Comeback gegen Köln Schmerzen. Zuvor hatte ein Sky-Interview von Karl-Heinz Rummenigge eine öffentliche Debatte über den 23-Jährigen ausgelöst. Nun droht den Bayern eine Diskussion über die Fürsorgepflicht des Vereins.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/11/fc-bayern-neuer-sprengstoff-im-fall-musiala",
+          "datum": "2026-11-29"
+        },
+        {
+          "titel": "Herren-Super-G in Copper Mountain abgesagt",
+          "satz": "Schneefall und zunehmender Wind verhinderten laut FIS den Weltcup-Auftakt der Herren im Super-G.",
+          "text": "Der für Samstag geplante Super-G der Herren in Copper Mountain konnte nicht ausgetragen werden. Damit fiel der erste Herren-Super-G des Winters aus. Am Sonntag soll in Copper Mountain ein Riesentorlauf stattfinden, dem laut aktuellen Informationen nichts im Weg steht.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3165580/",
+          "datum": "2026-11-28"
         }
       ],
-      "hinweis": "Sport1-Startseite verlangte Freigabe, Artikel über Suche geöffnet. Ersatz: tennisnet, ORF Sport. Endergebnis Killington (2. Lauf) und Herren-Super-G Copper Mountain waren beim Abruf noch nicht veröffentlicht."
+      "hinweis": "Sport1-Startseite, Sportschau und ORF-Sport-Startseite verlangten Freigabe; Artikel über Suche/Rubrikseiten von Sport1 und ORF Sport gelesen. Kein neuer Tennis-Stand (Davis-Cup-Finale Spanien–Italien erst am Sonntag)."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "EuGH kippt rückwirkenden Vorsteuerabzug",
-          "satz": "Die im August eingeführte italienische Regel zur rückwirkenden detrazione IVA gerät damit ins Wanken.",
-          "text": "Der EuGH hob ein Urteil des EU-Gerichts auf: Der Vorsteuerabzug ist im Zeitraum auszuüben, in dem beide Voraussetzungen erstmals vorliegen, also auch die Rechnung. Kommt die Eingangsrechnung später an, ist kein Abzug im Entstehungszeitraum möglich. Der Besitz der Eingangsrechnung bleibt damit Voraussetzung für den Abzug.",
+          "titel": "Cedolare secca auch bei Unternehmen als Mieter",
+          "satz": "Die Sezioni Unite der Cassazione stellen sich mit Urteil n. 29947/2026 gegen die bisherige Linie der Agentur.",
+          "text": "Die Flat Tax auf Wohnungsmieten (cedolare secca) gilt unabhängig davon, ob der Mieter Unternehmen oder Freiberufler ist. Voraussetzung bleiben ein privater Vermieter außerhalb seiner Unternehmens- oder Berufstätigkeit und die tatsächliche Wohnnutzung, auch durch Dritte. Confedilizia erwartet, dass die Agentur ihre Praxis anpasst.",
           "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/detrazione-iva-retroattiva-dietrofront-dalla-corte-ue-conta-il-periodo-di-arrivo-della-fattura-i719b3qi",
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/fisco-dalla-cassazione-si-alla-cedolare-se-linquilino-e-unimpresa-o-un-professionista-wybqiuin",
+          "datum": "2026-11-24"
+        },
+        {
+          "titel": "Rottamazione: Raten am Montag, 30. November fällig",
+          "satz": "Für quater und Wiederzugelassene gilt eine Toleranz bis 7. Dezember, für quinquies nur eingeschränkt.",
+          "text": "Fällig sind die 14. Rate der Rottamazione-quater, die 6. Rate der Wiederzulassung (riammissione) und die 3. Rate der Rottamazione-quinquies. Bei der quinquies gibt es für Zwischenraten keine generelle Fünf-Tage-Toleranz; Verfall droht nach zwei ausgelassenen Raten. Anträge zur quinquies für Lokalkörperschaften laufen bis 15.12.2026.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4801-rottamazione-cartelle-scadenza-30-novembre-chi-puo-pagare-dopo.html",
           "datum": "2026-11-27"
         },
         {
-          "titel": "Manovra 2027: 100 Steueränderungen wieder zugelassen",
-          "satz": "Darunter Erleichterungen bei der rottamazione und eine Inventar-Bereinigung mit 8 % Ersatzsteuer.",
-          "text": "Die Haushaltskommission der Kammer hat nach Einsprüchen 100 zuvor unzulässige Steuer-Änderungsanträge zur Legge di bilancio 2027 wieder zugelassen. Laut Lega-Antrag sollen ab 2027 verspätete Raten die rottamazione quater/quinquies nicht verfallen lassen, wenn bis 31. Dezember nachgezahlt wird. Gemeinden könnten lokalen Rottamazioni bis 30. April 2027 beitreten.",
+          "titel": "E-Rechnung: neue Spezifikationen 1.10 ab 11. Januar",
+          "satz": "Die Agentur passt das XML-Format an den neuen Testo unico IVA (D.Lgs. 10/2026) an.",
+          "text": "Die technischen Spezifikationen Version 1.10 sind ab 11.01.2027 nutzbar und ersetzen Verweise auf den DPR 633/1972, etwa bei TD24 durch Art. 72 D.Lgs. 10/2026. Neu ist der Code RF21 für die Pauschalregelung von ODV und APS. Kanzleien sollten ihre Software aktualisieren; das bisherige Format bleibt laut Bericht kompatibel.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4831-fattura-elettronica-2027-nuove-specifiche-tecniche-110.html",
+          "datum": "2026-11-25"
+        },
+        {
+          "titel": "Fehlende Redditi 2026: Agentur verschickt Compliance-Briefe",
+          "satz": "Eine verspätete Erklärung bleibt bis 1. Februar 2027 gültig, die Strafe sinkt per ravvedimento auf 25 Euro.",
+          "text": "Angeschrieben werden Steuerpflichtige, die trotz Einkünften 2025, etwa mehreren Certificazioni uniche oder Mieten, bis 2.11.2026 keine Erklärung Redditi PF 2026 eingereicht haben. Die feste Strafe beträgt sonst 250 Euro. Danach gilt die Erklärung als unterlassen, mit Strafen bis 120 % der Steuer (mindestens 250 Euro).",
           "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/manovra-riammessi-gli-emendamenti-su-rottamazioni-e-rivalutazioni-di-magazzino-tvsxl3w6",
-          "datum": "2026-11-24"
-        },
-        {
-          "titel": "Konsultation zum ravvedimento guidato bis 24. Dezember",
-          "satz": "Das Dipartimento delle Finanze sammelt online Rückmeldungen zum Verfahren nach DM Nr. 126/2024.",
-          "text": "Seit 27. November läuft eine öffentliche Konsultation zum geführten ravvedimento im adempimento collaborativo. Das Verfahren gibt zugelassenen Unternehmen vorab Sicherheit über die nach Art. 13 D.Lgs. 472/97 geschuldeten Beträge. Beiträge per Online-Fragebogen sind bis 24. Dezember 2026 möglich, offen für alle Interessierten.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1133874_ravvedimento_guidato_nell_adempimento_collaborativo_in_consultazione.aspx",
-          "datum": "2026-11-28"
-        },
-        {
-          "titel": "Reform der Commercialisti: Delegationsgesetz im Amtsblatt",
-          "satz": "Das Gesetz Nr. 213 vom 19. November 2026 ist in der Gazzetta Ufficiale veröffentlicht.",
-          "text": "Die legge delega ermächtigt die Regierung, die Berufe des dottore commercialista und esperto contabile neu zu regeln. Das Durchführungsdekret (decreto legislativo) muss sie binnen eines Jahres ab Inkrafttreten erlassen. Betroffen sind alle eingetragenen Commercialisti und Esperti contabili.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1132462_in_gazzetta_ufficiale_la_legge_delega_per_la_riforma_dei_commercialisti.aspx",
-          "datum": "2026-11-24"
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/redditi-2026-non-inviati-partono-gli-alert-delle-entrate-tempo-fino-al-1-febbraio-per-sanare-x76bzbwp",
+          "datum": "2026-11-27"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht lesbar (Freigabe verlangt bzw. Seitenfehler), IPSOA fehlgeschlagen; Il Sole im Abendlauf nicht getestet. Ersatz: ItaliaOggi, Eutekne (nur frei lesbarer Text). Zwei Meldungen vom 24.11. (7-Tage-Ausnahme)."
+      "hinweis": "Agenzia delle Entrate (Portal und Dokumente), FiscoOggi und Il Sole 24 Ore (ein Testabruf) waren nicht abrufbar (Freigabe verlangt bzw. Seitenfehler); IPSOA-Artikel nicht ladbar, Eutekne nur für Abonnenten. Ersatzquellen: ItaliaOggi und FiscoeTasse."
     }
   }
 }
