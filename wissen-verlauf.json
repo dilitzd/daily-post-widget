@@ -1013,5 +1013,50 @@
     "datum": "2026-11-29",
     "typ": "bau",
     "wert": "Petronas Towers"
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "artikel",
+    "wert": "https://nationalgeographic.de/geschichte-und-kultur/2026/11/die-vergessene-kunst-der-steinzeit-wie-praehistorische-kleidung-unsere-geschichte-erzaehlt/"
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "ort",
+    "wert": "Iguazú-Fälle"
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "fakt",
+    "wert": "Bevölkerung: In Südtirol wurden 2025 laut vorläufigen Daten 2.253 Ehen geschlossen."
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Die OECD erwartet für die G20-Staaten 2026 eine Inflation von 4,1 Prozent, 2027 von 3,6 Prozent."
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "fakt",
+    "wert": "Klima: Hitzewellen, Dürre und Waldbrände forderten 2026 in Europa vorläufig über 30.000 Todesopfer."
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "wiki",
+    "wert": "Aberkiosinschrift"
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg/1280px-Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg"
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "bildkat",
+    "wert": "Menschen"
+  },
+  {
+    "datum": "2026-11-30",
+    "typ": "bau",
+    "wert": "Dom zu Florenz"
   }
 ]
