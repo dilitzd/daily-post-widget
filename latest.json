@@ -1,37 +1,109 @@
 {
- "issue": 55,
- "date": "Sonntag, 29. November 2026",
- "updated": "2026-11-29T05:51:25Z",
+ "issue": 56,
+ "date": "Montag, 30. November 2026",
+ "updated": "2026-11-30T05:50:54Z",
  "items": [
   {
-   "block": "Wirtschaftsnews",
-   "kicker": "STEUERN · ITALIEN",
-   "title": "Steuervorauszahlungen 2026: Am Montag ist die zweite Rate fällig",
-   "url": "https://en.ilsole24ore.com/art/deposits-those-who-pay-by-monday-surcharges-those-entering-into-an-arrangement-for-the-first-time-AJ1HOkUC"
+   "block": "Notizie fiscali",
+   "kicker": "IVA · DETRAZIONE",
+   "title": "IVA, per ANC e Confimi l'Italia può salvare la detrazione retroattiva",
+   "url": "https://www.eutekne.info/Sezioni/Art_1133850_per_anc_e_confimi_l_italia_ha_margini_per_salvare_la_detrazione.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "FINANZPOLITIK · DEUTSCHLAND",
-   "title": "Bundestag beschließt Haushalt 2027 mit 556 Milliarden Euro Ausgaben",
-   "url": "https://www.wiwo.de/politik/deutschland/bundeshaushalt-2027-bundestag-beschliesst-haushalt/100273119.html"
+   "kicker": "INFRASTRUKTUR · ITALIEN",
+   "title": "Italiens Infrastrukturdekret: 300 Millionen gegen Baukosten, eine Milliarde für Bahn",
+   "url": "https://en.ilsole24ore.com/art/infrastructure-decree-approved-300-million-for-rising-material-costs-and-one-billion-for-railways-AJp00rVC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · PRODUKTE",
+   "title": "Claude Ship: Claude prüft, repariert und genehmigt Code-Änderungen",
+   "url": "https://claude.com/resources/articles/introducing-claude-ship"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "REDDITI · PARTECIPAZIONI",
+   "title": "Rivalutazione delle partecipazioni: la scelta va fatta entro oggi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1133869_rivalutazione_delle_partecipazioni_da_considerare_alla_luce_dei.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "RISCOSSIONE · SERVIZI",
+   "title": "Entrate e Riscossione: da oggi le richieste telefoniche passano tra call center",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/su-fisco-e-cartelle-assistenza-telefonica-piu-mirata-30-novembre-AJ4hpzVC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "DIRITTO · SOCIETÀ",
+   "title": "Società di persone: a fine anno occhio a quote e utili",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/societa-persone-test-fine-anno-riassetti-e-partecipazioni-utili-AJmq72QC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · AGEVOLAZIONI",
+   "title": "Bonus mamme fino a 720 euro anche per le professioniste",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/bonus-mamme-autonome-reddito-fino-40mila-euro-AJScE6UC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "REDDITI · LAVORO AUTONOMO",
+   "title": "Omaggi dei professionisti deducibili entro l'1% dei compensi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1132948_omaggi_dei_professionisti_deducibili_nel_limite_dell_1_dei_compensi.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "FISCO · COMPLIANCE",
+   "title": "Adempimento collaborativo: ravvedimento guidato in consultazione fino al 24 dicembre",
+   "url": "https://www.eutekne.info/Sezioni/Art_1133874_ravvedimento_guidato_nell_adempimento_collaborativo_in_consultazione.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CRISI D'IMPRESA · TRIBUTI LOCALI",
+   "title": "Crisi d'impresa: transazione fiscale anche sui tributi degli enti locali",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/crisi-d-impresa-e-tributi-locali-test-convenienza-la-transazione-fiscale-AJIP1wUC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "JUSTIZ · ÖSTERREICH",
-   "title": "Benko muss nach weiterem Urteil drei Jahre in Haft",
-   "url": "https://www.handelsblatt.com/unternehmen/management/signa-drei-jahre-haft-fuer-benko-nach-weiterem-urteil/100273347.html"
+   "kicker": "MITTELSTAND · DEUTSCHLAND",
+   "title": "Stimmung im deutschen Mittelstand erstmals seit Jahren über dem Durchschnitt",
+   "url": "https://www.handelsblatt.com/unternehmen/mittelstand/umfrage-mittelstand-blickt-wieder-optimistischer-auf-die-geschaefte/100273426.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEIT · ITALIEN",
-   "title": "EssilorLuxottica: Fast jeder zweite Mitarbeiter wird Aktionär",
-   "url": "https://en.ilsole24ore.com/art/essilux-employee-invests-in-the-group-and-becomes-a-shareholder-AJOv3TTC"
+   "kicker": "DIGITALISIERUNG · ITALIEN",
+   "title": "SPID: Neues Dashboard zeigt Bürgern alle ihre digitalen Identitäten",
+   "url": "https://en.ilsole24ore.com/art/spid-via-cruscotto-tenere-traccia-proprie-identita-digitali-AJKx01UC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "LEBENSMITTEL · ITALIEN",
-   "title": "Princes verdoppelt Tomatenverarbeitung im apulischen Werk Foggia",
-   "url": "https://en.ilsole24ore.com/art/princes-industrial-tomato-processing-doubles-the-volume-processed-in-puglia-AJhVIsTC"
+   "kicker": "AUSSENHANDEL · DEUTSCHLAND",
+   "title": "Deutsche Exporte nach Lateinamerika steigen 2026 um 4,8 Prozent",
+   "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-deutsche-exporte-nach-lateinamerika-legen-2026-zu/100273516.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · DATENSCHUTZ",
+   "title": "Zero Data Retention mit zusätzlichem Missbrauchsschutz jetzt in der Beta",
+   "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · VERTRAUEN",
+   "title": "Anthropic weist Vorwurf zurück, Claude sabotiere absichtlich Arbeit",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "REGULIERUNG · USA",
+   "title": "Trump will „Superintelligenz“ statt „KI“ für Unternehmen vorschreiben",
+   "url": "https://www.handelsblatt.com/politik/international/ki-trump-will-begriff-super-intelligence-zur-pflicht-machen/100273519.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "RECHT · MARKT",
+   "title": "OpenAI verklagt Apple wegen Drucks auf Zulieferer",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
   }
  ]
 }
