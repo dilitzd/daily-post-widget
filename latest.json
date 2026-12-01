@@ -1,109 +1,85 @@
 {
- "issue": 56,
- "date": "Montag, 30. November 2026",
- "updated": "2026-11-30T05:50:54Z",
+ "issue": 57,
+ "date": "Dienstag, 1. Dezember 2026",
+ "updated": "2026-12-01T05:51:11Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · DETRAZIONE",
-   "title": "IVA, per ANC e Confimi l'Italia può salvare la detrazione retroattiva",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133850_per_anc_e_confimi_l_italia_ha_margini_per_salvare_la_detrazione.aspx"
+   "kicker": "MANOVRA 2027 · BONUS EDILIZI",
+   "title": "Manovra 2027: bonus casa al 50% e 36%, nuovi tetti per l'energia",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-indirette/il-ddl-bilancio-2027-ridisegna-aliquote-e-tetti-dei-bonus-edilizi/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INFRASTRUKTUR · ITALIEN",
-   "title": "Italiens Infrastrukturdekret: 300 Millionen gegen Baukosten, eine Milliarde für Bahn",
-   "url": "https://en.ilsole24ore.com/art/infrastructure-decree-approved-300-million-for-rising-material-costs-and-one-billion-for-railways-AJp00rVC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · PRODUKTE",
-   "title": "Claude Ship: Claude prüft, repariert und genehmigt Code-Änderungen",
-   "url": "https://claude.com/resources/articles/introducing-claude-ship"
+   "kicker": "KONJUNKTUR · ITALIEN",
+   "title": "Energie ist der größte Kostentreiber für Italiens Unternehmen",
+   "url": "https://en.ilsole24ore.com/art/for-businesses-energy-accounts-for-53-per-cent-of-costs-and-is-the-most-significant-cost-factor-AJUzZrUC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REDDITI · PARTECIPAZIONI",
-   "title": "Rivalutazione delle partecipazioni: la scelta va fatta entro oggi",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133869_rivalutazione_delle_partecipazioni_da_considerare_alla_luce_dei.aspx"
+   "kicker": "PROFESSIONI · VISTO DI CONFORMITÀ",
+   "title": "Visto di conformità: dall'11 gennaio rinnovo polizza solo via Vi.diCo.Web",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/11/30/visto-di-conformita-dal-2027-rinnovo-della-polizza-tramite-il-servizio-vi.dico.web"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · SERVIZI",
-   "title": "Entrate e Riscossione: da oggi le richieste telefoniche passano tra call center",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/su-fisco-e-cartelle-assistenza-telefonica-piu-mirata-30-novembre-AJ4hpzVC"
+   "kicker": "REDDITI · IMPATRIATI",
+   "title": "Partita IVA forfetaria non avviata: impatriati ancora possibili",
+   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/partita-iva-aperta-in-forfetario-possibile-il-passaggio-al-regime-impatriati-in-caso-di-attivita-non-ancora-avviata/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "PROFESSIONI · CESSIONE STUDIO",
+   "title": "Cessione di clientela o di studio: due regimi fiscali diversi",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-sul-reddito/cessione-della-clientela-e-cessione-dello-studio-2-realizzi-2-regimi-fiscali/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · INCENTIVI",
+   "title": "Assunzioni agevolate: da oggi vacancy obbligatoria sul SIISL",
+   "url": "https://www.eutekne.info/Sezioni/Art_1133643_da_domani_obbligo_di_pubblicazione_preventiva_o_contestuale_delle.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "TRIBUTI LOCALI · SOGGIORNO",
+   "title": "Imposta di soggiorno: in manovra la proroga della maggiorazione",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/11/30/imposta-di-soggiorno-2027-in-manovra-la-proroga-della-maggiorazione-giubileo/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CONTENZIOSO · GIURISDIZIONE",
+   "title": "Sezioni Unite: le liti sul ticket sanitario al giudice tributario",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/11/30/ticket-sanitario.-le-controversie-spettano-al-giudice-tributario"
   },
   {
    "block": "Notizie fiscali",
    "kicker": "DIRITTO · SOCIETÀ",
-   "title": "Società di persone: a fine anno occhio a quote e utili",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/societa-persone-test-fine-anno-riassetti-e-partecipazioni-utili-AJmq72QC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · AGEVOLAZIONI",
-   "title": "Bonus mamme fino a 720 euro anche per le professioniste",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/bonus-mamme-autonome-reddito-fino-40mila-euro-AJScE6UC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "REDDITI · LAVORO AUTONOMO",
-   "title": "Omaggi dei professionisti deducibili entro l'1% dei compensi",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132948_omaggi_dei_professionisti_deducibili_nel_limite_dell_1_dei_compensi.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCO · COMPLIANCE",
-   "title": "Adempimento collaborativo: ravvedimento guidato in consultazione fino al 24 dicembre",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133874_ravvedimento_guidato_nell_adempimento_collaborativo_in_consultazione.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · TRIBUTI LOCALI",
-   "title": "Crisi d'impresa: transazione fiscale anche sui tributi degli enti locali",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/crisi-d-impresa-e-tributi-locali-test-convenienza-la-transazione-fiscale-AJIP1wUC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "MITTELSTAND · DEUTSCHLAND",
-   "title": "Stimmung im deutschen Mittelstand erstmals seit Jahren über dem Durchschnitt",
-   "url": "https://www.handelsblatt.com/unternehmen/mittelstand/umfrage-mittelstand-blickt-wieder-optimistischer-auf-die-geschaefte/100273426.html"
+   "title": "Rendicontazione di sostenibilità: procedure documentate tutelano gli amministratori",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/la-responsabilita-degli-amministratori-nella-rendicontazione-di-sostenibilita/"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "DIGITALISIERUNG · ITALIEN",
-   "title": "SPID: Neues Dashboard zeigt Bürgern alle ihre digitalen Identitäten",
-   "url": "https://en.ilsole24ore.com/art/spid-via-cruscotto-tenere-traccia-proprie-identita-digitali-AJKx01UC"
+   "title": "Italiens Cloud-Strategie 2027–2029 soll Abhängigkeit von US-Anbietern senken",
+   "url": "https://en.ilsole24ore.com/art/cloud-beacon-government-domain-big-tech-map-the-public-administration-AJPJO1VC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "AUSSENHANDEL · DEUTSCHLAND",
-   "title": "Deutsche Exporte nach Lateinamerika steigen 2026 um 4,8 Prozent",
-   "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-deutsche-exporte-nach-lateinamerika-legen-2026-zu/100273516.html"
+   "kicker": "TOURISMUS · ITALIEN",
+   "title": "Ski-Weltcup bringt Italien rund 186 Millionen Euro Umsatz",
+   "url": "https://en.ilsole24ore.com/art/alpine-skiing-world-cup-italian-stages-generate-an-economic-impact-of-186-million-AJv3osVC"
   },
   {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · DATENSCHUTZ",
-   "title": "Zero Data Retention mit zusätzlichem Missbrauchsschutz jetzt in der Beta",
-   "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+   "block": "Wirtschaftsnews",
+   "kicker": "ENERGIEPOLITIK · DEUTSCHLAND",
+   "title": "Koalition einigt sich auf Ökostrom-Reform und Netzpaket",
+   "url": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html"
   },
   {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · VERTRAUEN",
-   "title": "Anthropic weist Vorwurf zurück, Claude sabotiere absichtlich Arbeit",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · USA",
-   "title": "Trump will „Superintelligenz“ statt „KI“ für Unternehmen vorschreiben",
-   "url": "https://www.handelsblatt.com/politik/international/ki-trump-will-begriff-super-intelligence-zur-pflicht-machen/100273519.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · MARKT",
-   "title": "OpenAI verklagt Apple wegen Drucks auf Zulieferer",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+   "block": "Wirtschaftsnews",
+   "kicker": "KONJUNKTUR · DEUTSCHLAND",
+   "title": "Tankrabatt drückt deutsche Inflation im November auf 2,6 Prozent",
+   "url": "https://www.wiwo.de/politik/konjunktur/tankrabatt-wirkt-inflationsrate-in-deutschland-sinkt-im-november/100273782.html"
   }
  ]
 }
