@@ -1103,5 +1103,50 @@
     "datum": "2026-12-01",
     "typ": "bau",
     "wert": "Himmelstempel"
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "artikel",
+    "wert": "https://nationalgeographic.de/umwelt/2026/12/diese-aepfel-sind-nicht-perfekt-und-gerade-deshalb-so-faszinierend/"
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "ort",
+    "wert": "Bagan"
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "fakt",
+    "wert": "In Deutschland kamen 2025 rund 654.300 Kinder zur Welt, 3,4 % weniger als 2024."
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "fakt",
+    "wert": "Deutschlands Importpreise lagen im Oktober 2026 um 12,2 % über dem Vorjahresmonat, getrieben von Energie."
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "fakt",
+    "wert": "Die Atlantik-Hurrikansaison 2026 brachte nur zehn benannte Stürme und einen einzigen Hurrikan."
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "wiki",
+    "wert": "Schlacht bei Austerlitz"
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "bild",
+    "wert": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg/1280px-White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg"
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "bildkat",
+    "wert": "Tiere"
+  },
+  {
+    "datum": "2026-12-02",
+    "typ": "bau",
+    "wert": "Bauhausgebäude Dessau"
   }
 ]
