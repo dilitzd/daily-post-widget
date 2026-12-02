@@ -1,85 +1,121 @@
 {
- "issue": 57,
- "date": "Dienstag, 1. Dezember 2026",
- "updated": "2026-12-01T05:51:11Z",
+ "issue": 58,
+ "date": "Mittwoch, 2. Dezember 2026",
+ "updated": "2026-12-02T05:51:50Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "MANOVRA 2027 · BONUS EDILIZI",
-   "title": "Manovra 2027: bonus casa al 50% e 36%, nuovi tetti per l'energia",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-indirette/il-ddl-bilancio-2027-ridisegna-aliquote-e-tetti-dei-bonus-edilizi/"
+   "kicker": "RISCOSSIONE · ROTTAMAZIONE",
+   "title": "Rottamazione-quinquies dei tributi locali: domande entro il 15 dicembre",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/ultimi-giorni-la-rottamazione-quinquies-enti-territoriali-AJ3gWNXC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONJUNKTUR · ITALIEN",
-   "title": "Energie ist der größte Kostentreiber für Italiens Unternehmen",
-   "url": "https://en.ilsole24ore.com/art/for-businesses-energy-accounts-for-53-per-cent-of-costs-and-is-the-most-significant-cost-factor-AJUzZrUC"
+   "kicker": "FINANZPOLITIK · ITALIEN",
+   "title": "EZB warnt: Italiens Haushalt 2027 belastet Banken und Kreditvergabe",
+   "url": "https://en.ilsole24ore.com/art/ecb-measures-banking-regulations-risks-to-the-economy-and-credit-AJGPlYXC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · REGULIERUNG",
+   "title": "Amodei fordert KI-Gesetze und verschiebt das Training des nächsten Modells",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "PROFESSIONI · VISTO DI CONFORMITÀ",
-   "title": "Visto di conformità: dall'11 gennaio rinnovo polizza solo via Vi.diCo.Web",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/11/30/visto-di-conformita-dal-2027-rinnovo-della-polizza-tramite-il-servizio-vi.dico.web"
+   "kicker": "IVA · REVERSE CHARGE",
+   "title": "Reverse charge su cellulari, certificati e quote CO2 prorogato al 2030",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134088_proroga_al_2030_per_il_reverse_charge_su_specifiche_operazioni.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REDDITI · IMPATRIATI",
-   "title": "Partita IVA forfetaria non avviata: impatriati ancora possibili",
-   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/partita-iva-aperta-in-forfetario-possibile-il-passaggio-al-regime-impatriati-in-caso-di-attivita-non-ancora-avviata/"
+   "kicker": "LAVORO · FRINGE BENEFIT",
+   "title": "Auto aziendali: fringe benefit più alto del 5% su tutto il 2026",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/auto-aziendali-arriva-l-aumento-5percento-valore-tutto-2026-AJ3dbeXC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "PROFESSIONI · CESSIONE STUDIO",
-   "title": "Cessione di clientela o di studio: due regimi fiscali diversi",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-sul-reddito/cessione-della-clientela-e-cessione-dello-studio-2-realizzi-2-regimi-fiscali/"
+   "kicker": "SANZIONI · IVA",
+   "title": "Violazioni IVA: il ravvedimento può costare più dell'accertamento",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/violazioni-iva-ravvedimento-costa-piu-dell-accertamento-AJ8YjQXC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · INCENTIVI",
-   "title": "Assunzioni agevolate: da oggi vacancy obbligatoria sul SIISL",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133643_da_domani_obbligo_di_pubblicazione_preventiva_o_contestuale_delle.aspx"
+   "kicker": "IMPRESE · RIVALUTAZIONE",
+   "title": "Rivalutazione dei beni d'impresa: dopo la prima rata non si torna indietro",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134090_la_rivalutazione_dei_beni_d_impresa_si_perfeziona_con_il_pagamento.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "TRIBUTI LOCALI · SOGGIORNO",
-   "title": "Imposta di soggiorno: in manovra la proroga della maggiorazione",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/11/30/imposta-di-soggiorno-2027-in-manovra-la-proroga-della-maggiorazione-giubileo/"
+   "kicker": "CRISI D'IMPRESA · SOVRAINDEBITAMENTO",
+   "title": "Codice della crisi: sei modifiche in vigore senza norme transitorie",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/esdebitazione-platea-e-piu-ristretta-cambia-soglia-dell-incapiente-AJJXLOXC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CONTENZIOSO · GIURISDIZIONE",
-   "title": "Sezioni Unite: le liti sul ticket sanitario al giudice tributario",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/11/30/ticket-sanitario.-le-controversie-spettano-al-giudice-tributario"
+   "kicker": "BILANCIO · OIC",
+   "title": "OIC per micro e piccole imprese: semplificare senza perdere informazioni",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/controllo/oic-imprese-minori-quali-criticita/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DIRITTO · SOCIETÀ",
-   "title": "Rendicontazione di sostenibilità: procedure documentate tutelano gli amministratori",
-   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/la-responsabilita-degli-amministratori-nella-rendicontazione-di-sostenibilita/"
+   "kicker": "POLITICA FISCALE · AGEVOLAZIONI",
+   "title": "Censimento dei crediti d'imposta per tagliare 7,5 miliardi di agevolazioni",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/censimento-sconti-tagliare-75-miliardi-agevolazioni-fiscale-AJNdXOXC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "DIGITALISIERUNG · ITALIEN",
-   "title": "Italiens Cloud-Strategie 2027–2029 soll Abhängigkeit von US-Anbietern senken",
-   "url": "https://en.ilsole24ore.com/art/cloud-beacon-government-domain-big-tech-map-the-public-administration-AJPJO1VC"
+   "kicker": "RENTE · ITALIEN",
+   "title": "Mindestrenten 2027: real nur 1,88 Prozent mehr für 1,7 Millionen",
+   "url": "https://en.ilsole24ore.com/art/minimum-pensions-in-2027-increase-almost-halved-17-million-pensioners-without-a-top-up-real-revaluation-falls-to-188-per-cent-AJOTcUXC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "TOURISMUS · ITALIEN",
-   "title": "Ski-Weltcup bringt Italien rund 186 Millionen Euro Umsatz",
-   "url": "https://en.ilsole24ore.com/art/alpine-skiing-world-cup-italian-stages-generate-an-economic-impact-of-186-million-AJv3osVC"
+   "kicker": "UNTERNEHMEN · ITALIEN",
+   "title": "Juventus-Aktie halbiert: Exor stützt Kapitalerhöhung von 200 Millionen",
+   "url": "https://en.ilsole24ore.com/art/juventus-shares-fall-champions-league-hopes-fade-further-and-the-issue-of-recapitalisation-AJ80odXC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIEPOLITIK · DEUTSCHLAND",
-   "title": "Koalition einigt sich auf Ökostrom-Reform und Netzpaket",
-   "url": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html"
+   "kicker": "INDUSTRIE · DEUTSCHLAND",
+   "title": "Ford beendet 2028 den Fahrzeugbau in Köln, 2.300 Stellen betroffen",
+   "url": "https://www.wiwo.de/unternehmen/auto/ford-chef-in-europa-deutschland-ist-der-teuerste-standort-in-der-welt/100274056.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONJUNKTUR · DEUTSCHLAND",
-   "title": "Tankrabatt drückt deutsche Inflation im November auf 2,6 Prozent",
-   "url": "https://www.wiwo.de/politik/konjunktur/tankrabatt-wirkt-inflationsrate-in-deutschland-sinkt-im-november/100273782.html"
+   "kicker": "KLIMASCHUTZ · MITTELSTAND",
+   "title": "KfW: Klimaschutzinvestitionen steigen, doch der Mittelstand spart",
+   "url": "https://www.handelsblatt.com/politik/deutschland/kfw-studie-klimaschutzinvestitionen-steigen-aber-mittelstand-spart/100273943.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · SICHERHEIT",
+   "title": "Claude findet 18 Jahre alte Lücke in Server-Firmware",
+   "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · KRYPTOGRAFIE",
+   "title": "Theoretischer Quantenangriff auf Gitter-Kryptografie, aber keine akute Gefahr",
+   "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "REGULIERUNG · MARKT",
+   "title": "OpenAI fordert ebenfalls Grenzen für KI, aber ohne Details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "RECHT · DATENSCHUTZ",
+   "title": "Google trennt Suchverlauf vom KI-Training",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+  },
+  {
+   "block": "Box",
+   "kicker": "USECASE DER WOCHE · TAXATION",
+   "title": "Steuerplanung: KI-Recherche liefert komplexe Antworten in zwei Stunden",
+   "url": "https://www.journalofaccountancy.com/news/2026/aug/real-life-ways-small-firms-use-ai.html"
   }
  ]
 }
