@@ -1148,5 +1148,50 @@
     "datum": "2026-12-02",
     "typ": "bau",
     "wert": "Bauhausgebäude Dessau"
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "artikel",
+    "wert": "https://www.scinexx.de/news/kosmos/gaia-hat-das-erdnaechste-schwarze-loch-entdeckt/"
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "ort",
+    "wert": "Meteora"
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "fakt",
+    "wert": "Bevölkerung: 2025 lebten in Südtirol rund 306.600 Menschen in Gemeinden unter 10.000 Einwohnern."
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Italiens Quote offener Stellen stieg im dritten Quartal 2026 auf 1,6 Prozent."
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "fakt",
+    "wert": "Klima: Die CO₂-Konzentration erreichte 2025 rund 426,8 ppm, 53 Prozent über vorindustriellem Niveau."
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "wiki",
+    "wert": "Herztransplantation"
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg/1280px-Chimney_Rock_Trail_Point_Reyes_December_2016_009.jpg"
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "bildkat",
+    "wert": "Natur"
+  },
+  {
+    "datum": "2026-12-03",
+    "typ": "bau",
+    "wert": "Seagram Building"
   }
 ]
