@@ -1,121 +1,85 @@
 {
- "issue": 58,
- "date": "Mittwoch, 2. Dezember 2026",
- "updated": "2026-12-02T05:51:50Z",
+ "issue": 59,
+ "date": "Donnerstag, 3. Dezember 2026",
+ "updated": "2026-12-03T05:51:08Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · ROTTAMAZIONE",
-   "title": "Rottamazione-quinquies dei tributi locali: domande entro il 15 dicembre",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/ultimi-giorni-la-rottamazione-quinquies-enti-territoriali-AJ3gWNXC"
+   "kicker": "MANOVRA 2027 · SOCIETÀ",
+   "title": "Assegnazione agevolata e trasformazione in società semplice tornano nel 2027",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/operazioni-straordinarie/assegnazione-agevolata-e-trasformazione-la-legge-di-bilancio-2027-riapre-i-termini/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "FINANZPOLITIK · ITALIEN",
-   "title": "EZB warnt: Italiens Haushalt 2027 belastet Banken und Kreditvergabe",
-   "url": "https://en.ilsole24ore.com/art/ecb-measures-banking-regulations-risks-to-the-economy-and-credit-AJGPlYXC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · REGULIERUNG",
-   "title": "Amodei fordert KI-Gesetze und verschiebt das Training des nächsten Modells",
-   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   "kicker": "FINANZMÄRKTE · USA",
+   "title": "Investorenlegende Warren Buffett ist mit 96 Jahren gestorben",
+   "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · REVERSE CHARGE",
-   "title": "Reverse charge su cellulari, certificati e quote CO2 prorogato al 2030",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134088_proroga_al_2030_per_il_reverse_charge_su_specifiche_operazioni.aspx"
+   "kicker": "ACCERTAMENTO · SOSPENSIONE FERIALE",
+   "title": "Dicembre senza avvisi bonari e lettere di compliance",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/fisco-pausa-dicembre-comunicazioni-e-lettere-compliance-sospese-fino-fine-2026-AJwyDXYC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · FRINGE BENEFIT",
-   "title": "Auto aziendali: fringe benefit più alto del 5% su tutto il 2026",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/auto-aziendali-arriva-l-aumento-5percento-valore-tutto-2026-AJ3dbeXC"
+   "kicker": "LAVORO · REDDITI",
+   "title": "Rinnovi contrattuali: imposta sostitutiva del 5% anche sugli arretrati",
+   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/rinnovi-contrattuali-imposta-sostitutiva-del-5-anche-su-arretrati-e-nuove-componenti-retributive/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "SANZIONI · IVA",
-   "title": "Violazioni IVA: il ravvedimento può costare più dell'accertamento",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/violazioni-iva-ravvedimento-costa-piu-dell-accertamento-AJ8YjQXC"
+   "kicker": "IMPRESE · AGEVOLAZIONI 4.0",
+   "title": "Iperammortamento: senza comunicazione al GSE entro il 31 dicembre niente deduzione",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/iperammortamento-mancato-invio-comunicazione-blocca-deduzione-AJHBZbYC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IMPRESE · RIVALUTAZIONE",
-   "title": "Rivalutazione dei beni d'impresa: dopo la prima rata non si torna indietro",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134090_la_rivalutazione_dei_beni_d_impresa_si_perfeziona_con_il_pagamento.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · RESIDENZA",
+   "title": "Società esterovestite: dal 2027 nuove norme nel TUIR e nuove sanzioni",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/societa-esterovestite-verifiche-e-sanzioni-dal-2027/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · SOVRAINDEBITAMENTO",
-   "title": "Codice della crisi: sei modifiche in vigore senza norme transitorie",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/esdebitazione-platea-e-piu-ristretta-cambia-soglia-dell-incapiente-AJJXLOXC"
+   "kicker": "REGISTRO · PRIMA CASA",
+   "title": "Prima casa: la rettifica successiva non sana la falsa residenza",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/prima-casa-rettifica-non-sana-falsa-residenza-rogito-AJOqNmYC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "BILANCIO · OIC",
-   "title": "OIC per micro e piccole imprese: semplificare senza perdere informazioni",
-   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/controllo/oic-imprese-minori-quali-criticita/"
+   "kicker": "DOGANE · CBAM",
+   "title": "CBAM esteso dal 2028 ai prodotti con acciaio e alluminio",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/cbam-2028-estesa-prodotti-contenenti-acciaio-e-alluminio-AJAlSfYC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "POLITICA FISCALE · AGEVOLAZIONI",
-   "title": "Censimento dei crediti d'imposta per tagliare 7,5 miliardi di agevolazioni",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/censimento-sconti-tagliare-75-miliardi-agevolazioni-fiscale-AJNdXOXC"
+   "kicker": "DIRITTO · SOCIETÀ",
+   "title": "Trattenere gli utili è una scelta imprenditoriale legittima",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134490_non_distribuire_gli_utili_e_una_scelta_imprenditoriale.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "RENTE · ITALIEN",
-   "title": "Mindestrenten 2027: real nur 1,88 Prozent mehr für 1,7 Millionen",
-   "url": "https://en.ilsole24ore.com/art/minimum-pensions-in-2027-increase-almost-halved-17-million-pensioners-without-a-top-up-real-revaluation-falls-to-188-per-cent-AJOTcUXC"
+   "kicker": "AUTOMARKT · ITALIEN",
+   "title": "Italiens Automarkt wächst im November um 5,2 Prozent, Händler skeptisch",
+   "url": "https://en.ilsole24ore.com/art/the-italian-car-market-grows-by-52-per-cent-but-slows-by-8-per-cent-in-january-AJRBeUYC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · ITALIEN",
-   "title": "Juventus-Aktie halbiert: Exor stützt Kapitalerhöhung von 200 Millionen",
-   "url": "https://en.ilsole24ore.com/art/juventus-shares-fall-champions-league-hopes-fade-further-and-the-issue-of-recapitalisation-AJ80odXC"
+   "kicker": "IMMOBILIEN · ITALIEN",
+   "title": "Nomisma: Weniger Immobilienverkäufe 2026, Preise und Mieten steigen",
+   "url": "https://en.ilsole24ore.com/art/property-sales-expected-to-fall-by-11-per-cent-in-2026-whilst-prices-and-rents-are-set-to-rise-AJKrd6XC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "Ford beendet 2028 den Fahrzeugbau in Köln, 2.300 Stellen betroffen",
-   "url": "https://www.wiwo.de/unternehmen/auto/ford-chef-in-europa-deutschland-ist-der-teuerste-standort-in-der-welt/100274056.html"
+   "kicker": "ENERGIE · ITALIEN",
+   "title": "Stromanbieter in Italien jetzt binnen eines Werktags wechselbar",
+   "url": "https://en.ilsole24ore.com/art/electricity-bills-the-24-hour-supplier-switch-comes-into-effect-today-heres-whats-changing-AJ2GaEYC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KLIMASCHUTZ · MITTELSTAND",
-   "title": "KfW: Klimaschutzinvestitionen steigen, doch der Mittelstand spart",
-   "url": "https://www.handelsblatt.com/politik/deutschland/kfw-studie-klimaschutzinvestitionen-steigen-aber-mittelstand-spart/100273943.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "Claude findet 18 Jahre alte Lücke in Server-Firmware",
-   "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · KRYPTOGRAFIE",
-   "title": "Theoretischer Quantenangriff auf Gitter-Kryptografie, aber keine akute Gefahr",
-   "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · MARKT",
-   "title": "OpenAI fordert ebenfalls Grenzen für KI, aber ohne Details",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · DATENSCHUTZ",
-   "title": "Google trennt Suchverlauf vom KI-Training",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-  },
-  {
-   "block": "Box",
-   "kicker": "USECASE DER WOCHE · TAXATION",
-   "title": "Steuerplanung: KI-Recherche liefert komplexe Antworten in zwei Stunden",
-   "url": "https://www.journalofaccountancy.com/news/2026/aug/real-life-ways-small-firms-use-ai.html"
+   "kicker": "KONJUNKTUR · EUROZONE",
+   "title": "Inflation im Euroraum sinkt im November auf 3,7 Prozent",
+   "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-inflation-im-euroraum-faellt-auf-37-prozent-ezbzinserhoehung-erwartet/100274075.html"
   }
  ]
 }
