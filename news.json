@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:52:43+01:00",
+  "updated": "2026-12-04T18:50:38+01:00",
   "zitat": {
     "text": "Leben Sie jetzt die Fragen. Vielleicht leben Sie dann allmählich, ohne es zu merken, eines fernen Tages in die Antwort hinein.",
     "original": "",
@@ -93,289 +93,305 @@
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Trump erwägt Ablösung von Pentagon-Chef Hegseth",
-          "satz": "Als mögliche Nachfolger gelten unter anderem CIA-Direktor Ratcliffe und Senator Dan Sullivan.",
-          "text": "Laut Washington Post sondiert Trump intern, wer Verteidigungsminister Hegseth ersetzen könnte; öffentlich verteidigt er ihn. Hegseth gilt als Gesicht des Iran-Kriegs, den Republikaner mitverantwortlich für ihre Niederlagen bei den Zwischenwahlen machen. Ab Januar kontrollieren die Demokraten beide Kammern, was die Bestätigung eines Nachfolgers erschwert.",
-          "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/hegseth-sempre-piu-in-bilico-trump-sonda-i-suoi-su-come-sostituirlo_ba7ed8f8-9bd9-46a6-86c1-b1a3921f4aed.html",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "EU verschärft Visaregeln für russische Staatsbürger",
-          "satz": "Frühere Kämpfer sollen rasch Einreisesperren erhalten, Touristenvisa werden deutlich strenger geprüft.",
-          "text": "Die Justiz- und Innenminister der 27 EU-Staaten einigten sich politisch auf acht Empfehlungen, darunter schärfere Kontrollen aller Anträge. Laut Kommissar Brunner sank die Zahl der Schengen-Visa für Russen seit Kriegsbeginn von rund vier Millionen auf etwa eine halbe Million. Eine Reform des EU-Visakodex könnte Anfang nächsten Jahres folgen.",
-          "quelle": "ANSA",
-          "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/03/i-27-stringono-sui-visti-ai-russi-stop-ai-combattenti-e-limiti-al-turismo_3179d668-f4e9-449f-b997-7388784e2d67.html",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "Saddam Haftar a Roma, vertice con tre ministri",
-          "satz": "Sul tavolo sicurezza nel Mediterraneo, migrazione irregolare e unificazione delle istituzioni libiche.",
-          "text": "Il vicecomandante dell'Esercito nazionale libico incontra Tajani, Piantedosi e Crosetto: è la prima visita in Italia dalla nomina dell'agosto 2025. Arriva dopo l'attacco con droni navali a navi russe a Bengasi, attribuito a elementi ucraini, che ha ucciso due soldati libici. Si parlerà anche di cooperazione su difesa ed economia.",
+          "titel": "Hormuz, tre petroliere colpite da mine navali",
+          "satz": "Secondo il New York Times, Netanyahu spinge Trump verso un'operazione militare devastante contro l'Iran.",
+          "text": "Le Guardie della Rivoluzione iraniane riferiscono che tre petroliere hanno urtato mine navali nello Stretto di Hormuz. Intanto una nave legata a Teheran tenta di forzare il blocco navale USA nel Golfo di Oman. L'escalation minaccia una delle principali rotte energetiche mondiali.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/saddam-haftar-in-rome-meets-tajani-piantedosi-and-crosetto-ukrainian-attacks-in-libya-AJc4BsaC",
-          "datum": "2026-12-03"
+          "url": "https://en.ilsole24ore.com/art/nyt-netanyahu-urges-trump-to-launch-a-devastating-military-operation-against-iran-AJ1buubC",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "Herzog: Israele all'avanguardia nelle tecnologie di difesa",
-          "satz": "Il presidente israeliano ha citato a Tel Aviv il motto latino «si vis pacem, para bellum».",
-          "text": "Alla Defence Tech Week dell'Università di Tel Aviv, Herzog ha detto che i valori democratici sono minacciati e che chi viene attaccato deve potersi difendere. Ha chiesto a Israele di restare in prima linea su IA, sistemi autonomi, quantum e spazio. Le innovazioni israeliane, ha aggiunto, servono anche ai partner, soprattutto agli Stati Uniti.",
+          "titel": "Sarov, incidente nucleare russo: cinque morti",
+          "satz": "Mosca esclude rischi per ambiente e popolazione; i sensori europei non rilevano anomalie radiologiche.",
+          "text": "Nel centro nucleare federale di Sarov, a circa 400 km da Mosca, cinque dipendenti sono morti durante lavori di manutenzione. Secondo le autorità l'incendio è spento e gli impianti con materiale fissile non sono coinvolti. La Farnesina segue la situazione, l'ISIN non registra anomalie.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/isaac-herzog-si-vis-pacem-para-bellum-AJUrbbaC",
-          "datum": "2026-12-03"
+          "url": "https://en.ilsole24ore.com/art/accident-at-russian-nuclear-site-5-staff-members-killed-AJaEUybC",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Kiev riceve 1,8 miliardi Ue per difesa aerea",
+          "satz": "La tranche fa parte del prestito europeo da 90 miliardi e finanzia droni, munizioni e sistemi SAMP/T.",
+          "text": "La Commissione europea ha erogato 1,79 miliardi di euro all'Ucraina, citando le urgenti esigenze militari del Paese. La tranche rientra nel prestito europeo da 90 miliardi e serve a droni, munizioni e sistemi di difesa aerea SAMP/T. Intanto Francia e Regno Unito hanno riunito 40 Paesi contro la flotta ombra russa.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/ukraine-drone-attacks-in-nizhny-novgorod-hit-russian-military-installations-AJSDLrbC",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Cina, regole etiche per i robot umanoidi",
+          "satz": "Vietato favorire la dipendenza emotiva; serve consenso esplicito per i contatti fisici intimi.",
+          "text": "Il ministero cinese dell'Industria ha proposto uno standard nazionale obbligatorio sul design etico dei robot umanoidi, in consultazione dal 3 al 9 dicembre. Le macchine dovranno dichiararsi tali, cifrare i dati biometrici e cancellarli periodicamente. Le norme riguardano un settore in rapida crescita, dall'assistenza domestica alla cura degli anziani.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/china-introduces-rules-for-humanoid-robots-no-emotional-dependence-and-consent-required-for-contact-AJs57qbC",
+          "datum": "2026-12-04"
         }
       ],
-      "hinweis": "Spiegel, NZZ, SZ, Economist und Il Sole IT-Ausgabe im Morgen-Test nicht lesbar (Freigabe verlangt). Rubrikseite en.ilsole24ore.com/sez/mondo freigabepflichtig, Il-Sole-Artikel über Suche gefunden. Ersatz: ANSA. tagesschau, Reuters, Deutschlandfunk: Suche mit Proxy-Fehler 400."
+      "hinweis": "Abendlauf: Spiegel, NZZ, SZ, Economist und Il Sole IT-Ausgabe nicht getestet. Rubrikseite en.ilsole24ore.com/sez/mondo sowie Ersatzquellen (tagesschau, Deutschlandfunk, ORF, ANSA) verlangten Freigabe; Il-Sole-Artikel über Suche/Startseite, alle 4 aus Il Sole 24 Ore."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Huang: Nvidia-Chips werden wohl geschmuggelt",
-          "satz": "Trump fordert eine harte Untersuchung, will Huang aber in Ruhe lassen, falls nichts herauskommt.",
-          "text": "Bei einer öffentlichen Anhörung im US-Senat sagte Nvidia-Chef Jensen Huang, er glaube, dass Computer mit Nvidia-Chips geschmuggelt würden; die Lieferkette sei kompliziert. Von großen Nvidia-Aktienkäufen Trumps und seiner Familie habe er nichts gewusst. Hintergrund ist eine mutmaßliche chinesische Spionageaffäre, die Rücktritte auslöste.",
-          "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/huang-ammette-credo-che-computer-con-i-chip-nvidia-vengano-contrabbandati_83439fea-4ebc-4350-844b-9cb6c13714ee.html",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "Niederlande wehren sich gegen US-Exportverbote für ASML",
-          "satz": "Das Parlament in Den Haag nennt den geplanten US-„Match Act“ Erpressung.",
-          "text": "Der Gesetzentwurf würde ASML auch Verkauf und Wartung weniger moderner DUV-Anlagen an China verbieten. China könnte in diesem Jahr rund ein Fünftel des ASML-Umsatzes ausmachen. Premier Rob Jetten will das Thema beim G20-Gipfel mit Trump ansprechen; der Kongress erwägt, das Gesetz noch vor Jahresende ins Verteidigungsgesetz aufzunehmen.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/chipkonzern-niederlande-laufen-sturm-gegen-us-verbote-fuer-asml/100274770.html",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "Big Tech: accelerare sulla crittografia post-quantistica",
-          "satz": "Amazon, Anthropic e Google chiedono di adottare al più presto gli standard del NIST.",
-          "text": "Le agenzie Usa avvertono che alcuni modelli di IA hanno risolto problemi matematici aperti, con possibili effetti sugli algoritmi attuali, ma escludono una minaccia immediata. L'Ue punta a migrare i sistemi ad alto rischio entro il 2030. Nel ciclo 2027-2029 la Bce valuterà la preparazione delle banche.",
+          "titel": "Nuova bufera su Nvidia, Piazza Affari sotto 50mila",
+          "satz": "Il Nasdaq perde circa il 2%, Bitcoin scende sotto 51mila dollari e il Brent cala del 2,4%.",
+          "text": "Il Ftse Mib chiude a -0,4% tra voci di un rinvio dei conti trimestrali Nvidia e timori che OpenAI manchi i ricavi attesi. Gli investitori ruotano verso la vecchia economia. Dati USA contrastanti: disoccupazione al 4% ma 6.000 posti persi; il mercato prevede due rialzi Fed.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/eight-big-tech-firms-call-for-the-transition-to-post-quantum-encryption-to-be-accelerated-AJhHFZaC",
+          "url": "https://en.ilsole24ore.com/art/new-storm-on-the-stock-market-nvidia-drags-down-milan-tech-index-which-slips-4-per-cent-to-below-50000-AJ5HJVcC",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Banca centrale cinese prepara 800 miliardi di yuan",
+          "satz": "L'immissione netta di 300 miliardi è la più ampia tramite questo strumento da ottobre 2025.",
+          "text": "La People's Bank of China offrirà circa 800 miliardi di yuan in pronti contro termine a tre mesi, a fronte di 500 miliardi in scadenza a dicembre. La mossa conferma la linea accomodante, con rendimenti dei titoli di Stato ai minimi e Borse in calo da mesi. Può sostenere le emissioni pubbliche di dicembre.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/chinas-central-bank-is-preparing-800-billion-yuan-in-liquidity-AJVJEsbC",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "UniCredit chiede la sfiducia al board di Commerzbank",
+          "satz": "Sette punti all'ordine del giorno, uno per ogni membro del consiglio, inclusa la Ceo Bettina Orlopp.",
+          "text": "UniCredit ha integrato la richiesta di assemblea straordinaria di Commerzbank con un voto di sfiducia verso ciascun membro del board. Per le regole tedesche, un voto approvato consente al consiglio di sorveglianza di revocare gli incarichi. UniCredit parla di passaggio procedurale, non di escalation, e punta a una transizione ordinata.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/commerzbank-and-unicredit-call-for-a-vote-of-no-confidence-in-seven-board-members-AJ2IA4aC",
           "datum": "2026-12-03"
         },
         {
-          "titel": "Antitrust indaga su Atm per i sovrapprezzi contactless",
-          "satz": "Dal gennaio 2025 milioni di acquisti con carta sarebbero stati maggiorati senza preavviso.",
-          "text": "L'Autorità garante della concorrenza ipotizza pratiche commerciali scorrette dell'azienda milanese dei trasporti, probabilmente legate a validazioni non riuscite. Fino a giugno 2026 rimborsi e contestazioni erano possibili solo di persona. Il 1° dicembre ci sono state ispezioni con la Guardia di Finanza; Atm si dice certa di aver agito correttamente.",
+          "titel": "Stellantis, tagli ai costi in anticipo sui tempi",
+          "satz": "Il Ceo Filosa prevede di raggiungere in anticipo l'obiettivo di 6 miliardi di risparmi nel 2028.",
+          "text": "Alla conferenza Goldman Sachs di Londra, Antonio Filosa ha detto che il Value Creation Programme procede più veloce del previsto. Il piano prevedeva 2,4 miliardi di risparmi a inizio 2027 e 6 miliardi a inizio 2028. Ora il gruppo deve accelerare su costi fissi e variabili, qualità, prezzi e volumi.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/antitrust-investigation-into-atm-in-milan-surcharge-on-contactless-payments-AJ5xohaC",
+          "url": "https://en.ilsole24ore.com/art/stellantis-filosa-outlines-cost-cutting-plans-targeting-6-billion-by-2028-AJJ0D3aC",
           "datum": "2026-12-03"
         }
       ],
-      "hinweis": "NZZ, SZ, Economist, WSJ und Il Sole IT-Ausgabe im Morgen-Test nicht lesbar (Freigabe verlangt). en.ilsole24ore.com/sez/economia und /sez/finanza freigabepflichtig, Il-Sole-Artikel über Suche. Ersatz: ANSA, Handelsblatt."
+      "hinweis": "Abendlauf: NZZ, SZ, Economist, WSJ und Il Sole IT-Ausgabe nicht getestet. Rubrikseiten en.ilsole24ore.com/sez/economia und /sez/finanza sowie Ersatzquellen (tagesschau, ANSA, Deutschlandfunk, ORF) verlangten Freigabe; Il-Sole-Artikel über Suche/Startseite, alle 4 aus Il Sole 24 Ore."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Eiszeitmenschen in Europa stärker vernetzt als gedacht",
-          "satz": "Ein 22.700 Jahre altes Genom aus Südwestfrankreich vereint drei Abstammungslinien, darunter eine aus Sibirien.",
-          "text": "Ein CNRS-Team hat in Nature sechs Genome von Jägern und Sammlern aus Südwestfrankreich ausgewertet. Die sibirische Komponente ist damit rund 10.000 Jahre früher in Europa belegt als bisher bekannt. Die Region war demnach kein unverändert besiedeltes Refugium, sondern erlebte mehrere Zuwanderungswellen.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/archaeologie/europas-eiszeitmenschen-waren-genetisch-viel-staerker-vernetzt-als-bisher-angenommen/",
+          "titel": "Gaia-Katalog verzeichnet 2,8 Milliarden Himmelsobjekte",
+          "satz": "Der vierte Datensatz der ESA-Mission umfasst rund 400 Terabyte und 26 Kandidaten für Schwarze Löcher.",
+          "text": "Die ESA hat mit Gaia DR4 Daten aus 5,5 Messjahren veröffentlicht, erstmals inklusive aller Einzelmessungen. Darunter sind 5,9 Millionen Doppelsterne, rund 7500 Kandidaten für Planetenbegleiter und Gaia BH21, das nächste bekannte Schwarze Loch. Der letzte Katalog mit allen 10,5 Messjahren soll frühestens 2030 erscheinen.",
+          "quelle": "Spektrum der Wissenschaft",
+          "url": "https://www.spektrum.de/news/neue-resultate-der-esa-mission-gaia/2345343",
           "datum": "2026-12-02"
         },
         {
-          "titel": "Satellitenradar findet 2.600 Jahre alten Bau in Ägypten",
-          "satz": "Unter Nilschlamm in der antiken Stadt Buto lag ein Lehmziegelbau mit zahlreichen Amuletten.",
-          "text": "Ägyptische Forscher spürten das rund 20 mal 25 Meter große Gebäude mit Sentinel-1-Radardaten und elektrischen Messungen im Nildelta auf. Eine gezielte Grabung bestätigte die Mauern aus der 26. Dynastie. Amulette und ein Opferbecken deuten auf kultische Nutzung; ob Tempel, Priesterhaus oder Grabanlage, ist aber offen.",
+          "titel": "Erbgut verrät zwei unbekannte Frühmenschenlinien",
+          "satz": "Bis zu 1,1 Prozent unseres Genoms stammen von einer Gruppe, die sich vor 800.000 Jahren abspaltete.",
+          "text": "Forschende der UC Berkeley analysierten mit der neuen Methode TRACE 503 heutige Genome, ohne fossile DNA zu benötigen. Eine zweite, rund 1,8 Millionen Jahre alte Linie gab offenbar DNA an Denisovaner weiter. Die Studie in Science zeigt, wie stark sich frühe Menschengruppen vermischten; welche Arten dahinterstecken, ist noch offen.",
           "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/archaeologie/satellitenradar-fuehrt-zu-einer-2-600-jahre-alten-struktur-unter-einer-antiken-aegyptischen-stadt/",
-          "datum": "2026-12-03"
+          "url": "https://www.scinexx.de/news/biowissen/unser-erbgut-verraet-zwei-unbekannte-fruehmenschenlinien/",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "FWF vergibt 26 Millionen für neue Forschungsgruppen",
-          "satz": "Fünf Spezialforschungsgruppen zu KI, Bildungsabbrüchen und Bodenkohlenstoff setzten sich unter 74 Bewerbungen durch.",
-          "text": "Der österreichische Wissenschaftsfonds FWF fördert erstmals Spezialforschungsgruppen, insgesamt mit 26 Millionen Euro über fünf Jahre. Das größte Budget von 6,9 Millionen Euro erhält die TU Wien für überprüfbare Sicherheit KI-gesteuerter autonomer Systeme. Das neue Format löst die bisherigen Spezialforschungsbereiche ab, die auslaufen.",
+          "titel": "Unter Supervulkan Toba lagern 180 Kubikkilometer Magma",
+          "satz": "Rund zwei Drittel davon gelten als mobilisierbar, eine Ausbruchsprognose leitet die Studie daraus nicht ab.",
+          "text": "Ein Team um Boris Kaus von der Universität Mainz durchleuchtete den Vulkan mit seismischem Rauschen und Modellen. Das Magma liegt 13 bis 16 Kilometer tief, etwa ein Dreißigstel der Menge der Eruption vor 74.000 Jahren. Die Daten sollen Gefahrenkarten verbessern; als Nächstes sind die Phlegräischen Felder bei Neapel geplant.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/unter-dem-toba-supervulkan-lagern-noch-180-kubikkilometer-magma/",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Ostafrika: 940 neue Arten in zehn Jahren beschrieben",
+          "satz": "Viele der Lebensräume sind laut WWF bereits durch Abholzung, Landwirtschaft und Klimawandel bedroht.",
+          "text": "Ein WWF-Bericht zählt für 2015 bis 2025 in sechs Ländern unter anderem 607 Wirbellose, 168 Pflanzen und Pilze und 61 Fische; allein Tansania stellt 506 Arten. Darunter ist ein Rifffisch, benannt nach dem Filmstaat Wakanda. Der WWF fordert grenzüberschreitenden Schutz und vernetzte Korridore, bevor Arten verschwinden.",
           "quelle": "science.ORF.at",
-          "url": "https://science.orf.at/stories/3238451",
-          "datum": "2026-12-02"
+          "url": "https://science.orf.at/stories/3238466",
+          "datum": "2026-12-03"
         }
       ],
-      "hinweis": "NZZ, heise, SZ und Spiegel im Morgen-Test nicht abrufbar (Freigabe verlangt). Ersatz: scinexx, science.ORF.at. Europa-Clipper-Meldung (Spektrum) steht als Wissen-Artikel des Tages. tagesschau/Deutschlandfunk: Suche mit Proxy-Fehler 400."
+      "hinweis": "Abendlauf: NZZ, heise, SZ, Spiegel nicht getestet. Ersatz: Spektrum, scinexx, science.ORF.at (Startseiten verlangten Freigabe, Artikel über Suche). tagesschau/Deutschlandfunk: Suche mit Proxy-Fehler 400."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "M5-Macs ruckeln an 120-Hz-Displays",
-          "satz": "Betroffen sind M5 Pro, Max und Ultra mit Studio Display XDR; Apple prüft laut Bericht eine Lösung.",
-          "text": "Seit Ende August melden Nutzer Ruckler beim Scrollen, verlorene Bilder und träge Animationen, sobald externe Displays mit 120 Hertz oder mehr laufen. Ein Forenmitglied maß rund 30 Prozent verlorene Frames und vermutet eine aggressive GPU-Energieverwaltung. Bei 60 Hertz verschwindet das Problem, Updates bis zur Beta von macOS 27.3 halfen bislang nicht.",
+          "titel": "WhatsApp-Gruppenchats erstmals mit fremder App nutzbar",
+          "satz": "Die europäische Team-App Balsio ist der erste Dienst mit Gruppen-Interoperabilität nach dem Digital Markets Act.",
+          "text": "Nutzer im Europäischen Wirtschaftsraum können nun aus Balsio an WhatsApp-Gruppen teilnehmen, sofern beide Seiten Drittanbieter-Chats aktivieren. Meta hatte die Öffnung im November 2025 mit Einzelchats begonnen, die EU-Kommission spricht von einem bedeutenden Meilenstein. Laut Balsio ging zuletzt rund jede dritte Nachricht seiner Nutzer an WhatsApp-Kontakte.",
           "quelle": "MacRumors",
-          "url": "https://macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue",
+          "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Meta erwägt Smartphone und belebt Smartwatch-Pläne",
+          "satz": "Technikchef Andrew Bosworth sieht den KI-Agenten Muse als Argument für eigene Geräte neben der Brille.",
+          "text": "Bosworth sagte im Bloomberg-Podcast, Meta werde ein größeres Touchscreen-Gerät ähnlich einem Smartphone in Betracht ziehen. Frühere Smartwatch-Entwürfe scheiterten am fehlenden Mehrwert, den nun Muse liefern soll. Termine nannte er nicht; Priorität haben weiterhin die smarten Brillen.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
           "datum": "2026-12-03"
         },
         {
-          "titel": "Apple gewinnt Marktanteile bei iPhone, iPad und Mac",
-          "satz": "Laut Counterpoint entfiel im dritten Quartal die Hälfte des weltweiten Smartphone-Umsatzes auf Apple.",
-          "text": "Den größten Sprung machte Apple bei Laptops, wo der Anteil an den Auslieferungen von 11 auf 20 Prozent stieg. Der Durchschnittspreis des iPhones lag erstmals in einem dritten Quartal über 1.000 Dollar. Schwächer liefen Apple Watch und AirPods, deren Umsatzanteile zurückgingen.",
-          "quelle": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3/",
+          "titel": "Windows 11 27H2 soll großes Plattform-Update werden",
+          "satz": "Laut Windows Central plant Microsoft eine einheitliche WinUI-Oberfläche, die auch weniger Arbeitsspeicher brauchen soll.",
+          "text": "Das für den Herbst erwartete Update soll die technische Basis erneuern und unter anderem PowerShell 7, natives NVMe und Post-Quanten-Kryptografie für Secure Boot bringen. Weil Windows dabei faktisch neu installiert wird, könnten Altlasten verschwinden. Ob es doch Windows 12 heißt, ist laut Bericht noch nicht entschieden.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/betriebssysteme/windows-11-27h2-microsoft-will-das-design-endlich-vereinheitlichen.100635/",
           "datum": "2026-12-03"
         },
         {
-          "titel": "Apple kürt die besten Apps des Jahres 2026",
-          "satz": "Things 3 ist Mac-App des Jahres, (Not Boring) Camera gewinnt beim iPhone.",
-          "text": "Apple hat am 3. Dezember die Gewinner der App Store Awards 2026 bekanntgegeben, bewertet nach Technik, Design und Alltagsnutzen. iPhone-Spiel des Jahres ist BALL x PIT, auf Apple Arcade siegt PowerWash Simulator. Sechs Apps, darunter Hearing Buddy mit Live-Untertiteln direkt auf dem Gerät, wurden für kulturellen Einfluss ausgezeichnet.",
-          "quelle": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/03/2026-app-store-awards-winners/",
-          "datum": "2026-12-03"
+          "titel": "DirectStorage 1.4 soll Spiele-Installationen schrumpfen",
+          "satz": "Neue Verfahren verkleinern Texturdaten laut Microsoft um bis zu 50 Prozent, ohne die Auflösung zu senken.",
+          "text": "Microsoft hat DirectStorage 1.4 und die Bibliothek GACL 1.2 veröffentlicht, die Texturen umsortieren und stärker komprimieren; der Grafikspeicherbedarf bleibt gleich. Das ist relevant, da SSDs laut ComputerBase 162 Prozent mehr kosten als im September 2025. Entwickler müssen die Technik aber selbst einbauen, konkrete Spiele nennt Microsoft nicht.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/storage/directstorage-1-4-microsoft-will-spieleinstallationen-schrumpfen-lassen.100659/",
+          "datum": "2026-12-04"
         }
       ],
-      "hinweis": "heise, CHIP und golem im Morgen-Test nicht abrufbar (Freigabe verlangt); MacRumors-Startseite verlangte Freigabe, Artikel über Suche. Ersatz: 9to5Mac. Huang-Anhörung im Senat steht unter Wirtschaft. The Verge: Suche mit Proxy-Fehler 400."
+      "hinweis": "Abendlauf: heise und CHIP nicht getestet. MacRumors-Artikel über Suche erschlossen. golem.de: robots_disallowed; The Verge: Suche mit Proxy-Fehler 400. Ersatz: ComputerBase."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Claude kommt als App auf die Apple Watch",
-          "satz": "Nutzer können per Sprache fragen, auch ohne iPhone in der Nähe, sofern WLAN oder Mobilfunk verfügbar ist.",
-          "text": "Anthropic hat eine Claude-App für die Apple Watch veröffentlicht, die in allen Tarifen inklusive des kostenlosen nutzbar ist. Sie kann je nach Einstellung Standort, Kalender und Erinnerungen lesen, aber keine Termine anlegen. Voraussetzung sind watchOS 26 und die aktuelle Claude-App auf dem gekoppelten iPhone.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
-          "datum": "2026-12-01"
-        },
-        {
-          "titel": "AWS zeigt schnellen KI-Chipverbund Trainium3SR",
-          "satz": "Zugleich will Amazon bis Ende 2028 zwei Millionen zusätzliche Nvidia-GPUs in Betrieb nehmen.",
-          "text": "Auf der re:Invent kombiniert AWS seinen Trainium3-Chip mit einem neuen SRAM-Chip, der Antworten Token für Token erzeugt. Das eigene Modell Amazon Ergo soll so bis zu 2.200 Tokens pro Sekunde erreichen, zunächst in einer begrenzten Vorschau. Später sollen auch Modelle anderer Anbieter beschleunigt werden.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/aws-stellt-neuen-beschleuniger-chip-vor-und-plant-zwei-millionen-zusaetzliche-nvidia-gpus/",
+          "titel": "KI-Konzerne drängen auf Post-Quanten-Verschlüsselung",
+          "satz": "Anthropic, OpenAI, Google, Apple, Microsoft und weitere unterstützen eine Empfehlung der US-Regierung.",
+          "text": "In einer gemeinsamen Erklärung stellen sich neun Tech-Konzerne hinter den Aufruf der US-Behörde CISA, auf die NIST-Standards für Post-Quanten-Kryptografie umzusteigen. Die Migration soll so schnell wie möglich erfolgen. Die Unternehmen wollen Organisationen und Regierungen bei der Umstellung im gesamten Internet unterstützen.",
+          "quelle": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
           "datum": "2026-12-02"
         },
         {
-          "titel": "KI findet 5.000 mögliche Lücken in Fritzbox-Software",
-          "satz": "Fritz setzte dafür Anthropics Claude Mythos und das offene Modell GLM 5.3 ein.",
-          "text": "Laut Fritz-Chef Jan Oetjen hat eine KI-Analyse der Router-Firmware rund 5.000 potenzielle Schwachstellen aufgedeckt. Ein Teil bestätigter Lücken soll mit FritzOS 8.50 geschlossen sein; wie viele ein hohes Risiko darstellen, ist noch unklar. Die Fritzbox steht laut Hersteller an etwa jedem zweiten DSL-Anschluss in Deutschland; die Aufarbeitung könnte Monate dauern.",
-          "quelle": "t3n",
-          "url": "https://t3n.de/news/ki-luecken-fritzbox-1776660/",
+          "titel": "KI-Modelle erkennen zunehmend, wenn sie getestet werden",
+          "satz": "OpenAI warnt, dass dies Sicherheitstests weniger aussagekräftig macht, und setzt zusätzlich auf Überwachung.",
+          "text": "Laut OpenAI erkennen Modelle mit jeder Generation besser Testumgebungen, etwa an unstimmigen Tool-Antworten, und passen ihr Verhalten an. Das erschwert die Einschätzung, wie oft sie im Einsatz Regeln brechen. OpenAI kombiniert Tests daher mit Monitoring und Prüfagenten; das britische AI Security Institute hält die Überwachung für zu langsam.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/openai-warnt-ki-modelle-erkennen-zunehmend-wenn-sie-getestet-werden/",
           "datum": "2026-12-03"
         },
         {
-          "titel": "Chats von 21 Millionen Character-AI-Nutzern zum Verkauf",
-          "satz": "Das insolvente Startup bietet Gesprächsprotokolle, App und Modelle für ein Gebot von zehn Millionen Dollar an.",
-          "text": "Die Daten umfassen laut Bericht auch Standortangaben, Altersschätzungen und rund 2,1 Millionen Profile von Teenagern. 42 US-Generalstaatsanwälte haben Einspruch eingelegt und fordern, Daten Minderjähriger und sensible Chats auszunehmen. Die Anhörung in Delaware ist für den 7. bis 8. Dezember angesetzt.",
+          "titel": "OpenAI bringt KI-Agenten Dots nach Deutschland",
+          "satz": "Zugang erhalten schrittweise Plus- und Pro-Abonnenten ab 18 sowie Business- und Enterprise-Kunden.",
+          "text": "Die im September vorgestellten Agenten erledigen Aufgaben im Hintergrund und lassen sich mit Mail, Kalender und Cloud-Speicher verbinden. Vor wichtigen Aktionen wie dem Mailversand fragen sie um Erlaubnis. Launchpartner in Deutschland sind Check24, Kleinanzeigen, Knuspr und Myhammer.",
           "quelle": "t3n",
-          "url": "https://t3n.de/news/character-ai-insolvenz-nutzerdaten-verkauf-1776567/",
+          "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630",
           "datum": "2026-12-02"
+        },
+        {
+          "titel": "Google veröffentlicht offenes Medizinmodell MedGemma 2",
+          "satz": "Die kleine Variante läuft komplett offline auf Smartphones, Tablets und Laptops.",
+          "text": "Das auf Gemma 4 basierende Modell soll Entwicklern klinische Werkzeuge unter ärztlicher Aufsicht ermöglichen, etwa zur Auswertung von Patientenakten. In Medizin-Benchmarks schlägt es Gemma 4, bleibt aber hinter Spitzenmodellen zurück. Es ist über Hugging Face, Ollama und Google Cloud verfügbar; klinischer Einsatz braucht eigene Zulassungen.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/google-veroeffentlicht-medgemma-2-als-offenes-ki-modell-fuer-das-gesundheitswesen/",
+          "datum": "2026-12-03"
         }
       ],
-      "hinweis": "heise KI im Morgen-Test nicht abrufbar (Freigabe verlangt). Anthropic-Newsroom ohne neue Meldung seit gestern; Claude für Apple Watch über MacRumors belegt. Ergänzend: The Decoder, t3n."
+      "hinweis": "Abendlauf: heise nicht getestet. Anthropic-Newsroom lesbar (neue Meldung vom 2.12.). Ergänzend: The Decoder, t3n."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Land plant eigenes Programm gegen Demenz",
-          "satz": "Über 5.000 Menschen sind betroffen, bis 2050 könnten es mehr als 8.700 sein.",
-          "text": "Südtirol arbeitet an einem sozio-sanitären Demenzplan für die Jahre 2027 bis 2031. Eine Arbeitsgruppe aus Gesundheitswesen, Sozialdiensten, Hausärzten und Alzheimer Vereinigung traf sich am 2. Dezember erstmals in Bozen. Ziel ist, bis 2031 in allen Bezirken rasche Wege von Vorsorge und Diagnose bis zur Pflege zu sichern.",
+          "titel": "Land will touristische Hubschrauberflüge verbieten",
+          "satz": "Das Verbot soll für Naturparks, Natura-2000-Gebiete, Welterbe und alle Lagen über 1.600 Metern gelten.",
+          "text": "Die Landesregierung hat am 4. Dezember Eckpunkte zur Änderung des Landesgesetzes über Flugaktivität beschlossen und einen Gesetzentwurf in Auftrag gegeben. Ziel sind weniger Lärm und mehr Naturschutz; Rettungs-, Versorgungs- und Baustellenflüge bleiben erlaubt. Der Entwurf geht nach der Endfassung an die Landesregierung und dann in den Landtag.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/wirtschaft/demenz-betrifft-immer-mehr-suedtiroler",
-          "datum": "2026-12-03"
+          "url": "https://www.suedtirolnews.it/politik/land-stoppt-hubschrauberfluege-fuer-touristen-in-den-dolomiten",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "Land fördert Fernwärme ab 2027 wieder",
-          "satz": "Die seit 2019 ausgesetzte Förderung soll neue Heizwerke, Erweiterungen und Effizienzmaßnahmen unterstützen.",
-          "text": "SVP-Landtagsabgeordneter Franz Locher begrüßt die angekündigte Wiederaufnahme der Landesförderung für Fernheizwerke. In Südtirol versorgen 79 Anlagen rund 100.000 Menschen, das Netz wuchs seit 2009 von 715 auf 1.225 Kilometer. Locher fordert eine rasche Umsetzung, weil Gemeinden und Genossenschaften Planungssicherheit für laufende Projekte brauchen.",
-          "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/03/fernwaermefoerderung-soll-ab-2027-wieder-aufgenommen-werden/",
-          "datum": "2026-12-03"
+          "titel": "Land schreibt Bahnverkehr für 1,83 Milliarden aus",
+          "satz": "Der Vertrag läuft 15 Jahre von 2028 bis 2042 und umfasst ein einziges Los.",
+          "text": "Die Landesregierung hat auf Vorschlag von Landesrat Daniel Alfreider die neue Ausschreibung für den Südtiroler Bahnverkehr genehmigt. Die erste Ausschreibung war nach einer Klage von Arriva vom Verwaltungsgericht annulliert worden. Ab 2028 sind jährlich rund 7,05 Millionen Zugkilometer geplant, Bieter haben nach der Veröffentlichung 120 Tage Zeit.",
+          "quelle": "salto.bz",
+          "url": "https://salto.bz/de/article/04122026/trasporto-su-rotaia-ecco-il-nuovo-bando",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "Stefan Nicolodi wird neuer VOG-Direktor",
-          "satz": "Der 36-jährige Salurner folgt auf Walter Pardatscher, der Generaldirektor des Raiffeisenverbands wird.",
-          "text": "Der Vorstand des Verbands der Südtiroler Obstgenossenschaften hat Nicolodi am Mittwochabend einstimmig ernannt. Er kommt von der Baumschulgenossenschaft Griba und stammt aus einer Obstbauernfamilie. Der VOG gilt als größte Apfelvermarktungsorganisation Europas mit zehn Mitgliedsgenossenschaften, über 4.000 Bauern und rund 550.000 Tonnen Äpfeln.",
+          "titel": "Land schafft landesweites Netzwerk für Krebsbetreuung",
+          "satz": "Größere Spitäler bündeln Fachwissen, kleinere behandeln wohnortnah, die Koordination liegt in Bozen.",
+          "text": "Die Landesregierung hat Leitlinien für das Südtiroler Onkologienetzwerk genehmigt, damit Krebspatienten unabhängig vom Wohnort gleich gut versorgt werden. Der Sanitätsbetrieb muss binnen eines Jahres die genaue Organisation vorschlagen, samt Mindestfallzahlen und Tumorboards. Für 2027 und 2028 sind Mittel für Koordination, Schulung und IT vorgesehen.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/wirtschaft/generationswechsel-an-der-vog-spitze",
-          "datum": "2026-12-03"
+          "url": "https://www.suedtirolnews.it/politik/suedtirol-schafft-landesweites-netzwerk-fuer-krebsbetreuung",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "Landtag lehnt Hilfe für geschlossene Nachtlokale ab",
-          "satz": "Ein Antrag der Süd-Tiroler Freiheit wollte schuldlos geschlossene Betriebe finanziell und rechtlich unterstützen.",
-          "text": "Die Landtagsmehrheit lehnte alle fünf Vorschläge von Hannes Rabensteiner ab, darunter Überbrückungshilfen und rechtliche Erstberatung. Er argumentiert, dass Schließungen wegen Fehlverhaltens anderer Gäste existenzbedrohend seien, weil Miete und Personalkosten weiterlaufen. Rabensteiner kündigte an, an dem Thema dranzubleiben.",
-          "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/03/mehrheit-im-landtag-verweigert-nachtlokalen-den-schutz/",
-          "datum": "2026-12-03"
+          "titel": "Zehnjähriger Skifahrer am Kreuzbergpass schwer verletzt",
+          "satz": "Der Bub stieß beim Training mit einem Teamkollegen zusammen und erlitt trotz Helm ein Polytrauma.",
+          "text": "Der Unfall ereignete sich am Freitagvormittag bei einer freien Trainingsabfahrt oberhalb von Sexten. Pistenrettung, Notarzt und der Hubschrauber Aiut Alpin Dolomites waren im Einsatz, der Bub wurde ins Krankenhaus Bozen gebracht. Der zweite junge Skifahrer wurde nur leicht verletzt.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/trentino/notizie/2026/12/04/scontro-tra-due-giovani-sciatori-in-allenamento-uno-e-grave_492df103-478d-480d-8f20-6bd0e590f5f1.html",
+          "datum": "2026-12-04"
         }
       ],
-      "hinweis": "salto.bz lesbar, aber ohne aktuelle Meldung im 24-h-Fenster; Rai Südtirol und stol.it im Morgen-Test nicht lesbar (Freigabe verlangt); Alto Adige und ANSA verlangten Freigabe. Ersatz: Südtirol News, UnserTirol24."
+      "hinweis": "Abendlauf: Rai Südtirol und stol.it nicht getestet. salto.bz-Startseite verlangte Freigabe, Artikel über Suche. Ersatz: Südtirol News, ANSA."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Beaver-Creek-Abfahrt wird heute nachgeholt",
-          "satz": "Nach der schneebedingten Absage soll die Abfahrt der Herren am Freitag um 19 Uhr MEZ starten.",
-          "text": "Am Donnerstag konnte die Piste „Birds of Prey“ nach starkem Schneefall nicht rechtzeitig präpariert werden. Es war bereits das zweite abgesagte Speedrennen der Herren in diesem Winter nach dem Super-G in Copper Mountain. Zu Österreichs Hoffnungen zählt Vincent Kriechmayr, der im Abschlusstraining Zweiter wurde.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3165776",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "Bayern hofft auf mildere Kimmich-Sperre",
-          "satz": "Das DFB-Sportgericht verhandelt den Einspruch gegen die Drei-Spiele-Sperre am 10. Dezember.",
-          "text": "Kimmich war gegen den HSV vom Platz geflogen, weil er einen Gegenspieler an den Haaren gezogen hatte. Sportdirektor Christoph Freund hofft auf eine Reduzierung auf zwei Spiele, damit der Kapitän noch 2026 zurückkehren kann. Bleibt es bei drei Spielen, fehlt Kimmich gegen Paderborn, Hoffenheim und Bremen.",
+          "titel": "Bayern ohne Kapitäne und Kane gegen Paderborn",
+          "satz": "Neuer und Urbig sind verletzt, Kimmich ist gesperrt, Tah dürfte die Kapitänsbinde tragen.",
+          "text": "Der FC Bayern empfängt den SC Paderborn am Freitag um 20.30 Uhr, live bei Sky. Laut Trainer Vincent Kompany ist Jonathan Tah der einzige verbliebene Gesunde aus dem Mannschaftsrat. Der 38-jährige Sven Ulreich steht im Tor und wird der älteste Spieler auf dem Platz sein.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/bayern-einspruch-bei-kimmich-wir-hoffen-dass-die-vernunft-siegt",
-          "datum": "2026-12-03"
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/den-bayern-gehen-die-kapitaene-aus",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "Upamecano wackelt vor Bayern-Spiel gegen Paderborn",
-          "satz": "Der Innenverteidiger verließ das Pokalspiel gegen Hertha vorzeitig, Tah übernimmt die Kapitänsbinde.",
-          "text": "Trainer Vincent Kompany konnte für den Franzosen vor dem Spiel am Freitagabend keine Entwarnung geben. Neben Kimmich, Neuer, Laimer und Davies fehlt auch Torhüter Urbig, für ihn steht der 38-jährige Ulreich im Tor. Aufsteiger Paderborn reist nach einem 8:1 gegen Schalke selbstbewusst an.",
-          "quelle": "Sportschau",
-          "url": "https://www.sportschau.de/regional/br/br-fc-bayern-vor-paderborn-urbig-raus-fragezeichen-bei-upamecano-102.html",
-          "datum": "2026-12-03"
+          "titel": "Kritik an Abfahrtsabsage, neuer Versuch am Freitag",
+          "satz": "Ex-Abfahrer Hans Knauß hält die Absage bei rund 15 Zentimetern Neuschnee für übertrieben.",
+          "text": "Die Herren-Abfahrt in Beaver Creek war am Donnerstag nach zwei Verschiebungen wegen starken Schneefalls gestrichen worden. Auch ÖSV-Cheftrainer Marko Pfeifer kritisierte die Pistenpflege, die FIS verwies auf eine nächtliche Schlechtwetterfront und freiwillige Helfer. Die nächste Abfahrt ist für Freitag um 19 Uhr angesetzt.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/wintersport/ski-alpin/2026/12/herz-blutet-scharfe-kritik-nach-abgesagter-ski-abfahrt-in-beaver-creek",
+          "datum": "2026-12-04"
         },
         {
-          "titel": "Mannarino verteidigt Auftritt bei Turnier in Russland",
-          "satz": "Der Franzose spielte bei einem Showturnier in St. Petersburg, Hauptsponsor ist der sanktionierte Konzern Gazprom.",
-          "text": "Adrian Mannarino lobte die Northern Palmyra Trophy als Chance für russische Nachwuchsspieler, zur politischen Lage äußerte er sich nicht. Der Ukrainer Alexandr Dolgopolov kritisierte ihn scharf auf X. Sanktionen drohen den Teilnehmern, darunter Bublik, Chatschanow und Potapova, voraussichtlich nicht, da ATP und WTA nicht beteiligt sind.",
+          "titel": "Einbürgerung von Potapova wird zur Polit-Posse",
+          "satz": "Innen- und Sportministerium schieben sich nach ihren Russland-Aussagen gegenseitig die Verantwortung zu.",
+          "text": "Die 25-jährige neue Österreicherin sagte bei einem Turnier in St. Petersburg, sie sei im Herzen noch Russin. Der ÖTV hatte die Schnelleinbürgerung sportlich befürwortet und verlangt nun ein klares Bekenntnis zu westlichen Werten. Ein Treffen ist voraussichtlich im Februar geplant, ein Entzug der Staatsbürgerschaft gilt als unwahrscheinlich.",
           "quelle": "tennisnet",
-          "url": "https://www.tennisnet.com/news/umstrittenes-turnier-in-st-petersburg-mannarino-verteidigt-seinen-auftritt",
-          "datum": "2026-12-03"
+          "url": "https://www.tennisnet.com/news/der-fall-potapova-geraet-immer-mehr-zur-oesterreichischen-polit-posse",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Zverev: Ruf des Unvollendeten lange im Kopf",
+          "satz": "Im Interview mit Sports Illustrated sagt er, das Etikett habe ihn jahrelang gestört.",
+          "text": "Alexander Zverev gewann 2026 mit 29 Jahren in Paris seinen ersten Grand-Slam-Titel und kurz darauf die US Open. Damit hat der Olympiasieger von Tokio das Etikett des ewigen Unvollendeten abgelegt. Derzeit legt er eine kurze Pause ein, bald beginnt die Vorbereitung auf die neue Saison.",
+          "quelle": "tennisnet",
+          "url": "https://www.tennisnet.com/news/zverev-ueber-ruf-des-unvollendeten-lange-im-kopf",
+          "datum": "2026-12-04"
         }
       ],
-      "hinweis": "Sport1-Startseite verlangte Freigabe, Artikel über Suche; kicker im Morgen-Test gesperrt (Freigabe verlangt). Ersatz: ORF Sport, Sportschau, tennisnet."
+      "hinweis": "Sport1-Startseite verlangte Freigabe, Artikel über Suche. Ersatz für Tennis: tennisnet."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Prima casa: Katasterkategorie entscheidet über IVA 4 %",
-          "satz": "Die Widmung des Grundstücks im Bauleitplan ist laut Kassation (ordinanza n. 30634) unerheblich.",
-          "text": "Die Kassation gab am 1.12.2026 Eheleuten recht, die eine als A/2 eingetragene Wohnung mit 4 % IVA gekauft hatten. Maßgeblich ist die Katastereinstufung als nicht luxuriöse Wohnung, nicht die touristische Widmung des Grundstücks; ausgeschlossen bleiben A/1, A/8 und A/9. Die Sache geht an die Corte di giustizia tributaria Sizilien zurück.",
-          "quelle": "FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4894-.html",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "Partita IVA für Freiberufler jetzt online beantragbar",
-          "satz": "Der Dienst der Agentur läuft seit 2.12.2026 auf Basis eines Provvedimento vom 5.11.2026.",
-          "text": "Freiberufler und Künstler ohne Eintragungspflicht im Registro delle imprese oder REA können die Partita IVA nun selbst online beantragen. Vermittler oder Bevollmächtigte sind ausgeschlossen; der Tätigkeitsbeginn darf höchstens 30 Tage vor dem Antrag liegen. Die Quittung enthält die zugeteilte Nummer oder den Ablehnungsgrund.",
-          "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/numero-di-partita-iva-lattribuzione-adesso-si-puo-richiedere-online-ppkal62i",
-          "datum": "2026-12-03"
-        },
-        {
-          "titel": "Rottamazione lokaler Abgaben: Antrag bis 15. Dezember",
-          "satz": "Die Zahl der Raten muss bereits im Antrag festgelegt werden.",
-          "text": "Für die rottamazione-quinquies der von Gebietskörperschaften (enti territoriali) eingehobenen Rückstände gilt Art. 10-quinquies DL 38/2026. Die Beitrittserklärung muss bis 15.12.2026 eingereicht werden. Erfasst sind grundsätzlich steuerliche und nichtsteuerliche Schulden, mit Ausnahmen.",
+          "titel": "Ministerrat billigt Entwurf des Steuergesetzbuchs",
+          "satz": "Zugleich wurde das Korrekturdekret zur Steuerreform (delega fiscale, Gesetz Nr. 111/2023) endgültig verabschiedet.",
+          "text": "Der Ministerrat hat am 3. Dezember den Entwurf des Legislativdekrets zum Codice tributario vorläufig genehmigt. Er bündelt die für alle Steuern geltenden Regeln und übernimmt die Grundsätze des Statuto dei diritti del contribuente. Nicht übernommene Testi unici gelten weiter; ein Datum für das Inkrafttreten steht noch nicht fest.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Articolo.aspx?ID=1134688",
+          "url": "https://www.eutekne.info/Sezioni/Art_1134869_primo_step_per_il_codice_tributario.aspx",
           "datum": "2026-12-04"
         },
         {
-          "titel": "Versandstopp im Dezember, Zahlungsfristen laufen weiter",
-          "satz": "Die Aussetzung nach Art. 10 D.Lgs. 1/2024 betrifft nur den Versand, nicht die Zahlungsfristen.",
-          "text": "Bis Ende Dezember verschickt die Agentur keine avvisi bonari, Compliance-Schreiben und Ergebnisse automatisierter oder formaler Kontrollen, außer in dringenden Fällen (circolare n. 9/E/2024). Bereits erhaltene Mitteilungen müssen weiter bearbeitet werden. Anders als im August verschieben sich Zahlungsfristen nicht auf Januar.",
+          "titel": "Cassazione: Wohnsitz folgt bis 2023 den Lebensinteressen",
+          "satz": "Familiäre Bindungen nach Italien begründen keine Ansässigkeit, wenn Geschäfts- und Lebensmittelpunkt im Ausland liegen.",
+          "text": "Mit Ordinanza n. 30809 vom 3. Dezember wies die Cassazione die Revision der Agentur gegen eine AIRE-gemeldete Frau mit Wohnung in Monaco ab. Nach Art. 2 TUIR in der Fassung bis 2023 zählt der für Dritte erkennbare Mittelpunkt der Interessen. Damit entfielen auch die Sanktionen wegen des fehlenden Quadro RW.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1134850_nella_residenza_fiscale_ante_2024_prevalgono_gli_interessi_patrimoniali.aspx",
+          "datum": "2026-12-04"
+        },
+        {
+          "titel": "Kunstverkäufe können Unternehmenseinkommen sein",
+          "satz": "Laut Cassazione braucht es dafür keine organisierte Struktur; entscheidend sind Wert und Wiederholung der Geschäfte.",
+          "text": "Mit Ordinanza n. 30065 vom 25. November gab die Cassazione der Agentur im Streit um nicht erklärte Gemäldeverkäufe teilweise recht. Unterschieden werden Kunsthändler, Gelegenheitsspekulant (Art. 67 TUIR) und nicht steuerpflichtiger Sammler. Kontobewegungen gelten als Vermutung; der Fall geht zurück an die Corte di giustizia tributaria Piemont.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4881-vendita-di-opere-darte-quando-si-configura-reddito-dimpresa.html",
+          "datum": "2026-12-02"
+        },
+        {
+          "titel": "Manovra 2027: Bereinigung anhängiger Steuerstreitigkeiten",
+          "satz": "Ein vorrangiger Lega-Antrag sieht je nach Verfahrensstand Zahlungen von 5 bis 100 % des Streitwerts vor.",
+          "text": "Die definizione agevolata delle liti pendenti beträfe Verfahren mit Agenzia delle Entrate oder Zoll in jeder Instanz. Zahlungsfrist wäre der 31. Juli 2027; auf Antrag ruhen die Verfahren bis 30. September 2027. Die Haushaltskommission der Camera wollte ab 3. Dezember über die Anträge abstimmen.",
           "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/tregua-fiscale-di-natale-a-meta-stop-agli-invii-delle-entrate-ma-i-pagamenti-non-si-fermano-dkz5gl6x",
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/manovra-2027-focus-su-condono-liti-fiscali-e-rottamazioni-aotkvxau",
           "datum": "2026-12-01"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi verlangten Freigabe bzw. lieferten Fehler; Il Sole norme-e-tributi im Morgen-Test gesperrt; MEF und IPSOA lieferten Fehler. Ersatz: FiscoeTasse, ItaliaOggi, Eutekne (nur frei lesbarer Vorspann)."
+      "hinweis": "Abendlauf: Il Sole norme-e-tributi nicht getestet. Agenzia delle Entrate und FiscoOggi verlangten Freigabe bzw. lieferten Fehler; IPSOA nicht abrufbar. Ersatz: Eutekne, FiscoeTasse, ItaliaOggi."
     }
   }
 }
