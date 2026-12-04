@@ -1,85 +1,121 @@
 {
- "issue": 59,
- "date": "Donnerstag, 3. Dezember 2026",
- "updated": "2026-12-03T05:51:08Z",
+ "issue": 60,
+ "date": "Freitag, 4. Dezember 2026",
+ "updated": "2026-12-04T05:51:13Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "MANOVRA 2027 · SOCIETÀ",
-   "title": "Assegnazione agevolata e trasformazione in società semplice tornano nel 2027",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/operazioni-straordinarie/assegnazione-agevolata-e-trasformazione-la-legge-di-bilancio-2027-riapre-i-termini/"
+   "kicker": "MANOVRA 2027 · LAVORO E REDDITI",
+   "title": "Manovra 2027: le misure fiscali per datori di lavoro e dipendenti",
+   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/ddl-bilancio-2027-le-principali-misure-fiscali-per-datori-di-lavoro-e-lavoratori/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "FINANZMÄRKTE · USA",
-   "title": "Investorenlegende Warren Buffett ist mit 96 Jahren gestorben",
-   "url": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html"
+   "kicker": "BANKEN · ITALIEN",
+   "title": "Kartellbehörde erlaubt Intesa die Übernahme von Monte dei Paschi unter Auflagen",
+   "url": "https://en.ilsole24ore.com/art/antitrust-authorises-terms-of-agreement-for-the-acquisition-of-MPS-AJGTAJZC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · FORSCHUNG",
+   "title": "Anthropic-Studie: Wie man KI nutzt, zählt mehr als wie viel",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · SOSPENSIONE FERIALE",
-   "title": "Dicembre senza avvisi bonari e lettere di compliance",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/fisco-pausa-dicembre-comunicazioni-e-lettere-compliance-sospese-fino-fine-2026-AJwyDXYC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · REDDITI",
-   "title": "Rinnovi contrattuali: imposta sostitutiva del 5% anche sugli arretrati",
-   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/rinnovi-contrattuali-imposta-sostitutiva-del-5-anche-su-arretrati-e-nuove-componenti-retributive/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IMPRESE · AGEVOLAZIONI 4.0",
-   "title": "Iperammortamento: senza comunicazione al GSE entro il 31 dicembre niente deduzione",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/iperammortamento-mancato-invio-comunicazione-blocca-deduzione-AJHBZbYC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · RESIDENZA",
-   "title": "Società esterovestite: dal 2027 nuove norme nel TUIR e nuove sanzioni",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/societa-esterovestite-verifiche-e-sanzioni-dal-2027/"
+   "kicker": "IMPRESE · TRANSIZIONE 5.0",
+   "title": "Transizione 5.0: rettifica via PEC degli importi di leasing",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/transizione-50-rettifica-via-pec-ridurre-importi-leasing-AJKg8iZC"
   },
   {
    "block": "Notizie fiscali",
    "kicker": "REGISTRO · PRIMA CASA",
-   "title": "Prima casa: la rettifica successiva non sana la falsa residenza",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/prima-casa-rettifica-non-sana-falsa-residenza-rogito-AJOqNmYC"
+   "title": "Prima casa anche su lotto turistico: conta il catasto, non l'urbanistica",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/agevolazione-prima-casa-destinazione-urbanistica-non-e-rilevante-AJOFl0ZC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DOGANE · CBAM",
-   "title": "CBAM esteso dal 2028 ai prodotti con acciaio e alluminio",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/cbam-2028-estesa-prodotti-contenenti-acciaio-e-alluminio-AJAlSfYC"
+   "kicker": "REGISTRO · SEPARAZIONE E DIVORZIO",
+   "title": "Divorzio: esente anche il trasferimento di immobile dal figlio al genitore",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-indirette/divorzio-esenzione-fiscale-anche-per-i-trasferimenti-immobiliari-dal-figlio-al-genitore/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DIRITTO · SOCIETÀ",
-   "title": "Trattenere gli utili è una scelta imprenditoriale legittima",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134490_non_distribuire_gli_utili_e_una_scelta_imprenditoriale.aspx"
+   "kicker": "IVA · FATTURAZIONE ELETTRONICA",
+   "title": "E-fattura 2027 con i vecchi riferimenti al DPR 633/72: niente sanzioni",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134631_niente_sanzioni_per_la_e_fattura_che_riporta_i_vecchi_riferimenti.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "FISCALITÀ INTERNAZIONALE · CRIPTO-ATTIVITÀ",
+   "title": "Cripto-attività: le FAQ OCSE sul CARF chiariscono i dati da comunicare",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/cripto-attivita-dati-comunicare-fisco-AJbuYnZC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LOCAZIONI · AFFITTI BREVI",
+   "title": "Affitti brevi e turistici: arriva il modulo nazionale di inizio attività",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/affitti-brevi-e-turistici-arrivo-nuovo-modulo-nazionale-AJtmBrZC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CRISI D'IMPRESA · COMPOSIZIONE NEGOZIATA",
+   "title": "Composizione negoziata: l'esperto deve dichiarare l'accordo sui compensi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134683_esperto_tenuto_a_indicare_se_vi_e_accordo_sui_compensi.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "AUTOMARKT · ITALIEN",
-   "title": "Italiens Automarkt wächst im November um 5,2 Prozent, Händler skeptisch",
-   "url": "https://en.ilsole24ore.com/art/the-italian-car-market-grows-by-52-per-cent-but-slows-by-8-per-cent-in-january-AJRBeUYC"
+   "kicker": "INDUSTRIE · ITALIEN",
+   "title": "Leonardo investiert über 160 Millionen in Kampanien und schafft 300 Stellen",
+   "url": "https://en.ilsole24ore.com/art/leonardo-campania-160-million-in-investment-and-300-new-jobs-by-2030-AJVRg0ZC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "IMMOBILIEN · ITALIEN",
-   "title": "Nomisma: Weniger Immobilienverkäufe 2026, Preise und Mieten steigen",
-   "url": "https://en.ilsole24ore.com/art/property-sales-expected-to-fall-by-11-per-cent-in-2026-whilst-prices-and-rents-are-set-to-rise-AJKrd6XC"
+   "kicker": "ARBEITSMARKT · ITALIEN",
+   "title": "Generalstreik heute: Italien steht ein Dezember voller Streiks bevor",
+   "url": "https://en.ilsole24ore.com/art/strikes-here-is-the-december-calendar-wave-of-protests-on-the-4th-and-18th-AJcqZUZC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIE · ITALIEN",
-   "title": "Stromanbieter in Italien jetzt binnen eines Werktags wechselbar",
-   "url": "https://en.ilsole24ore.com/art/electricity-bills-the-24-hour-supplier-switch-comes-into-effect-today-heres-whats-changing-AJ2GaEYC"
+   "kicker": "ENERGIE · DEUTSCHLAND",
+   "title": "Strompreis erreicht außergewöhnliche Spitze von 937 Euro je Megawattstunde",
+   "url": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONJUNKTUR · EUROZONE",
-   "title": "Inflation im Euroraum sinkt im November auf 3,7 Prozent",
-   "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-inflation-im-euroraum-faellt-auf-37-prozent-ezbzinserhoehung-erwartet/100274075.html"
+   "kicker": "MASCHINENBAU · DEUTSCHLAND",
+   "title": "Maschinenbau: Aufträge nach zehn Monaten fünf Prozent im Plus",
+   "url": "https://www.wiwo.de/unternehmen/verband-vdma-maschinenbau-nach-zehn-monaten-mit-mehr-auftraegen/100274694.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · SICHERHEIT",
+   "title": "Tech-Konzerne fordern schnellen Umstieg auf Post-Quanten-Kryptografie",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · CLOUD",
+   "title": "AWS bringt Claude erstmals in die Rechenzentren der Kunden",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "REGULIERUNG · USA",
+   "title": "Bernie Sanders erklärt KI zum nationalen Notstand",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · EUROPA",
+   "title": "Europäische Konzerne bündeln Kräfte für eigene KI-Infrastruktur",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/industrie-europas-technologie-konzerne-kuendigen-ki-grossprojekte-an/100274507.html"
+  },
+  {
+   "block": "Box",
+   "kicker": "CLAUDE-TIPP FÜR FORTGESCHRITTENE",
+   "title": "Mehrdokumenten-Prüfung: XML-Struktur, Zitate zuerst, Frage ans Ende",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
   }
  ]
 }
