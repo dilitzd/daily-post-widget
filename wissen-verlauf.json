@@ -1193,5 +1193,50 @@
     "datum": "2026-12-03",
     "typ": "bau",
     "wert": "Seagram Building"
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "artikel",
+    "wert": "https://www.spektrum.de/news/auf-zu-jupiter-europa-clipper-holt-schwung-an-der-erde/2357066"
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "ort",
+    "wert": "Okavangodelta"
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Österreich zählte am 1. Juli 2026 vorläufig 9.217.573 Einwohnerinnen und Einwohner."
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Die Inflationsrate in Deutschland lag im November 2026 laut Schätzung bei 2,6 Prozent."
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "fakt",
+    "wert": "Klima: Das antarktische Meereis bedeckte im Oktober 2026 nur 16,8 Mio. km², zweitniedrigster Oktoberwert der Messreihe."
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "wiki",
+    "wert": "Mary Celeste"
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg/1280px-Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg"
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "bildkat",
+    "wert": "Menschen"
+  },
+  {
+    "datum": "2026-12-04",
+    "typ": "bau",
+    "wert": "Landwasserviadukt"
   }
 ]
