@@ -1238,5 +1238,50 @@
     "datum": "2026-12-04",
     "typ": "bau",
     "wert": "Landwasserviadukt"
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "artikel",
+    "wert": "https://www.spektrum.de/news/veraenderliche-sterne-mira-spuckt-gewaltige-mengen-an-materie-ins-all/2356121"
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "ort",
+    "wert": "Osterinsel"
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Italien zählte am 31. August 2026 vorläufig 58,95 Millionen Einwohner, rund 4000 mehr als zu Jahresbeginn."
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Weltweite Rohstoffpreise steigen laut Weltbank-Prognose 2026 um 23 Prozent, Energiepreise sogar um 32 Prozent."
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "fakt",
+    "wert": "Klima: Von Januar bis September 2026 lag die globale Temperatur etwa 1,47 °C über vorindustriellem Niveau."
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "wiki",
+    "wert": "Büste der Nofretete"
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "bild",
+    "wert": "https://www.nasa.gov/wp-content/uploads/2026/04/full-res-for-display.png?w=2048"
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "bildkat",
+    "wert": "Astronomie"
+  },
+  {
+    "datum": "2026-12-05",
+    "typ": "bau",
+    "wert": "Torre de Belém"
   }
 ]
