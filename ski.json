@@ -1,8 +1,78 @@
 {
-  "updated": "2026-11-29T22:38:39+01:00",
+  "updated": "2026-12-05T22:49:32+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
+      {
+        "datum": "2026-12-05",
+        "ort": "Beaver Creek",
+        "land": "USA",
+        "disziplin": "Super-G",
+        "wettbewerb": "Weltcup",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Raphael Haaser",
+            "nation": "AUT",
+            "zeit": "1:09,76"
+          },
+          {
+            "rang": 2,
+            "name": "Marco Odermatt",
+            "nation": "SUI",
+            "rueckstand": "+0,17"
+          },
+          {
+            "rang": 3,
+            "name": "Vincent Kriechmayr",
+            "nation": "AUT",
+            "rueckstand": "+0,24"
+          },
+          {
+            "rang": 4,
+            "name": "Marco Schwarz",
+            "nation": "AUT",
+            "rueckstand": "+0,60"
+          },
+          {
+            "rang": 5,
+            "name": "Franjo von Allmen",
+            "nation": "SUI",
+            "rueckstand": "+0,78"
+          },
+          {
+            "rang": 6,
+            "name": "Ryan Cochran-Siegle",
+            "nation": "USA",
+            "rueckstand": "+0,85"
+          },
+          {
+            "rang": 7,
+            "name": "Fredrik Møller",
+            "nation": "NOR",
+            "rueckstand": "+1,02"
+          },
+          {
+            "rang": 8,
+            "name": "Cyprien Sarrazin",
+            "nation": "FRA",
+            "rueckstand": "+1,05"
+          },
+          {
+            "rang": 9,
+            "name": "Stefan Rogentin",
+            "nation": "SUI",
+            "rueckstand": "+1,13"
+          },
+          {
+            "rang": 10,
+            "name": "Guglielmo Bosca",
+            "nation": "ITA",
+            "rueckstand": "+1,14"
+          }
+        ],
+        "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
+      },
       {
         "datum": "2026-11-29",
         "ort": "Copper Mountain",
@@ -130,85 +200,8 @@
           }
         ],
         "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/la-festa-e-tutta-norge-nella-bolgia-di-gurgl-esulta-haugan-su-solberg-e-primo-podio-di-nef-inforca-mcgrath"
-      },
-      {
-        "datum": "2026-11-15",
-        "ort": "Levi",
-        "land": "FIN",
-        "disziplin": "Slalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Lucas Pinheiro Braathen",
-            "nation": "BRA",
-            "zeit": "1:48,04"
-          },
-          {
-            "rang": 2,
-            "name": "Clément Noël",
-            "nation": "FRA",
-            "rueckstand": "+0,56"
-          },
-          {
-            "rang": 3,
-            "name": "Loïc Meillard",
-            "nation": "SUI",
-            "rueckstand": "+0,73"
-          },
-          {
-            "rang": 4,
-            "name": "Fabian Ax Swartz",
-            "nation": "SWE",
-            "rueckstand": "+0,86"
-          },
-          {
-            "rang": 5,
-            "name": "Alex Vinatzer",
-            "nation": "ITA",
-            "rueckstand": "+0,87"
-          },
-          {
-            "rang": 6,
-            "name": "Paco Rassat",
-            "nation": "FRA",
-            "rueckstand": "+0,89"
-          },
-          {
-            "rang": 7,
-            "name": "Atle Lie McGrath",
-            "nation": "NOR",
-            "rueckstand": "+1,10"
-          },
-          {
-            "rang": 8,
-            "name": "Eduard Hallberg",
-            "nation": "FIN",
-            "rueckstand": "+1,29"
-          },
-          {
-            "rang": 9,
-            "name": "Samuel Kolega",
-            "nation": "CRO",
-            "rueckstand": "+1,31"
-          },
-          {
-            "rang": 10,
-            "name": "Albert Popov",
-            "nation": "BUL",
-            "rueckstand": "+1,51"
-          }
-        ],
-        "url": "https://www.tvmatchen.nu/sport/alpint/herrarnas-slalom-levi-2026-resultat/"
       }
-    ],
-    "naechstes": {
-      "datum": "2026-12-03",
-      "ort": "Beaver Creek",
-      "land": "USA",
-      "disziplin": "Abfahrt",
-      "wettbewerb": "Weltcup"
-    }
+    ]
   },
   "damen": {
     "rennen": [
@@ -393,13 +386,6 @@
         ],
         "url": "https://skiracing.com/lara-colturi-claims-first-world-cup-win-in-gurgl/"
       }
-    ],
-    "naechstes": {
-      "datum": "2026-12-05",
-      "ort": "Mont-Tremblant",
-      "land": "CAN",
-      "disziplin": "Riesenslalom",
-      "wettbewerb": "Weltcup"
-    }
+    ]
   }
 }
