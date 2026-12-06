@@ -1,85 +1,37 @@
 {
- "issue": 61,
- "date": "Samstag, 5. Dezember 2026",
- "updated": "2026-12-05T05:50:50Z",
+ "issue": 62,
+ "date": "Sonntag, 6. Dezember 2026",
+ "updated": "2026-12-06T05:50:57Z",
  "items": [
-  {
-   "block": "Notizie fiscali",
-   "kicker": "MANOVRA 2027 · REDDITO D'IMPRESA",
-   "title": "Rivalutazione degli immobili d'impresa: il DDL di Bilancio 2027 la ripropone",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/reddito-impresa-e-irap/rivalutazione-degli-immobili-dimpresa-la-proposta-del-ddl-di-bilancio-2027/"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "BANKEN · DEUTSCHLAND/ITALIEN",
-   "title": "Unicredit will den gesamten Commerzbank-Vorstand abwählen lassen",
-   "url": "https://www.wiwo.de/unternehmen/banken/commerzbank-uebernahme-unicredit-will-misstrauensvotum-gegen-ganzen-commerzbank-vorstand/100274853.html"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "RIFORMA FISCALE · CODICE TRIBUTARIO",
-   "title": "Codice tributario: primo via libera del Consiglio dei ministri",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134869_primo_step_per_il_codice_tributario.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · DETRAZIONE",
-   "title": "Fatture a cavallo d'anno: detrazione IVA dopo la sentenza C-167/26",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/detrazione-iva-delle-fatture-a-cavallo-danno-il-superamento-delle-restrizioni-introdotte-dal-d-l-50-2017-alla-prova-della-sentenza-c-167-26-rx/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ADEMPIMENTI · PARTITA IVA",
-   "title": "Partita IVA online per professionisti e artisti: servizio attivo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134863_disponibile_il_servizio_per_l_apertura_on_line_della_partita_iva.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · RESIDENZA",
-   "title": "Residenza fiscale ante 2024: decisivi gli interessi patrimoniali",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134850_nella_residenza_fiscale_ante_2024_prevalgono_gli_interessi_patrimoniali.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "REGISTRO · PRIMA CASA",
-   "title": "Prima casa: la donazione risolta non fa decadere dall'agevolazione",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/prima-casa-non-si-decade-dall-agevolazione-fiscale-se-si-risolve-donazione-AJVAGIbC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · INDAGINI FINANZIARIE",
-   "title": "Indagini finanziarie: nuova condanna dell'Italia dalla CEDU",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/indagini-finanziarie-l-italia-ancora-censura-cedu-AJv3USbC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · COLLOCAMENTO MIRATO",
-   "title": "Prospetto informativo disabili: dal 2027 sanzioni più alte",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134825_dal_2027_aumentano_le_sanzioni_per_il_mancato_invio_del_prospetto.aspx"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Stellantis spart schneller als geplant: Ziel 6 Milliarden Euro",
-   "url": "https://en.ilsole24ore.com/art/stellantis-filosa-outlines-cost-cutting-plans-targeting-6-billion-by-2028-AJJ0D3aC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "VERTEIDIGUNG · ITALIEN",
-   "title": "Parlament billigt 43 Millionen Euro für Drohnen der Luftwaffe",
-   "url": "https://en.ilsole24ore.com/art/defence-ok-chambers-purchase-drones-requested-crosetto-more-details-companies-AJde86aC"
-  },
   {
    "block": "Wirtschaftsnews",
    "kicker": "BANKEN · ITALIEN",
-   "title": "Verkauf der BdM Banca an Credem soll bis Jahresende stehen",
-   "url": "https://en.ilsole24ore.com/art/bdm-banca-ferranti-mcc-credem-we-aim-to-finalise-the-deal-by-the-end-of-the-year-AJPSAsaC"
+   "title": "Intesa–MPS: Regierung verzichtet auf Golden Power, letzte Hürde genommen",
+   "url": "https://en.ilsole24ore.com/art/sanpaolo-mps-agreement-government-does-not-exercise-golden-power-AJezdhcC"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "KONSUM · ITALIEN",
+   "title": "Censis-Bericht: Jeder fünfte Italiener spart schon beim Essen",
+   "url": "https://en.ilsole24ore.com/art/school-health-work-for-72-per-cent-of-italians-the-rights-enshrined-in-the-constitution-are-not-truly-guaranteed-AJajc7aC"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "UNTERNEHMEN · ITALIEN",
+   "title": "The Italian Sea Group: Verwaltungsrat billigt Direktverkauf an Sri Global",
+   "url": "https://en.ilsole24ore.com/art/tisg-board-of-directors-approves-direct-sale-sri-to-guarantee-275-million-for-salaries-and-13th-month-bonuses-AJQAYQcC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "STEUERN · DEUTSCHLAND",
-   "title": "Finanzministerium plant Kfz-Steuer nach Größe, Gewicht und Leistung",
-   "url": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-zahlen-elektroautos-bald-mehr-kfz-steuer-als-verbrenner/100274996.html"
+   "title": "Einkommensteuerreform wackelt: Start zum 1. Januar 2027 unsicher",
+   "url": "https://www.wiwo.de/politik/deutschland/steuer-kippt-jetzt-die-einkommensteuerreform/100274871.html"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "ENERGIE · DEUTSCHLAND",
+   "title": "Stromautobahn Ultranet bringt Windstrom in den Süden",
+   "url": "https://www.handelsblatt.com/unternehmen/energie/energiewende-windstrom-fuer-den-sueden-ultranet-in-betrieb-genommen/100275109.html"
   }
  ]
 }
