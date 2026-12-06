@@ -1283,5 +1283,50 @@
     "datum": "2026-12-05",
     "typ": "bau",
     "wert": "Torre de Belém"
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "artikel",
+    "wert": "https://www.weltderwunder.de/wale-was-die-sensiblen-giganten-so-besonders-macht/"
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "ort",
+    "wert": "Fuji"
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Ende 2024 lebten 57.884 Menschen ausländischer Staatsbürgerschaft in Südtirol, das sind 10,7 Prozent."
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "fakt",
+    "wert": "Wirtschaft: In Österreich arbeiteten im zweiten Quartal 2026 schon 32,1 Prozent der Erwerbstätigen in Teilzeit."
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "fakt",
+    "wert": "Klima: Von Jänner bis Oktober 2026 fehlte in Österreich rund ein Drittel des Niederschlags, also 320 Millimeter."
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "wiki",
+    "wert": "Joseph Louis Gay-Lussac"
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/1280px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg"
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "bildkat",
+    "wert": "Tiere"
+  },
+  {
+    "datum": "2026-12-06",
+    "typ": "bau",
+    "wert": "Castel del Monte"
   }
 ]
