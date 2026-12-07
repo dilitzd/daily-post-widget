@@ -1328,5 +1328,50 @@
     "datum": "2026-12-06",
     "typ": "bau",
     "wert": "Castel del Monte"
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "artikel",
+    "wert": "https://nationalgeographic.de/wissenschaft/2026/12/eine-millionen-neue-satelliten-starlink-verkehr-weltraummuell/"
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "ort",
+    "wert": "Vieux-Québec"
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Laut UN-Prognose 2024 erreicht die Weltbevölkerung Mitte der 2080er rund 10,3 Milliarden Menschen."
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Die EU-Kommission erwartet 2026 für den Euroraum 1,2 % Wachstum und 3,2 % Inflation."
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "fakt",
+    "wert": "Klima: Die WMO erwartet im Pazifik für Dezember 2026 bis Februar 2027 rekordhohe 3,6 °C über normal."
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "wiki",
+    "wert": "Ludwigseisenbahn"
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/1280px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg"
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "bildkat",
+    "wert": "Natur"
+  },
+  {
+    "datum": "2026-12-07",
+    "typ": "bau",
+    "wert": "Markusdom"
   }
 ]
