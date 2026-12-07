@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:55:32+01:00",
+  "updated": "2026-12-07T22:54:48+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
@@ -177,7 +177,29 @@
         ],
         "url": "https://sportnet.sme.sk/spravy/lyzovanie-vysledky-dnes-muzi-obrovsky-slalom-copper-mountain-svetovy-pohar-2026-2027/"
       }
-    ]
+    ],
+    "gesamt": [
+      {
+        "rang": 1,
+        "name": "Lucas Pinheiro Braathen",
+        "nation": "BRA",
+        "punkte": 380
+      },
+      {
+        "rang": 2,
+        "name": "Marco Odermatt",
+        "nation": "SUI",
+        "punkte": 372
+      },
+      {
+        "rang": 3,
+        "name": "Raphael Haaser",
+        "nation": "AUT",
+        "punkte": 246
+      }
+    ],
+    "gesamt_stand": "2026-12-06",
+    "gesamt_url": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/weltcupstaende"
   },
   "damen": {
     "rennen": [
@@ -362,6 +384,28 @@
         ],
         "url": "https://skiracing.com/lara-colturi-claims-first-world-cup-win-in-gurgl/"
       }
-    ]
+    ],
+    "gesamt": [
+      {
+        "rang": 1,
+        "name": "Lara Colturi",
+        "nation": "ALB",
+        "punkte": 366
+      },
+      {
+        "rang": 2,
+        "name": "Camille Rast",
+        "nation": "SUI",
+        "punkte": 254
+      },
+      {
+        "rang": 3,
+        "name": "Emma Aicher",
+        "nation": "GER",
+        "punkte": 240
+      }
+    ],
+    "gesamt_stand": "2026-11-29",
+    "gesamt_url": "https://www.skiaustria.at/de/cups/ski-alpin-weltcup-gesamt-damen-2026-27"
   }
 }
