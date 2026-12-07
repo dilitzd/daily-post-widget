@@ -1,37 +1,103 @@
 {
- "issue": 62,
- "date": "Sonntag, 6. Dezember 2026",
- "updated": "2026-12-06T05:50:57Z",
+ "issue": 63,
+ "date": "Montag, 7. Dezember 2026",
+ "updated": "2026-12-07T05:51:03Z",
  "items": [
   {
-   "block": "Wirtschaftsnews",
-   "kicker": "BANKEN · ITALIEN",
-   "title": "Intesa–MPS: Regierung verzichtet auf Golden Power, letzte Hürde genommen",
-   "url": "https://en.ilsole24ore.com/art/sanpaolo-mps-agreement-government-does-not-exercise-golden-power-AJezdhcC"
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · TFR",
+   "title": "TFR: entro il 16 dicembre l'acconto dell'imposta sostitutiva",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134923_scadenza_del_16_dicembre_per_l_acconto_dell_imposta_sostitutiva.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONSUM · ITALIEN",
-   "title": "Censis-Bericht: Jeder fünfte Italiener spart schon beim Essen",
-   "url": "https://en.ilsole24ore.com/art/school-health-work-for-72-per-cent-of-italians-the-rights-enshrined-in-the-constitution-are-not-truly-guaranteed-AJajc7aC"
+   "kicker": "INDUSTRIE · DEUTSCHLAND",
+   "title": "Mercedes: 37,5-Stunden-Woche ohne Lohnausgleich gegen Standortgarantie",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · SICHERHEIT",
+   "title": "Anthropic und OpenAI finden Schwachstellen in Internet-Verschlüsselung",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "RITENUTE · AGENTI",
+   "title": "Provvigioni: entro il 31 dicembre la richiesta di ritenuta ridotta",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134798_entro_fine_anno_la_comunicazione_per_la_ritenuta_ridotta_sulle.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · CONTRATTI A TERMINE",
+   "title": "Contratti a termine: causali individuali solo fino al 31 dicembre",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134475_il_31_dicembre_stop_alle_causali_individuali_nei_contratti_a_termine.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "RISCOSSIONE · FERMO AMMINISTRATIVO",
+   "title": "Fermo dopo l'ipoteca: a rischio la proporzionalità",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134950_viola_la_proporzionalita_il_fermo_successivo_all_ipoteca.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CRISI D'IMPRESA · BANCHE",
+   "title": "Credito abusivo: la banca risponde solo per dolo o colpa",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134942_abusiva_la_concessione_di_credito_solo_con_dolo_o_colpa_della.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IVA · AGRICOLTURA",
+   "title": "Soccida monetizzata: rimborso IVA solo se la cessione è reale",
+   "url": "https://www.eutekne.info/Sezioni/Art_1132990_escluso_il_rimborso_iva_nella_soccida_monetizzata.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · ITALIEN",
-   "title": "The Italian Sea Group: Verwaltungsrat billigt Direktverkauf an Sri Global",
-   "url": "https://en.ilsole24ore.com/art/tisg-board-of-directors-approves-direct-sale-sri-to-guarantee-275-million-for-salaries-and-13th-month-bonuses-AJQAYQcC"
+   "kicker": "WIRTSCHAFTSPOLITIK · ITALIEN",
+   "title": "Meloni kündigt 2,5 Milliarden Euro gegen hohe Stromrechnungen an",
+   "url": "https://en.ilsole24ore.com/art/meloni-end-of-the-parliamentary-term-italia-no-longer-subject-to-the-eus-excessive-deficit-procedure-AJUIBOdC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STEUERN · DEUTSCHLAND",
-   "title": "Einkommensteuerreform wackelt: Start zum 1. Januar 2027 unsicher",
-   "url": "https://www.wiwo.de/politik/deutschland/steuer-kippt-jetzt-die-einkommensteuerreform/100274871.html"
+   "kicker": "RENTE · ITALIEN",
+   "title": "Ape Sociale 2027: Öffnung für reine Beitragszahler geplant",
+   "url": "https://en.ilsole24ore.com/art/social-pension-2027-introduction-of-the-pure-contribution-based-scheme-who-is-eligible-requirements-amount-and-updates-to-the-budget-AJARd5cC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIE · DEUTSCHLAND",
-   "title": "Stromautobahn Ultranet bringt Windstrom in den Süden",
-   "url": "https://www.handelsblatt.com/unternehmen/energie/energiewende-windstrom-fuer-den-sueden-ultranet-in-betrieb-genommen/100275109.html"
+   "kicker": "CYBERSICHERHEIT · ITALIEN",
+   "title": "Italien stärkt Cyberabwehr: mehr Geld für die Agentur ACN",
+   "url": "https://en.ilsole24ore.com/art/following-the-cyber-agency's-alert-strengthen-secure-digital-systems-with-encryption-AJYQZ5cC"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "KONJUNKTUR · DEUTSCHLAND",
+   "title": "IW erwartet 2027 nur ein Prozent Wachstum",
+   "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-iw-erwartet-nur-schwaches-wirtschaftswachstum-2027/100275293.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · FORSCHUNG",
+   "title": "Anthropic will KI-Tempo an mehreren Messgrößen ausrichten",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · CHIPS",
+   "title": "Nvidia verschiebt Quartalsbericht wegen Untersuchung gegen Jensen Huang",
+   "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · PRÜFUNG",
+   "title": "Apollo Research wirft OpenAI eingeschränkten Prüfzugang vor",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "RECHT · URHEBER",
+   "title": "YouTube streicht reine KI-Musik aus den Abo-Ausschüttungen",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
   }
  ]
 }
