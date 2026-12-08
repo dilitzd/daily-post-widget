@@ -1373,5 +1373,50 @@
     "datum": "2026-12-07",
     "typ": "bau",
     "wert": "Markusdom"
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "artikel",
+    "wert": "https://www.scinexx.de/news/biowissen/neue-skorpionart-in-der-atacama-wueste-entdeckt/"
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "ort",
+    "wert": "Uluru"
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Italiens Geburtenrate sank 2025 auf 1,14 Kinder je Frau, nach 1,18 im Vorjahr."
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Die OECD erwartet für 2026 ein Weltwirtschaftswachstum von 3,2 Prozent, für 2027 3,3 Prozent."
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "fakt",
+    "wert": "Klima: Die Gletscher der Welt verloren 2025 über 400 Gigatonnen Eis – etwa ein Millimeter Meeresspiegelanstieg."
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "wiki",
+    "wert": "Grube Messel"
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/1280px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG"
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "bildkat",
+    "wert": "Menschen"
+  },
+  {
+    "datum": "2026-12-08",
+    "typ": "bau",
+    "wert": "Große Moschee von Djenné"
   }
 ]
