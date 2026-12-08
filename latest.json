@@ -1,103 +1,85 @@
 {
- "issue": 63,
- "date": "Montag, 7. Dezember 2026",
- "updated": "2026-12-07T05:51:03Z",
+ "issue": 64,
+ "date": "Dienstag, 8. Dezember 2026",
+ "updated": "2026-12-08T05:50:46Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · TFR",
-   "title": "TFR: entro il 16 dicembre l'acconto dell'imposta sostitutiva",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134923_scadenza_del_16_dicembre_per_l_acconto_dell_imposta_sostitutiva.aspx"
+   "kicker": "IVA · VIDA",
+   "title": "IVA nell'era digitale: il D.Lgs. 227/2026 recepisce la riforma ViDA",
+   "url": "https://www.eutekne.info/Sezioni/Art_1054280_recepite_le_novita_dell_iva_nell_era_digitale_per_il_2027.aspx"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "Mercedes: 37,5-Stunden-Woche ohne Lohnausgleich gegen Standortgarantie",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "Anthropic und OpenAI finden Schwachstellen in Internet-Verschlüsselung",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+   "title": "Audi verlangt bis zu 12.500 weitere Stellenstreichungen",
+   "url": "https://www.wiwo.de/unternehmen/auto/autoindustrie-laut-ig-metall-bis-zu-12500-stellen-bei-audi-bedroht/100275780.html"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RITENUTE · AGENTI",
-   "title": "Provvigioni: entro il 31 dicembre la richiesta di ritenuta ridotta",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134798_entro_fine_anno_la_comunicazione_per_la_ritenuta_ridotta_sulle.aspx"
+   "kicker": "IVA · TESTO UNICO",
+   "title": "Testo unico IVA: nuova numerazione per esenzioni e non imponibilità",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/testo-unico-iva-il-riordino-delle-operazioni-esenti-e-non-imponibili/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · CONTRATTI A TERMINE",
-   "title": "Contratti a termine: causali individuali solo fino al 31 dicembre",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134475_il_31_dicembre_stop_alle_causali_individuali_nei_contratti_a_termine.aspx"
+   "kicker": "IVA · ESPORTATORI ABITUALI",
+   "title": "Esportatori abituali: dal 2027 cambiano solo i riferimenti normativi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1133592_non_cambia_la_fatturazione_verso_gli_esportatori_abituali.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · FERMO AMMINISTRATIVO",
-   "title": "Fermo dopo l'ipoteca: a rischio la proporzionalità",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134950_viola_la_proporzionalita_il_fermo_successivo_all_ipoteca.aspx"
+   "kicker": "AGEVOLAZIONI · SUPERBONUS",
+   "title": "Superbonus: la manovra spalma in dieci anni la rata 2027",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-indirette/la-nuova-ripartizione-dei-crediti-da-superbonus/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · BANCHE",
-   "title": "Credito abusivo: la banca risponde solo per dolo o colpa",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134942_abusiva_la_concessione_di_credito_solo_con_dolo_o_colpa_della.aspx"
+   "kicker": "REDDITO D'IMPRESA · OMAGGI",
+   "title": "Omaggi natalizi: sotto i 50 euro serve comunque il pagamento tracciabile",
+   "url": "https://www.ecnews.it/fiscale/in-pratica/casi-operativi-euroconference-news/omaggi-ai-clienti-un-costo-unitario-inferiore-a-50-euro-non-sempre-assicura-la-deduzione-integrale/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · AGRICOLTURA",
-   "title": "Soccida monetizzata: rimborso IVA solo se la cessione è reale",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132990_escluso_il_rimborso_iva_nella_soccida_monetizzata.aspx"
+   "kicker": "CRISI D'IMPRESA · PENALE",
+   "title": "Cessione di beni ipotecati con accollo: rischio bancarotta fraudolenta",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134986_la_cessione_di_beni_gravati_da_ipoteca_e_a_rischio_bancarotta.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · INAIL",
+   "title": "Autoliquidazione INAIL 2026/2027: online le basi di calcolo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134972_on_line_il_servizio_comunicazione_basi_di_calcolo_per_l_autoliquidazione.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · ORARIO",
+   "title": "CGUE: il viaggio verso una sede diversa è orario di lavoro",
+   "url": "https://www.ecnews.it/lavoro/rapporto-di-lavoro/gestione-del-rapporto/cgue-il-tempo-di-viaggio-nelle-trasferte-fuori-sede-e-orario-di-lavoro/"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "STEUERN · ITALIEN",
+   "title": "Italiens Steuereinnahmen steigen bis Oktober um 11,4 Milliarden Euro",
+   "url": "https://en.ilsole24ore.com/art/high-prices-and-soaring-energy-costs-see-state-VAT-revenue-hit-63-billion-in-the-first-ten-months-AJwUzgeC"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "INDUSTRIE · ITALIEN",
+   "title": "Stellantis: Mirafiori im Einschichtbetrieb, 330 Leiharbeiter gehen",
+   "url": "https://en.ilsole24ore.com/art/stellantis-reorganises-production-at-mirafiori-single-shift-in-january-AJkEAMeC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "WIRTSCHAFTSPOLITIK · ITALIEN",
-   "title": "Meloni kündigt 2,5 Milliarden Euro gegen hohe Stromrechnungen an",
-   "url": "https://en.ilsole24ore.com/art/meloni-end-of-the-parliamentary-term-italia-no-longer-subject-to-the-eus-excessive-deficit-procedure-AJUIBOdC"
+   "title": "Regierung plant Bau-Amnestie für Millionen offener Altanträge",
+   "url": "https://en.ilsole24ore.com/art/amnesty-ready-amendment-passed-full-legal-status-for-regularised-properties-AJ6KNZcC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "RENTE · ITALIEN",
-   "title": "Ape Sociale 2027: Öffnung für reine Beitragszahler geplant",
-   "url": "https://en.ilsole24ore.com/art/social-pension-2027-introduction-of-the-pure-contribution-based-scheme-who-is-eligible-requirements-amount-and-updates-to-the-budget-AJARd5cC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "CYBERSICHERHEIT · ITALIEN",
-   "title": "Italien stärkt Cyberabwehr: mehr Geld für die Agentur ACN",
-   "url": "https://en.ilsole24ore.com/art/following-the-cyber-agency's-alert-strengthen-secure-digital-systems-with-encryption-AJYQZ5cC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "KONJUNKTUR · DEUTSCHLAND",
-   "title": "IW erwartet 2027 nur ein Prozent Wachstum",
-   "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-iw-erwartet-nur-schwaches-wirtschaftswachstum-2027/100275293.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · FORSCHUNG",
-   "title": "Anthropic will KI-Tempo an mehreren Messgrößen ausrichten",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · CHIPS",
-   "title": "Nvidia verschiebt Quartalsbericht wegen Untersuchung gegen Jensen Huang",
-   "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · PRÜFUNG",
-   "title": "Apollo Research wirft OpenAI eingeschränkten Prüfzugang vor",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · URHEBER",
-   "title": "YouTube streicht reine KI-Musik aus den Abo-Ausschüttungen",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+   "kicker": "RENTE · DEUTSCHLAND",
+   "title": "Rentenreform: Kabinettsbeschluss erst im neuen Jahr",
+   "url": "https://www.handelsblatt.com/politik/deutschland/grossreform-rentenpaket-wird-verschoben-erst-naechstes-jahr-im-kabinett/100275826.html"
   }
  ]
 }
