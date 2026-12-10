@@ -1,121 +1,85 @@
 {
- "issue": 65,
- "date": "Mittwoch, 9. Dezember 2026",
- "updated": "2026-12-09T05:51:04Z",
+ "issue": 66,
+ "date": "Donnerstag, 10. Dezember 2026",
+ "updated": "2026-12-10T05:51:03Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · ACCONTO",
-   "title": "Acconto IVA entro il 28 dicembre: attenzione al cambio di periodicità",
-   "url": "https://www.eutekne.info/Sezioni/Art_1082985_il_cambio_di_periodicita_complica_la_determinazione_dell_acconto.aspx"
+   "kicker": "CATASTO · ENOTURISMO",
+   "title": "Enoturismo: rurali solo i locali davvero usati per l'attività",
+   "url": "https://www.eutekne.info/Sezioni/Art_1128782_rurale_l_immobile_adibito_interamente_a_enoturismo.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "Volkswagen streicht kurzfristig 7500 Stellen und senkt die Umsatzprognose",
-   "url": "https://www.handelsblatt.com/unternehmen/dienstleister/auto-volkswagen-will-kurzfristig-7500-jobs-abbauen-umsatzprognose-sinkt/100276145.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · FORSCHUNG",
-   "title": "Anthropic-Studie: Coding-Agenten verändern die Forschung, den Output noch nicht",
-   "url": "https://www.anthropic.com/research/social-science-rct"
+   "kicker": "STEUERN · ITALIEN",
+   "title": "Haushalt 2027: Italien will die Finanztransaktionssteuer erneut verdoppeln",
+   "url": "https://en.ilsole24ore.com/art/the-first-doubling-of-the-tobin-tax-has-made-it-more-predictable-now-the-budget-bill-doubles-it-again-AJCZFOfC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · SOSTITUTI D'IMPOSTA",
-   "title": "Conguaglio fiscale 2026: scadenze e controlli per i datori di lavoro",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132998_per_i_datori_di_lavoro_si_avvicinano_le_operazioni_di_conguaglio.aspx"
+   "kicker": "SERVIZI TELEMATICI · CATASTO",
+   "title": "Credenziali Sister: per il profilo B proroga al 31 luglio 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135154_per_alcuni_utenti_piu_tempo_per_la_dismissione_delle_credenziali.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DICHIARAZIONI · SEMPLIFICAZIONE",
-   "title": "Modello Redditi più leggero, sul modello del Base IVA",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/redditi-un-formato-piu-leggero-modello-base-come-l-iva-AJBHMmeC"
+   "kicker": "REDDITO D'IMPRESA · ACCONTI",
+   "title": "Plusvalenze rateizzate: acconti 2026 anche con il metodo previsionale",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135118_per_le_plusvalenze_rateizzate_nel_2025_acconti_2026_anche_con.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · COLLOCAMENTO MIRATO",
-   "title": "Prospetto informativo disabili: sanzioni più alte dal 2027",
-   "url": "https://www.ecnews.it/lavoro/rapporto-di-lavoro/ispezioni-e-ricorsi/collocamento-mirato-dal-2027-incremento-delle-sanzioni-per-ritardato-invio-del-prospetto-informativo/"
+   "kicker": "IMPOSTE SUI REDDITI · START-UP",
+   "title": "Start-up innovative: la cessione parziale non fa perdere l'esenzione",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/imposte-sul-reddito/start-up-la-cessione-parziale-anticipata-non-preclude-lesenzione/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · ESDEBITAZIONE",
-   "title": "Imposte non pagate: niente esclusione automatica dall'esdebitazione",
-   "url": "https://www.eutekne.info/Sezioni/Art_1129267_per_il_contribuente_inadempiente_niente_esclusione_automatica.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · RITENUTE",
+   "title": "Interessi infragruppo esteri: quando non si applica la ritenuta",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/finanziamenti-esteri-tra-imprese-consociate-quando-spetta-lesenzione-dalla-ritenuta-alla-fonte/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IMPOSTE INDIRETTE · PRIMA CASA",
-   "title": "Il mutuo dissenso della donazione non fa perdere la prima casa",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134094_il_mutuo_dissenso_non_comporta_la_perdita_della_prima_casa.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · ARTISTI",
+   "title": "Star company ungherese: compensi non imponibili in Italia",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135136_non_imponibili_i_compensi_pagati_alla_star_company_ungherese.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "SOCIETÀ · LIQUIDAZIONE",
-   "title": "Dichiarazione ante liquidazione: il termine resta incerto",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132996_ancora_questioni_aperte_per_la_dichiarazione_del_periodo_ante.aspx"
+   "kicker": "DETRAZIONI · ISTRUZIONE",
+   "title": "Master universitario detraibile anche se fatturato dalla Fondazione",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135113_spese_universitarie_fatturate_dalla_fondazione_comunque_detraibili.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCO DIGITALE · SOFTWARE",
-   "title": "Dal 2027 i gestionali dialogano direttamente con l'Agenzia",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/i-dati-fisco-accessibili-diretta-software-calcolo-AJMKKceC"
+   "kicker": "FATTURAZIONE · APPALTI PUBBLICI",
+   "title": "E-fattura negli appalti: nuovo standard europeo dal 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135143_nuovo_standard_europeo_per_la_e_fattura_negli_appalti_pubblici.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HAUSHALT · ITALIEN",
-   "title": "Haushalt 2027: Regierung könnte Superbonus-Streckung wieder kippen",
-   "url": "https://en.ilsole24ore.com/art/the-budget-is-set-to-introduce-the-superbonus-and-hyper-depreciation-schemes-with-possible-new-developments-AJl1xxdC"
+   "kicker": "RENTE · ITALIEN",
+   "title": "Haushalt 2027: Streit um die Rentenanpassung an die Inflation",
+   "url": "https://en.ilsole24ore.com/art/budget-a-fresh-start-outstanding-issues-pensions-the-aim-is-to-reduce-the-number-of-people-affected-cuts-revaluation-AJVNBnfC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STAATSFINANZEN · ITALIEN",
-   "title": "Giorgetti: Höhere Zinsen kosten Italien 14 Milliarden Euro zusätzlich",
-   "url": "https://en.ilsole24ore.com/art/giorgetti-interest-rate-rise-to-cost-14-billion-plus-a-bold-end-to-the-superbonus-AJ9TuleC"
+   "kicker": "INDUSTRIE · ITALIEN",
+   "title": "Marelli: 1.700 Beschäftigte wechseln zu Stellantis, Venaria schließt",
+   "url": "https://en.ilsole24ore.com/art/marelli-is-taken-over-by-stellantis-1700-staff-venaria-reale-site-closes-AJk9qwgC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "REGIONEN · ITALIEN",
-   "title": "Lombardei: Regionalhaushalt hängt an Gesundheit und Kfz-Steuer",
-   "url": "https://en.ilsole24ore.com/art/the-regional-budget-healthcare-expenditure-and-vehicle-tax-AJQWuweC"
+   "kicker": "STEUERN · DEUTSCHLAND",
+   "title": "Verfassungsgericht kippt Sonderregel für Aktienverluste",
+   "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "DIGITALES · EU",
-   "title": "EU stuft Cloud-Dienste von Amazon und Microsoft als Torwächter ein",
-   "url": "https://www.wiwo.de/technologie/digitale-welt/wettbewerbsaufsicht-eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger/100275923.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · GESELLSCHAFT",
-   "title": "Bewusste KI-Nutzung geht mit höherem Wohlbefinden einher",
-   "url": "https://www.anthropic.com/research/wellbeing-ai-use"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · CHIPS",
-   "title": "Geheime Nvidia-Absprache mit Peking half chinesischen KI-Labors",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · HAFTUNG",
-   "title": "OpenAI will Klagen nach Schulmassaker abweisen lassen",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · SICHERHEIT",
-   "title": "Microsoft-Präsident Brad Smith fordert entschlossenere Eingriffe der Staaten",
-   "url": "https://www.handelsblatt.com/technik/it-internet/ki-microsoft-praesident-brad-smith-legt-aktionsplan-gegen-ki-risiken-vor/100275438.html"
-  },
-  {
-   "block": "Box",
-   "kicker": "USECASE DER WOCHE · AUDITING",
-   "title": "Wells CPA: KI als Erstprüfer in der Abschlussprüfung",
-   "url": "https://www.journalofaccountancy.com/news/2026/nov/how-cpas-are-putting-ai-to-work-in-audits.html"
+   "title": "Microsoft schaltet Claude in Copilot auch in der EU standardmäßig frei",
+   "url": "https://www.wiwo.de/technologie/digitale-welt/claude-in-microsoft-copilot-das-aendert-sich-fuer-unternehmen/100276366.html"
   }
  ]
 }
