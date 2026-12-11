@@ -1508,5 +1508,50 @@
     "datum": "2026-12-10",
     "typ": "bau",
     "wert": "Tower Bridge"
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "artikel",
+    "wert": "https://nationalgeographic.de/tiere/2026/12/wie-eine-winzige-motte-mit-sternen-und-erdmagnetfeld-ihren-weg-findet/"
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "ort",
+    "wert": "Galápagos-Inseln"
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Die EU zählte am 1. Januar 2026 rund 452,0 Millionen Einwohner, 706.000 mehr als im Vorjahr."
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Italiens BIP wuchs im dritten Quartal 2026 um 0,1 Prozent, im Vorjahresvergleich um 0,9 Prozent."
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "fakt",
+    "wert": "Klima: Der November 2026 lag global 2,05 °C über vorindustriellem Niveau – erstmals über 2 °C."
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "wiki",
+    "wert": "Achttausender"
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "bild",
+    "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/1280px-Ou-Line-Series701-N12.jpg"
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "bildkat",
+    "wert": "Menschen"
+  },
+  {
+    "datum": "2026-12-11",
+    "typ": "bau",
+    "wert": "Parthenon"
   }
 ]
