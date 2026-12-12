@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:01:28+01:00",
+  "updated": "2026-12-12T18:56:45+01:00",
   "zitat": {
     "text": "Ein Wort der Wahrheit wiegt die ganze Welt auf.",
     "original": "One word of truth shall outweigh the whole world.",
@@ -93,289 +93,273 @@
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Putin sfida la Nato sul nucleare",
-          "satz": "Secondo Zelensky, Mosca vuole portare le truppe a Kaliningrad da circa 3.000 a oltre 40.000 uomini.",
-          "text": "Nella conferenza stampa annuale Putin ha sostenuto che l'arsenale nucleare russo, armi tattiche comprese, supera più volte quello della Nato. Ha annunciato nuovi sistemi militari a Kaliningrad per impedirne un'annessione. Ha inoltre minacciato risposte ad attacchi contro navi russe in qualsiasi mare.",
+          "titel": "Serbia, esplosione in fabbrica: 11 morti",
+          "satz": "Il bilancio sale a 11 vittime e oltre 1.600 feriti; il governo non esclude il sabotaggio.",
+          "text": "Nella notte è esplosa la fabbrica di esplosivi di Baric, vicino a Belgrado. Secondo le autorità i morti sono 11 e i feriti 1.642. Il ministro della Difesa ad interim non esclude un sabotaggio; indagano procura, polizia ed esercito.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/ukraines-post-war-defence-will-cost-up-to-900-billion-dollars-AJU11chC",
-          "datum": "2026-12-10"
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_12.12.2026_15.01_28310283",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Eisenkot löst Netanjahu als Regierungschef ab",
-          "satz": "Der frühere Militärchef gewann laut Channel 12 die Vertrauensabstimmung in der Knesset.",
-          "text": "Gadi Eisenkot hat am Donnerstag die Vertrauensabstimmung im israelischen Parlament gewonnen. Damit kann der frühere Militärchef nach der Parlamentswahl vom Oktober regieren. Er löst den langjährigen Ministerpräsidenten Benjamin Netanjahu ab.",
+          "titel": "Belgio, De Wever verso le dimissioni",
+          "satz": "Il premier rimette il mandato al re dopo il fallimento dell’accordo sul bilancio.",
+          "text": "Il primo ministro belga Bart De Wever si è recato a palazzo per consegnare al re Filippo le dimissioni del governo. La coalizione non ha trovato un compromesso sulla linea di bilancio. De Wever chiedeva un risanamento di 10 miliardi di euro entro il 2029.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_12.12.2026_12.41_22910229",
+          "datum": "2026-12-12"
+        },
+        {
+          "titel": "Ucraina, Trump annuncia tregua per le feste",
+          "satz": "Secondo Trump Putin ha accettato una tregua natalizia; Zelensky si dice favorevole.",
+          "text": "Trump ha annunciato una tregua per le festività, dal 31 dicembre al 2 gennaio e dal 6 all’8 gennaio, sostenuta da Zelensky. Nello stesso giorno un’autobomba nel centro di Kiev ha ucciso quattro persone, tra cui un generale di brigata. La procura parla di atto terroristico.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/ukraine-car-explosion-in-central-kyiv-leaves-at-least-four-dead-AJfvNwiC",
+          "datum": "2026-12-11"
+        },
+        {
+          "titel": "Hackerangriff auf britische Atombehörde",
+          "satz": "Die UKAEA schaltete Microsoft-Dienste ab; Mitarbeitende haben keinen Zugriff auf E-Mail und Teams.",
+          "text": "Die britische Atomenergiebehörde UKAEA ist Ziel eines Hackerangriffs geworden, der sich bereits am Mittwoch ereignete. Als Vorsichtsmaßnahme wurden einige Microsoft-Dienste abgeschaltet, die Wiederherstellung läuft. Das britische Cyberzentrum NCSC hatte zuvor vor Angriffen auf kritische Infrastruktur gewarnt.",
           "quelle": "ORF",
-          "url": "https://orf.at/stories/3450689/",
-          "datum": "2026-12-10"
-        },
-        {
-          "titel": "Spazio, gli europei chiedono più autonomia dagli Usa",
-          "satz": "Il 76% vuole mantenere i fondi, solo il 13% sostiene stazioni spaziali con l'industria Usa.",
-          "text": "Un sondaggio con Ipsos su 15.500 adulti in 23 Stati Esa e in Canada mostra un ampio sostegno alla spesa spaziale. Il 68% desidera astronauti europei propri. L'Italia investe nello spazio 3,5 miliardi di euro in tre anni.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/european-space-agencies-are-calling-for-more-investment-and-greater-autonomy-from-the-us-AJnyx2hC",
-          "datum": "2026-12-10"
+          "url": "https://orf.at/stories/3450861/",
+          "datum": "2026-12-12"
         }
       ],
-      "hinweis": "Morgen-Test: Spiegel, NZZ, Süddeutsche, Economist, Il Sole (IT) nicht lesbar (Freigabe nicht erteilt). Il Sole EN, Ersatz: ORF. Tagesschau, Handelsblatt, ANSA-Artikel nicht abrufbar; daher nur 3 Meldungen."
+      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, Süddeutsche, Economist, Il Sole IT) im Abendlauf nicht getestet. Il Sole EN, Ersatz: ORF; tagesschau per Suche nicht erreichbar."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "La Fed alza i tassi, Borse europee deboli",
-          "satz": "Rialzo di 0,25 punti; la banca centrale americana prevede almeno altre due strette nel 2027.",
-          "text": "La Federal Reserve ha alzato il tasso di riferimento di 0,25 punti e stima un'inflazione del 3,7% nel 2026 e del 2,4% nel 2027. Le Borse europee hanno aperto deboli, con Milano in calo per le banche. Pesa anche Nvidia, che ha depositato i conti in ritardo alla Sec.",
+          "titel": "Ets, Italia blocca la riforma a Bruxelles",
+          "satz": "Roma ha guidato una minoranza di blocco contro un compromesso ritenuto dannoso per l’industria.",
+          "text": "Il governo si dice soddisfatto dell’esito del Consiglio Ambiente Ue, dove l’Italia ha bloccato il compromesso sulla revisione dell’Ets. È la seconda volta dopo la legge sul clima. Roma chiede un percorso di emissioni più realistico, più tutele per l’industria, interventi sul prezzo della CO2 e la revisione dell’Ets2.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/asian-stock-markets-rise-fed-rate-hike-tech-sector-volatile-AJpWoThC",
-          "datum": "2026-12-10"
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_12.12.2026_10.10_141",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Leonardo può salire fino al 29,9% di Avio",
-          "satz": "Il cda ha autorizzato acquisti sul mercato o derivati, senza lanciare un'offerta pubblica.",
-          "text": "Leonardo può portare la quota in Avio dal 18,04% fino al 29,9%. Il gruppo considera positivo l'interesse di Iceye per Avio e lo valuterà nelle prossime settimane. Avio è ritenuta un'azienda chiave per la propulsione dei lanciatori e l'accesso allo spazio.",
+          "titel": "G20 a Miami: crescita, energia e IA",
+          "satz": "Il vertice di lunedì e martedì torna alle origini economiche del formato su spinta Usa.",
+          "text": "Il G20 di Miami si concentrerà su crescita economica, sicurezza energetica e governance dell’intelligenza artificiale. Tra i temi: produttività, meno burocrazia, squilibri globali e Pmi. Giorgia Meloni partirà il 13 dicembre con il ministro Giorgetti; Ucraina e Iran non sono ufficialmente in agenda.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/avio-has-given-the-go-ahead-for-leonardos-board-of-directors-to-increase-its-stake-to-a-maximum-of-299-per-cent-AJ79jNiC",
-          "datum": "2026-12-10"
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_12.12.2026_09.27_115",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "China exportiert erstmals über zehn Millionen Autos",
-          "satz": "Mehr als die Hälfte der exportierten Fahrzeuge waren Elektro- oder Hybridautos.",
-          "text": "Laut chinesischem Autoverband wurde die Marke schon von Jänner bis November überschritten, während der Inlandsabsatz seit Monaten stark sinkt. Seit Dezember gilt in der EU eine Importobergrenze für chinesische Hybridautos. Das US-Repräsentantenhaus billigte zudem ein Gesetz für einen Importstopp.",
-          "quelle": "ORF",
-          "url": "https://orf.at/stories/3450604/",
-          "datum": "2026-12-10"
-        },
-        {
-          "titel": "Birkenstock crolla a Wall Street",
-          "satz": "Il titolo perde oltre il 20% dopo previsioni prudenti di crescita per il 2027.",
-          "text": "Birkenstock prevede per il 2027 ricavi in crescita del 5-6%, dopo il 15% del 2026. Il fatturato è salito del 12% a 2.350 milioni di euro, ma l'utile netto è sceso del 6% a 327 milioni. Anche la stima dell'utile per azione è sotto le attese degli analisti.",
+          "titel": "Piazza Affari limita i danni: -1,1%",
+          "satz": "Il rimbalzo di Wall Street evita la debacle, ma petrolio e banche pesano su Milano.",
+          "text": "Milano ha chiuso a -1,1% dopo essere scesa fino al -3% in seduta. Il Brent è calato di circa il 6%, colpendo Tenaris ed Eni, mentre Stellantis è salita del 3,9%. A New York il Nasdaq ha recuperato il 2%.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/birkenstock-falls-short-of-conservative-forecasts-shareholders-flee-wall-street-20-per-cent-AJhOdGiC",
-          "datum": "2026-12-10"
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_11.12.2026_17.46_48710487",
+          "datum": "2026-12-11"
         }
       ],
-      "hinweis": "Morgen-Test: NZZ, Süddeutsche, Economist, WSJ, Il Sole (IT) nicht lesbar (Freigabe nicht erteilt). Il Sole EN, Ersatz: ORF; Tagesschau und Handelsblatt nicht abrufbar."
+      "hinweis": "Gesperrte Hauptquellen (NZZ, Süddeutsche, Economist, WSJ, Il Sole IT) im Abendlauf nicht getestet. Alle Meldungen aus Il Sole EN; tagesschau nicht erreichbar, ORF/Handelsblatt ohne passende Meldung der letzten 24 Stunden; daher nur 3 Meldungen."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Merkursonde BepiColombo erfolgreich geteilt",
-          "satz": "Die japanische Sonde Mio trennte sich in der Nacht auf Donnerstag vom europäischen Orbiter.",
-          "text": "Die Trennung erfolgte gegen 23.47 Uhr MEZ und wurde vom ESOC in Darmstadt bestätigt. Mio gelangt in einen stark elliptischen Merkurorbit mit rund fünf Stunden Umlaufzeit. Der europäische Orbiter wirft am 16. Dezember seinen Hitzeschild ab und steuert eine polare Bahn an.",
+          "titel": "Voyager 1 sendet wieder Daten",
+          "satz": "Nach einem Computerfehler startete das Team den Bordrechner aus 25,9 Milliarden Kilometern neu.",
+          "text": "Seit dem 8. Dezember funkt Voyager 1 wieder Telemetriedaten, nachdem seit Mitte November nur noch das Trägersignal ankam. Ursache war ein Fehler im Flugdatensystem, den das Team per Neustart behob. Wissenschaftliche Messdaten sollen erst folgen, wenn die Ursache geklärt ist.",
           "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/merkursonde-bepicolombo-hat-sich-erfolgreich-geteilt/2358361",
-          "datum": "2026-12-10"
+          "url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
+          "datum": "2026-12-11"
         },
         {
-          "titel": "Grippe, Corona und Rhinoviren gleichzeitig unterwegs",
-          "satz": "In Österreich beginnt die Grippewelle, dominant ist das Influenza-A(H1N1)-Virus.",
-          "text": "Die Grippe gilt als epidemisch, weil mehr als zehn Prozent der Proben im Sentinel-Netz positiv sind. Knapp 280.000 Menschen sind derzeit krankgemeldet. Impfungen verhindern keine Ansteckung, schützen aber vor schweren Verläufen.",
-          "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238582/",
-          "datum": "2026-12-10"
-        },
-        {
-          "titel": "673 Millionen Euro für ERC-Forschungsprojekte",
-          "satz": "Sechs Forschende in Österreich erhalten einen Consolidator Grant, EU-weit sind es 309.",
-          "text": "Ein Projekt wird mit rund zwei Millionen Euro für bis zu fünf Jahre gefördert. Von den Geförderten sind 39,5 Prozent Frauen, die meisten Projekte laufen in Deutschland und Großbritannien. Ein Innsbrucker Physiker will ein Netzwerk verschränkter Quantenprozessoren bauen.",
-          "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238590/",
-          "datum": "2026-12-10"
-        },
-        {
-          "titel": "Weihnachtsbaum aus einem einzigen Molekül",
-          "satz": "Das nur einen Nanometer hohe Nanographen besteht aus 39 Kohlenstoffatomen.",
-          "text": "Ein internationales Team stellte das „Christmascene“ getaufte Molekül im Ultrahochvakuum auf einer Metalloberfläche her. Seine Quantenzustände wurden mit Rasterkraft- und Rastertunnelmikroskopie sichtbar gemacht. Die Arbeit dient der Grundlagenforschung an Quantenmaterialien aus Kohlenstoff.",
+          "titel": "Echte Grabkammer des Sahure entdeckt",
+          "satz": "Der seit 1837 als Grabkammer geltende Raum ist nur eine Vorkammer.",
+          "text": "Ein Würzburger Team hat in der Pyramide des Pharaos Sahure in Abusir die eigentliche Grabkammer westlich der Vorkammer nachgewiesen. Mit 8,85 mal 3,65 Metern ist sie die größte sicher dokumentierte Königsgrabkammer der 5. und 6. Dynastie. Gefunden wurden Bruchstücke des Basalt-Sarkophags.",
           "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/physik/weihnachtsbaum-aus-einem-molekuel-leuchtet-dank-quantenphysik/",
-          "datum": "2026-12-10"
+          "url": "https://www.scinexx.de/news/archaeologie/grabkammer-in-der-pyramide-von-pharao-sahure-entdeckt/",
+          "datum": "2026-12-11"
         }
       ],
-      "hinweis": "Morgen-Test: NZZ, heise, Süddeutsche, Spiegel nicht lesbar (Freigabe nicht erteilt). Ersatz: Spektrum, science.ORF, scinexx."
+      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, Süddeutsche, Spiegel) im Abendlauf nicht getestet. Ersatz: Spektrum, scinexx; weitere Artikel ohne Freigabe nicht abrufbar, science.ORF ohne Meldungen der letzten 72 Stunden; daher nur 2 Meldungen."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "Microsoft schließt 1.329 Sicherheitslücken auf einmal",
-          "satz": "Der Dezember-Patchday übertrifft allein das bisherige Rekordjahr 2020 mit 1.250 Lücken.",
-          "text": "Allein auf Windows entfallen 811 der geschlossenen Lücken, auf Office 220. Laut Zero Day Initiative hat Microsoft heuer schon über 6.600 Lücken behoben. Als Grund nennt der Bericht KI-Werkzeuge, die Fehler schneller finden.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/betriebssysteme/dezember-patchday-mehr-sicherheitsluecken-in-einem-monat-als-im-alten-rekordjahr.100733/",
-          "datum": "2026-12-09"
+          "titel": "Apple Pay bietet Ratenkauf mit PayPal",
+          "satz": "US-Kunden können mit Apple Pay nun in vier Raten oder monatlich über PayPal zahlen.",
+          "text": "PayPal Pay Later steht berechtigten US-Kunden ab sofort in Apple Pay zur Verfügung, online, in Apps und im Laden. Die Einführung erfolgt laut PayPal über die nächsten Wochen. Apple hatte seinen eigenen Ratenkaufdienst 2024 eingestellt und setzt auf Partner wie Klarna und Affirm.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "iPhone Duo übersteht eine Million Faltungen",
-          "satz": "Im Dauertest von CNET lockerte sich das Scharnier, das Display funktioniert aber weiterhin.",
-          "text": "Eine Maschine faltete das Gerät über einen Monat lang rund 20.000-mal pro Tag. Ab etwa 400.000 Faltungen zeigte das Scharnier Verschleiß und schließt nun nicht mehr bündig. Apple selbst nennt keine erwartete Lebensdauer des Faltmechanismus.",
+          "titel": "iOS 27.3 erscheint nächste Woche",
+          "satz": "Laut Bloomberg folgen Anfang 2027 iPhone 18, iPhone 18e und neue MacBooks.",
+          "text": "Nach dem Release Candidate soll iOS 27.3 kommende Woche für alle erscheinen. Bloomberg erwartet für Februar oder März iPhone 18e, iPhone 18, ein Einstiegs-iPad sowie MacBook Neo und MacBook Air. Ein Roboter-HomeView mit beweglichem Arm könnte 2027 folgen.",
           "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",
-          "datum": "2026-12-10"
+          "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Apple-Patent zeigt iPhone ganz aus Glas",
-          "satz": "Das neu erteilte Patent beschreibt ein Gehäuse aus mehreren verschmolzenen Glasteilen.",
-          "text": "Das US-Patentamt erteilte Apple ein Patent, dessen Familie bis 2012 zurückreicht und Jony Ive als Miterfinder nennt. Ein flexibles Display folgt dabei der Krümmung des Glases. Konkrete Produktpläne bestätigt das Patent nicht.",
+          "titel": "Apples letzte Neuheiten 2026 in (RED)",
+          "satz": "AirPods Max 2, HomePod mini 2 und eine Titan-Watch erscheinen als (RED)-Sondermodelle.",
+          "text": "Apple hat fünf neue (RED)-Produkte veröffentlicht, darunter AirPods Max 2 für 549 Dollar und HomePod mini 2 für 149 Dollar. Ein Teil des Erlöses geht an den Globalen Fonds gegen Aids. Die Partnerschaft besteht seit 20 Jahren und brachte über 250 Millionen Dollar.",
           "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/",
-          "datum": "2026-12-09"
+          "url": "https://www.macrumors.com/2026/12/11/apple-releases-final-new-products-of-2026/",
+          "datum": "2026-12-11"
         }
       ],
-      "hinweis": "Morgen-Test: heise, CHIP nicht lesbar (Freigabe nicht erteilt). Ersatz: ComputerBase; weitere Artikel ohne Freigabe nicht abrufbar."
+      "hinweis": "Gesperrte Hauptquellen (heise, CHIP) im Abendlauf nicht getestet. ComputerBase nur mit älteren Meldungen, 9to5Mac ohne Freigabe; daher drei Meldungen von MacRumors."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Anthropic startet Arbeitsagenten Claude Duet",
-          "satz": "Die App behält E-Mails, Kalender und Chats selbstständig im Blick und ist ohne Warteliste verfügbar.",
-          "text": "Claude Duet ist in über 150 Ländern nutzbar, in EWR, Großbritannien und Schweiz aber noch nicht. Zugang haben zunächst Pro-, Max-, Ultra- und Team-Abonnenten. Riskante Schritte wie Zahlungen oder Löschungen brauchen weiterhin eine ausdrückliche Freigabe.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
-          "datum": "2026-12-10"
-        },
-        {
-          "titel": "Dario Amodei ist Times Person des Jahres",
-          "satz": "Time stellt damit zum zweiten Mal in Folge die künstliche Intelligenz ins Zentrum.",
-          "text": "Das US-Magazin ehrt den Anthropic-Chef genau ein Jahr nach der Auszeichnung für die „Architekten der KI“. Amodei zählte schon damals zu den Geehrten. Er entwickelt KI und warnt zugleich vor möglichen katastrophalen Risiken.",
-          "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
-          "datum": "2026-12-10"
-        },
-        {
-          "titel": "Claude darf Verschlüsselung nicht mehr angreifen",
-          "satz": "Nach Funden zu Schwächen in der Kryptografie verschärft Anthropic die Regeln auch für Claude Mythos.",
-          "text": "Nutzer dürfen keine neuen Methoden mehr entwickeln, um verbreitete Kryptografie zu brechen. Das gilt für Opus 5.5, Fable 5.2 und Mythos 5.2, auch im Cyber Verification Program. Normale Softwareentwicklung und das Beheben von Fehlern in Krypto-Code bleiben erlaubt.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/apps/nach-krypto-funden-claude-modelle-duerfen-verschluesselung-nicht-mehr-angreifen.100739/",
-          "datum": "2026-12-09"
-        },
-        {
-          "titel": "Claude findet möglichen neuen Zwergplaneten",
-          "satz": "Ein Doktorand spürte mit Claude in öffentlichen Teleskopdaten einen 700 bis 900 Kilometer großen Kandidaten auf.",
-          "text": "Die Suche in Archivdaten dauerte knapp fünf Stunden; das Objekt fand sich danach auch in Aufnahmen weiterer Teleskope. Ein MIT-Team entdeckte es parallel. Der Kandidat wäre etwa ein Drittel so groß wie Pluto.",
+          "titel": "Anthropic stuft KI-Forschungsrisiko höher ein",
+          "satz": "Wegen „Model 7“ gilt das Risiko automatisierter KI-Forschung nun als „unsicher“ statt „niedrig“.",
+          "text": "Anthropic hat zwei Bewertungen seines Risk Reports vom August aktualisiert. Das Alignment-Risiko bleibt niedrig, steigt aber, weil das aktuelle Modell deutlich leistungsfähiger ist. Das Vortraining des nächsten Spitzenmodells wird auf Januar verschoben.",
           "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-          "datum": "2026-12-08"
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "datum": "2026-12-10"
+        },
+        {
+          "titel": "OpenAI startet GPT-6.3 Astra",
+          "satz": "Das Modell verarbeitet Audio direkt und kann in Codex über 24 Stunden arbeiten.",
+          "text": "Knapp einen Monat nach GPT-6.2 bringt OpenAI GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten. Im Intelligence Index liegt es mit 64 Punkten knapp hinter Claude Fable 5.2, kostet pro Aufgabe aber etwa ein Viertel. Die Halluzinationsrate ist mit 64 Prozent höher.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/",
+          "datum": "2026-12-11"
+        },
+        {
+          "titel": "UK-Gericht: Modellgewichte sind keine Kopie",
+          "satz": "Getty Images verliert auch in der Berufung gegen Stability AI.",
+          "text": "Der Court of Appeal für England und Wales wies Gettys Berufung einstimmig ab. Die Vertriebsregeln des Urheberrechts gelten nur für physische Gegenstände, zudem kopiere das Modell keine Fotos. Das Landgericht München hatte im Fall GEMA gegen OpenAI anders geurteilt.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/",
+          "datum": "2026-12-10"
+        },
+        {
+          "titel": "Midjourney bringt Bildmodell V9",
+          "satz": "V9 erzeugt Typografie und Diagramme und bietet einen Thinking-Modus.",
+          "text": "Midjourney stellt alle Nutzer auf das neue Bildmodell V9 um, das längere Prompts versteht. Ein 4K-Upscaler ersetzt den bisherigen 2K-Upscaler, Gesichter bleiben über Szenen stabiler. Dazu kommt eine neue Weboberfläche mit Live-Vorschau.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/",
+          "datum": "2026-12-11"
         }
       ],
-      "hinweis": "Morgen-Test: heise nicht lesbar (Freigabe nicht erteilt). Ergänzend: The Decoder, ANSA, ComputerBase."
+      "hinweis": "heise (gesperrt) im Abendlauf nicht getestet. Ergänzend: The Decoder; weitere Quellen ohne Freigabe nicht abrufbar."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Kältenotstand: Bozen schafft 50 zusätzliche Schlafplätze",
-          "satz": "Rund hundert Menschen schlafen bei Minusgraden im Freien, die bestehenden Notplätze sind voll.",
-          "text": "Bürgermeister Claudio Corrarati kündigte 50 Betten im ehemaligen Alimarket an, betrieben über den Zivilschutz. Im Lemayr-Magazin sind alle 70 Plätze belegt. Team K kritisiert 12,5 Millionen Euro für Notlösungen seit 2021 ohne langfristiges Konzept.",
+          "titel": "Cyberangriff auf das Land Südtirol",
+          "satz": "Mehrere Websites, Server und Dienste der Landesverwaltung wurden vorsorglich abgeschaltet.",
+          "text": "Das Sicherheitszentrum von Informatica Alto Adige entdeckte am Freitag einen Cyberangriff auf die Systeme des Landes. Laut Verwaltung flossen keine Daten ab, wesentliche Dienste laufen weiter. Die Systeme sollen über das Wochenende gesichert und schrittweise wieder hochgefahren werden.",
           "quelle": "salto.bz",
-          "url": "https://salto.bz/it/article/10122026/emergenza-freddo-50-posti-piu",
-          "datum": "2026-12-10"
+          "url": "https://salto.bz/de/article/12122026/attacco-informatico-alla-provincia",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Abschiebezentrum Bozen: weiter kein Zeitplan",
-          "satz": "Kompatscher wartet auf eine Antwort des Regierungskommissars zum geplanten CPR neben dem Gefängnis.",
-          "text": "Das Zentrum soll auf rund vier Hektar beim Flughafen in Bozen Süd entstehen; laut Land ist das Areal baureif. Zuständig sind Justiz- und Innenministerium. Trient peilt für sein Zentrum Ende 2027 an.",
-          "quelle": "salto.bz",
-          "url": "https://salto.bz/it/article/10122026/cpr-una-risposta-ai-remigrazionisti",
-          "datum": "2026-12-10"
+          "titel": "Rekordhaushalt: 9,24 Milliarden für 2027",
+          "satz": "Erstmals fließt über eine Milliarde Euro in den Sozialbereich, Landeskindergeld steigt um fünf Prozent.",
+          "text": "Landeshauptmann Kompatscher hat im Landtag den Haushalt 2027 vorgestellt, 430 Millionen Euro mehr als im Vorjahr. Größter Posten ist das Gesundheitswesen mit knapp 2,1 Milliarden Euro, für Lehrergehälter sind 110 Millionen vorgesehen. Die Haushaltsdebatte folgt kommende Woche.",
+          "quelle": "UnserTirol24",
+          "url": "https://www.unsertirol24.com/2026/12/12/924-milliarden-euro-kompatscher-praesentiert-suedtirols-rekordhaushalt/",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Dorfmann fordert Steuern für Digitalkonzerne",
-          "satz": "Der SVP-Europaabgeordnete leitet die EU-Delegation bei UN-Steuerverhandlungen in Nairobi.",
-          "text": "Bei der sechsten Runde für eine UN-Konvention zur Steuerkooperation verlangt Herbert Dorfmann eine fairere Besteuerung von Meta, Google und Amazon. Diese zahlten in der EU kaum Steuern. Er fordert einheitliche Regeln in der EU und warnt, KI verschärfe das Problem.",
-          "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/10122026/bezahlen-hier-kaum-steuern",
-          "datum": "2026-12-10"
+          "titel": "Apfelernte 2026: mehr Industrieobst",
+          "satz": "Die Ernte sank leicht auf 1,05 Millionen Tonnen, neue Sorten legen deutlich zu.",
+          "text": "Laut Handelskammer und Assomela fiel die Südtiroler Apfelernte um rund ein Prozent. Gala brach um 16,6 Prozent ein, neue Sorten wie Envy und Kanzy wuchsen in zwei Jahren um 21 Prozent. Der Anteil des Industrieobsts stieg um 32 Prozent auf 12,8 Prozent.",
+          "quelle": "UnserTirol24",
+          "url": "https://www.unsertirol24.com/2026/12/12/weniger-tafelaepfel-mehr-industrieobst-erntebilanz-2026/",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Plattform gegen Clickday-Stress bei Sommerbetreuung",
-          "satz": "Die SVP Bozen schlägt ein zentrales Online-Portal für alle Sommerangebote der Stadt vor.",
-          "text": "Plätze für die Sommerbetreuung sind oft binnen Minuten vergeben. Das Portal soll Angebote nach Alter, Woche, Ort und Kosten filtern und wo möglich direkt anmelden. Die städtische Anmeldung für Sommer 2027 läuft im Jänner und Februar.",
-          "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/09122026/kommt-ein-portal-gegen-clickday-stress",
-          "datum": "2026-12-10"
+          "titel": "Neue Förderung für Photovoltaik und Speicher",
+          "satz": "Wärmepumpenbesitzer erhalten ab 2027 auch Zuschüsse für Photovoltaik und Batteriespeicher.",
+          "text": "Die Landesregierung hat die Energieförderrichtlinien 2027 mit rund sechs Millionen Euro genehmigt. Neu gefördert wird die Nachrüstung von Photovoltaik und Speichern, auch in Fernwärmegebieten. Anträge sind über myCIVIS vom 1. Jänner bis 31. Mai 2027 vor Arbeitsbeginn möglich.",
+          "quelle": "UnserTirol24",
+          "url": "https://www.unsertirol24.com/2026/12/12/energiefoerderung-2027-neue-zuschuesse-fuer-photovoltaik-und-batteriespeicher/",
+          "datum": "2026-12-12"
         }
       ],
-      "hinweis": "Morgen-Test: Rai Südtirol, stol.it nicht lesbar. Südtirol News nur ältere Meldungen abrufbar, UnserTirol24 und Alto Adige ohne Freigabe; daher alle Meldungen von salto.bz."
+      "hinweis": "Rai Südtirol und stol.it (nicht lesbar) im Abendlauf nicht getestet. Weitere salto-Artikel und Alto Adige ohne Freigabe; Ersatz: UnserTirol24 (drei Meldungen)."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Bayern-Krise: Eberl stellt sich hinter Kompany",
-          "satz": "Nach den Pleiten in Lille und gegen Slavia Prag erlebt der Trainer seine erste große Krise.",
-          "text": "Nach dem 3:5 gegen Slavia Prag blieb eine sportliche Analyse Kompanys aus. Sportvorstand Max Eberl will keine Grundsatzdebatte über dessen Spielidee. Beobachter halten eine taktische Anpassung für möglich.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-wie-viel-schweigen-vertraegt-die-krise",
-          "datum": "2026-12-10"
+          "titel": "Braathen gewinnt auch RTL in Val d’Isère",
+          "satz": "Der Brasilianer siegt 0,44 Sekunden vor Meillard, Brennsteiner wird Vierter.",
+          "text": "Lucas Pinheiro Braathen gewann den Riesentorlauf in Val d’Isère vor Loic Meillard und River Radamus. Bester Österreicher war Stefan Brennsteiner als Vierter. Marcel Hirscher verpasste bei seinem Comeback als 38. den zweiten Durchgang.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166210",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Mbappé bricht Champions-League-Rekord von Messi",
-          "satz": "Mit 78 Toren vor seinem 28. Geburtstag traf er häufiger als jeder andere Spieler.",
-          "text": "Beim 4:2 von Real Madrid bei Arsenal erzielte Mbappé zwei Tore. Er traf im achten Champions-League-Spiel in Folge, was bei Real zuvor nur Cristiano Ronaldo gelang. In der ewigen Torschützenliste ist er nun Fünfter.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/champions-league/2026/12/mbappe-bricht-messi-rekord-und-zieht-mit-ronaldo-gleich",
-          "datum": "2026-12-10"
+          "titel": "Kreuzbandriss: Saisonende für Feurstein",
+          "satz": "Der Österreicher stürzte im ersten Durchgang in Val d’Isère und wurde bereits operiert.",
+          "text": "Patrick Feurstein zog sich beim Sturz im Riesentorlauf einen Riss des vorderen Kreuzbands im linken Knie zu. Er wurde am Samstag in Hochrum operiert. Laut ÖSV ist die WM-Saison für den 30-Jährigen beendet.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166227",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Bayern-Frauen bauen Oberdorf vorsichtig auf",
-          "satz": "Nach zwei Kreuzbandrissen bekommt die Mittelfeldspielerin schrittweise mehr Einsatzminuten.",
-          "text": "Trainer José Barcala plant zunächst 10 bis 20 Minuten pro Spiel. Am Freitag empfängt Bayern den 1. FC Nürnberg. Schon ein Remis würde die vorzeitige Herbstmeisterschaft sichern.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/frauen-bundesliga/2026/12/fc-bayern-oberdorf-soll-weiter-geduldig-aufgebaut-werden",
-          "datum": "2026-12-10"
+          "titel": "Hütter gewinnt erste Abfahrt in Beaver Creek",
+          "satz": "Die Steirerin siegt 0,12 Sekunden vor Allison Mollin und holt ihren elften Weltcupsieg.",
+          "text": "Cornelia Hütter gewann die erste Damen-Abfahrt der Saison, die wegen Windes vom Super-G-Start gefahren wurde. Dritte wurde Ester Ledecka, Ricarda Haaser kam auf Platz fünf. Am Samstag folgt eine zweite Abfahrt, am Sonntag ein Super-G.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166174/",
+          "datum": "2026-12-11"
         },
         {
-          "titel": "Ulreichs emotionales Comeback im Bayern-Tor",
-          "satz": "Timo Hildebrand freut sich, dass das Spielen Ulreich nach einem schweren Jahr Halt gibt.",
-          "text": "Sven Ulreich hielt beim 1:0 gegen Paderborn seinen Kasten sauber. Nach dem Spiel sprach er emotional über seinen 2025 verstorbenen Sohn. Ex-Torwart Hildebrand würdigte das Comeback.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/hat-ihm-halt-gegeben-hildebrand-freut-sich-fuer-ulreich",
-          "datum": "2026-12-10"
+          "titel": "Bayern-Frauen mit Rekordserie",
+          "satz": "Nach dem 5:0 gegen Nürnberg sind sie 54 Ligaspiele ungeschlagen.",
+          "text": "Die Fußballerinnen des FC Bayern besiegten den 1. FC Nürnberg 5:0, Sarah Zadrazil traf früh zum 1:0. Mit 54 Spielen ohne Niederlage übertreffen sie die Bestmarke der Bayern-Männer. Diese waren 53 Ligaspiele ungeschlagen geblieben.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166176/",
+          "datum": "2026-12-11"
         }
       ],
-      "hinweis": "Ersatzquellen ORF Sport (Ski) und tennisnet ohne Meldungen der letzten 24 Stunden; Sportschau nur Ergebnistabelle. Daher alle Meldungen von Sport1."
+      "hinweis": "Sport1 nur mit älteren Vorberichten lesbar, Sportschau und tennisnet ohne aktuelle Meldungen; daher alle Meldungen von ORF Sport."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Superbonus: Zwangsverteilung auf zehn Jahre fällt",
-          "satz": "Die Regierung streicht per Änderungsantrag die umstrittene „spalmacrediti“-Regel aus dem Haushaltsgesetz.",
-          "text": "Staatssekretär Federico Freni kündigte den Antrag in der Haushaltskommission der Kammer an. Die geplante zwangsweise Verteilung der Superbonus-Guthaben im F24 auf zehn Jahre ist damit vom Tisch. Betroffen sind Inhaber von Steuerguthaben aus dem Superbonus.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/radiocor/nRC_10.12.2026_15.40_49710497",
+          "titel": "Bilanzgesetz 2027: neue Änderungsanträge",
+          "satz": "Die Erhöhung der Lohngrenze für Pauschalisten (forfettari) auf 60.000 Euro wurde abgelehnt.",
+          "text": "Zur Legge di bilancio 2027 liegen in der Camera 6.558 Änderungsanträge vor, die Regierung reichte 20 eigene ein. Für 2027 sind IRPEF-Sätze von 23, 33 und 43 Prozent mit Stufen bei 28.000 und 55.000 Euro vorgesehen. Die Verabschiedung wird bis 31. Dezember erwartet.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4473-legge-di-bilancio-2027-arriva-lok-dellue-alla-bozza-le-principali-misure.html",
           "datum": "2026-12-10"
         },
         {
-          "titel": "Bilanzfehler: maßgeblich sind verfügbare Informationen",
-          "satz": "Die Agentur klärt in der Risposta n. 239/2026 die steuerliche Korrektur von Bilanzfehlern.",
-          "text": "Entscheidend ist, welche Informationen bei Genehmigung des Jahresabschlusses verfügbar waren. Es geht um das vereinfachte Verfahren nach Art. 83 Abs. 1-ter TUIR für Bilanzen ab 2025. Ab 2027 gilt dafür Art. 92 Abs. 3 D.Lgs. 117/2026.",
+          "titel": "Witwenrente nach Tunesien nicht steuerpflichtig",
+          "satz": "Laut interpello n. 245 gilt Art. 18 des DBA Italien–Tunesien.",
+          "text": "Die Agenzia delle Entrate stellt in der risposta a interpello n. 245 vom 11. Dezember klar, dass eine italienische Witwenrente (pensione di reversibilità) an eine in Tunesien Ansässige nur dort steuerpflichtig ist. Der sostituto d’imposta kann die Befreiung direkt anwenden. Sonst ist eine Erstattung nach Art. 38 DPR 602/1973 möglich.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1135107_per_la_correzione_degli_errori_contabili_rilevano_le_informazioni.aspx",
-          "datum": "2026-12-10"
+          "url": "https://www.eutekne.info/Sezioni/Art_1135548_pensione_di_reversibilita_della_vedova_residente_in_tunisia_non.aspx",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "7-Prozent-Ersatzsteuer für UN-Pensionisten",
-          "satz": "Laut Risposta n. 244/2026 kann die UN-Pension als ausländische Rente gelten.",
-          "text": "Ein früherer UN-Mitarbeiter zieht ab 2027 nach Süditalien und bezieht seine Pension vom UN-Pensionsfonds UNJSPF. Er fragte nach der Ersatzsteuer von 7 Prozent (Art. 24-ter TUIR). Die Agentur bejaht die Einstufung als ausländische Rente.",
+          "titel": "Cassazione: keine Milde bei Steuerbetrug",
+          "satz": "Die particolare tenuità gilt nur für die abgeschwächte dichiarazione fraudolenta.",
+          "text": "Laut Cassazione Nr. 43256 ist die Straffreiheit wegen Geringfügigkeit (Art. 131-bis c.p.) beim Grundtatbestand von Art. 2 D.Lgs. 74/2000 ausgeschlossen. Sie greift nicht bei fiktiven Passiva über 100.000 Euro. Relevant für Beratung bei Steuerstrafverfahren.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1135420_sostitutiva_del_7_per_il_pensionato_onu_che_si_trasferisce_in.aspx",
-          "datum": "2026-12-11"
+          "url": "https://www.eutekne.info/Sezioni/Art_1135555_particolare_tenuita_solo_per_la_dichiarazione_fraudolenta_attenuata.aspx",
+          "datum": "2026-12-12"
         },
         {
-          "titel": "Neue Aufwertung von Betriebsimmobilien kostet",
-          "satz": "Das Haushaltsgesetz 2027 öffnet die Neubewertung (rivalutazione) von Betriebsimmobilien erneut.",
-          "text": "Geplant ist ein neuer Art. 364-ter im D.Lgs. 117/2026. Die Aufwertung ist nur gegen Zahlung möglich. Offen bleibt, wie wirksam sie angesichts schwankender Rechtsprechung der Cassazione tatsächlich ist.",
+          "titel": "EU erneuert automatischen Steuerdaten-Austausch",
+          "satz": "Der EU-Rat hat die neue Richtlinie zum Informationsaustausch endgültig genehmigt.",
+          "text": "Die neue Richtlinie ersetzt die 15 Jahre alte Regelung zum automatischen Austausch von Steuerinformationen und soll sie vereinfachen. Sie muss von Italien noch umgesetzt werden. Betroffen sind Meldepflichten von Finanzinstituten und Unternehmen.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1135423_la_nuova_rivalutazione_degli_immobili_e_a_pagamento.aspx",
-          "datum": "2026-12-11"
+          "url": "https://www.eutekne.info/Sezioni/Art_1135539_dopo_15_anni_nuova_veste_dello_scambio_automatico_delle_informazioni.aspx",
+          "datum": "2026-12-12"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Fehler), Il Sole Norme e tributi (IT) nicht lesbar. Ersatz: Eutekne (nur frei lesbarer Vorspann), Il Sole Radiocor EN; 0 von 4 amtlich."
+      "hinweis": "Agenzia delle Entrate, FiscoOggi und MEF nicht abrufbar (Fehler), Il Sole Norme e tributi (gesperrt) im Abendlauf nicht getestet. Ersatz: Eutekne (nur frei lesbarer Vorspann der Startseite), FiscoeTasse; 0 von 4 amtlich."
     }
   }
 }
