@@ -1,121 +1,85 @@
 {
- "issue": 67,
- "date": "Freitag, 11. Dezember 2026",
- "updated": "2026-12-11T05:51:05Z",
+ "issue": 68,
+ "date": "Samstag, 12. Dezember 2026",
+ "updated": "2026-12-12T05:50:57Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LOCAZIONI · CEDOLARE SECCA",
-   "title": "Cassazione a Sezioni Unite: cedolare secca anche se l'inquilino è un'impresa",
-   "url": "https://www.ecnews.it/fiscale/accertamento-e-contenzioso/accertamento/la-cedolare-secca-anche-nel-caso-di-locazione-a-favore-di-imprese/"
+   "kicker": "ACCERTAMENTO · DECADENZA",
+   "title": "Entro il 31 dicembre scadono gli accertamenti sul periodo d'imposta 2020",
+   "url": "https://www.eutekne.info/Sezioni/Art_1132765_entro_fine_anno_gli_accertamenti_sui_modelli_redditi_iva_e_irap.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HAUSHALT · ITALIEN",
-   "title": "Haushalt 2027: Regierung streicht die Superbonus-Streckung über zehn Jahre",
-   "url": "https://en.ilsole24ore.com/art/budget-bill-end-to-credit-spreading-and-the-superbonus-here-is-the-governments-amendment-AJiuPwhC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "Anthropic stuft Risiken neuer Modelle höher ein und bremst Vortraining",
-   "url": "https://www.anthropic.com/news/risk-report-updates"
+   "kicker": "MITTELSTAND · DEUTSCHLAND",
+   "title": "Unternehmensnachfolge: DIHK meldet Rekordlücke im Mittelstand",
+   "url": "https://www.wiwo.de/politik/deutschland/unternehmensnachfolge-dihk-warnt-vor-historischer-rekordluecke/100277065.html"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RIFORMA FISCALE · CODICE TRIBUTARIO",
-   "title": "Il Consiglio dei Ministri approva lo schema del Codice tributario",
-   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/codice-tributario-il-consiglio-dei-ministri-approva-lo-schema-di-decreto-legislativo/"
+   "kicker": "AGEVOLAZIONI · IPERAMMORTAMENTO",
+   "title": "Iperammortamento: comunicazione di completamento al GSE entro il 31 dicembre",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/agevolazioni/iperammortamento-la-rettifica-dei-costi-in-sede-di-completamento/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · RATEAZIONI",
-   "title": "Cartelle: dal 2027 fino a 96 rate senza provare la difficoltà",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/cartelle-esattoriali-1-gennaio-2027-versamenti-saldabili-96-rate-mensili-AJcINPiC"
+   "kicker": "LEGGE DI BILANCIO · EMENDAMENTI",
+   "title": "Manovra 2027: rivalutazione degli immobili estesa ai professionisti",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135562_verso_una_rivalutazione_degli_immobili_d_impresa_estesa_ai_professionisti.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · CREDITI D'IMPOSTA",
-   "title": "Credito d'imposta per design e ideazione estetica verso la proroga al 2027",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135471_verso_il_credito_d_imposta_per_le_attivita_di_design_e_ideazione.aspx"
+   "kicker": "AGEVOLAZIONI · ZES UNICA",
+   "title": "Tax credit ZES agricoltura: fruibile solo una parte del richiesto",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135545_determinate_le_percentuali_fruibili_del_tax_credit_investimenti.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · TESTO UNICO",
-   "title": "Reverse charge e split payment: nel TU IVA cambia il numero, non la disciplina",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/t-u-iva-reverse-charge-e-split-payment-cambiano-numero-non-disciplina/"
+   "kicker": "PENALE TRIBUTARIO · DICHIARAZIONE FRAUDOLENTA",
+   "title": "Dichiarazione fraudolenta: tenuità del fatto solo nell'ipotesi attenuata",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135555_particolare_tenuita_solo_per_la_dichiarazione_fraudolenta_attenuata.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · CCNL STUDI PROFESSIONALI",
-   "title": "CCNL studi professionali: rinnovo 2027–2029 con 201 euro di aumento",
-   "url": "https://www.ecnews.it/lavoro/rapporto-di-lavoro/diritto-sindacale/ccnl-studi-professionali-sottoscritta-lipotesi-di-rinnovo-per-il-triennio-2027-2029/"
+   "kicker": "TRIBUTI LOCALI · IPT",
+   "title": "IPT delle società di noleggio: decide la sede della gestione ordinaria",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/ipt-e-societa-di-noleggio-conta-la-sede-della-gestione-ordinaria/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · TRANSFER PRICING",
-   "title": "Transfer pricing: aggiustamenti di fine anno da calcolare ora",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/transfer-pricing-e-il-momento-dei-conteggi-per-gli-aggiustamenti-di-fine-anno/"
+   "kicker": "DIRITTO · GRUPPI SOCIETARI",
+   "title": "Direzione e coordinamento: quando si consolida il danno del socio di minoranza",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135540_il_danno_al_socio_della_eterodiretta_si_cristallizza_col_bilancio.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "PENALE TRIBUTARIO · BANCAROTTA",
-   "title": "Bancarotta fraudolenta: anche il consulente contabile può concorrere",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135440_il_legale_o_il_consulente_contabile_possono_concorrere_nella_bancarotta.aspx"
+   "kicker": "DIRITTO · SOCIETÀ",
+   "title": "Legge Capitali: via libera definitivo al correttivo del D.Lgs. 47/2026",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135546_approvato_in_via_definitiva_dal_governo_il_decreto_correttivo.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "WIRTSCHAFTSPRÜFUNG · DEUTSCHLAND",
-   "title": "PwC zahlt rund 130 Millionen Euro Bußgeld wegen falscher Abrechnungen",
-   "url": "https://www.handelsblatt.com/unternehmen/dienstleister/pwc-130-millionen-euro-bussgeld-und-ermittlungen-gegen-drei-beschuldigte/100276757.html"
+   "kicker": "KONJUNKTUR · ITALIEN",
+   "title": "Italiens Industrieproduktion steigt im Oktober leicht",
+   "url": "https://en.ilsole24ore.com/art/industry-istat-production-2-per-cent-october-19-per-cent-year-AJSWssiC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "STEUERN · ITALIEN",
-   "title": "IMU: vorausgefüllte Erklärung startet 2027 in rund 2.000 Gemeinden",
-   "url": "https://en.ilsole24ore.com/art/casa-cosi-imu-tax-returns-to-be-pre-filled-starting-with-2000-local-authorities-with-the-scheme-due-to-run-until-2027-AJevhGhC"
+   "title": "Haushalt 2027: Superbollo greift erst ab 200 Kilowatt",
+   "url": "https://en.ilsole24ore.com/art/budget-bill-introduces-a-reduction-in-the-superbollo-tax-with-savings-of-up-to-300-euros-AJ3D7GjC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Maserati setzt für den Neustart auf Huawei-Allianz und JAC",
-   "url": "https://en.ilsole24ore.com/art/maserati-plays-its-survival-card-a-deal-with-the-chinese-firms-hima-huawei-and-jac-new-models-and-cost-cutting-levante-is-reborn-AJ8x8ugC"
+   "kicker": "BANKEN · ITALIEN",
+   "title": "Unicredit kontrolliert erstmals mehr als die Hälfte der Commerzbank-Stimmrechte",
+   "url": "https://en.ilsole24ore.com/art/unicredit-rounds-up-its-stake-in-commerzbank-exceeding-50-per-cent-of-voting-rights-AJgNBwiC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIE · DEUTSCHLAND",
-   "title": "Koalition einigt sich auf neues EEG und Netzpaket",
-   "url": "https://www.wiwo.de/politik/deutschland/eeg-2027-steht-was-fuer-solar-wind-und-netze-jetzt-gilt/100276469.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · KRYPTOGRAFIE",
-   "title": "Anthropic und OpenAI finden Schwächen in gängiger Verschlüsselung",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · RECHENZENTREN",
-   "title": "Nscale stoppt Bau eines KI-Rechenzentrums für Anthropic",
-   "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · CHIPS",
-   "title": "Nvidia nennt in Quartalsbericht deutlich mehr Geschäftsrisiken",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · USA",
-   "title": "Senator Hawley will einjähriges Baumoratorium für KI-Rechenzentren",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
-  },
-  {
-   "block": "Box",
-   "kicker": "CLAUDE-TIPP FÜR FORTGESCHRITTENE",
-   "title": "Massenprüfung zum halben Preis: Batch-API mit Prompt Caching kombinieren",
-   "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+   "kicker": "INDUSTRIE · DEUTSCHLAND",
+   "title": "Ostdeutsche Chemie verliert binnen eines Jahres 2600 Stellen",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/industrie-ost-chemie-baut-binnen-eines-jahres-2600-stellen-ab/100276970.html"
   }
  ]
 }
