@@ -1,85 +1,37 @@
 {
- "issue": 68,
- "date": "Samstag, 12. Dezember 2026",
- "updated": "2026-12-12T05:50:57Z",
+ "issue": 69,
+ "date": "Sonntag, 13. Dezember 2026",
+ "updated": "2026-12-13T05:50:45Z",
  "items": [
   {
-   "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · DECADENZA",
-   "title": "Entro il 31 dicembre scadono gli accertamenti sul periodo d'imposta 2020",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132765_entro_fine_anno_gli_accertamenti_sui_modelli_redditi_iva_e_irap.aspx"
+   "block": "Wirtschaftsnews",
+   "kicker": "KLIMA · ITALIEN / EU",
+   "title": "Italien blockiert mit Sperrminorität die Reform des EU-Emissionshandels",
+   "url": "https://en.ilsole24ore.com/art/the-government-is-satisfied-with-the-outcome-of-the-environment-council-a-new-path-now-lies-ahead-AJeL34jC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "MITTELSTAND · DEUTSCHLAND",
-   "title": "Unternehmensnachfolge: DIHK meldet Rekordlücke im Mittelstand",
-   "url": "https://www.wiwo.de/politik/deutschland/unternehmensnachfolge-dihk-warnt-vor-historischer-rekordluecke/100277065.html"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · IPERAMMORTAMENTO",
-   "title": "Iperammortamento: comunicazione di completamento al GSE entro il 31 dicembre",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/agevolazioni/iperammortamento-la-rettifica-dei-costi-in-sede-di-completamento/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · EMENDAMENTI",
-   "title": "Manovra 2027: rivalutazione degli immobili estesa ai professionisti",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135562_verso_una_rivalutazione_degli_immobili_d_impresa_estesa_ai_professionisti.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · ZES UNICA",
-   "title": "Tax credit ZES agricoltura: fruibile solo una parte del richiesto",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135545_determinate_le_percentuali_fruibili_del_tax_credit_investimenti.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "PENALE TRIBUTARIO · DICHIARAZIONE FRAUDOLENTA",
-   "title": "Dichiarazione fraudolenta: tenuità del fatto solo nell'ipotesi attenuata",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135555_particolare_tenuita_solo_per_la_dichiarazione_fraudolenta_attenuata.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "TRIBUTI LOCALI · IPT",
-   "title": "IPT delle società di noleggio: decide la sede della gestione ordinaria",
-   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/ipt-e-societa-di-noleggio-conta-la-sede-della-gestione-ordinaria/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "DIRITTO · GRUPPI SOCIETARI",
-   "title": "Direzione e coordinamento: quando si consolida il danno del socio di minoranza",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135540_il_danno_al_socio_della_eterodiretta_si_cristallizza_col_bilancio.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "DIRITTO · SOCIETÀ",
-   "title": "Legge Capitali: via libera definitivo al correttivo del D.Lgs. 47/2026",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135546_approvato_in_via_definitiva_dal_governo_il_decreto_correttivo.aspx"
+   "kicker": "INSOLVENZEN · DEUTSCHLAND",
+   "title": "Firmenpleiten steigen trotz vier Quartalen Wachstum",
+   "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-zahl-der-insolvenzen-steigt-trotz-wirtschaftsaufschwung/100277002.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONJUNKTUR · ITALIEN",
-   "title": "Italiens Industrieproduktion steigt im Oktober leicht",
-   "url": "https://en.ilsole24ore.com/art/industry-istat-production-2-per-cent-october-19-per-cent-year-AJSWssiC"
+   "kicker": "HANDEL · ITALIEN",
+   "title": "POS-Pflicht: Händler müssen nur noch ein E-Geld-Instrument akzeptieren",
+   "url": "https://en.ilsole24ore.com/art/prepaid-cards-and-e-wallets-it-will-be-enough-to-accept-at-least-one-of-them-what-will-change-for-retailers-and-customers-AJdi7sjC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STEUERN · ITALIEN",
-   "title": "Haushalt 2027: Superbollo greift erst ab 200 Kilowatt",
-   "url": "https://en.ilsole24ore.com/art/budget-bill-introduces-a-reduction-in-the-superbollo-tax-with-savings-of-up-to-300-euros-AJ3D7GjC"
+   "kicker": "ARBEITSMARKT · ITALIEN",
+   "title": "Banken-Tarifvertrag: Entscheidende Verhandlungsrunde Ende Januar",
+   "url": "https://en.ilsole24ore.com/art/bank-workers-contract-non-stop-negotiations-renewal-due-at-the-end-of-january-AJcNtRjC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "BANKEN · ITALIEN",
-   "title": "Unicredit kontrolliert erstmals mehr als die Hälfte der Commerzbank-Stimmrechte",
-   "url": "https://en.ilsole24ore.com/art/unicredit-rounds-up-its-stake-in-commerzbank-exceeding-50-per-cent-of-voting-rights-AJgNBwiC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "Ostdeutsche Chemie verliert binnen eines Jahres 2600 Stellen",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/industrie-ost-chemie-baut-binnen-eines-jahres-2600-stellen-ab/100276970.html"
+   "kicker": "UNTERNEHMEN · DEUTSCHLAND",
+   "title": "Puma verfehlt Ergebnisziel wegen Ausfall eines Lizenzpartners",
+   "url": "https://www.wiwo.de/unternehmen/dienstleister/puma-sportartikelhersteller-puma-verfehlt-ergebnisprognose-aktie-unter-druck/100277196.html"
   }
  ]
 }
