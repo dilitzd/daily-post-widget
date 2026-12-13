@@ -1,8 +1,78 @@
 {
-  "updated": "2026-12-07T22:54:48+01:00",
+  "updated": "2026-12-13T22:56:10+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
+      {
+        "datum": "2026-12-13",
+        "ort": "Val d'Isère",
+        "land": "FRA",
+        "disziplin": "Slalom",
+        "wettbewerb": "Weltcup",
+        "url": "https://www.ski-nordique.net/ski-alpin-sensation-a-val-disere-azzolin-et-muffat-jeandet-sur-le-podium-du-slalom.6758473-87570.html",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Lucas Pinheiro Braathen",
+            "nation": "BRA",
+            "zeit": "1:35,95"
+          },
+          {
+            "rang": 2,
+            "name": "Antoine Azzolin",
+            "nation": "FRA",
+            "rueckstand": "+0,80"
+          },
+          {
+            "rang": 3,
+            "name": "Victor Muffat-Jeandet",
+            "nation": "FRA",
+            "rueckstand": "+0,97"
+          },
+          {
+            "rang": 4,
+            "name": "Eduard Hallberg",
+            "nation": "FIN",
+            "rueckstand": "+1,22"
+          },
+          {
+            "rang": 5,
+            "name": "Atle Lie McGrath",
+            "nation": "NOR",
+            "rueckstand": "+1,29"
+          },
+          {
+            "rang": 6,
+            "name": "Armand Marchant",
+            "nation": "BEL",
+            "rueckstand": "+1,52"
+          },
+          {
+            "rang": 7,
+            "name": "Henrik Kristoffersen",
+            "nation": "NOR",
+            "rueckstand": "+1,56"
+          },
+          {
+            "rang": 8,
+            "name": "Johannes Strolz",
+            "nation": "AUT",
+            "rueckstand": "+1,81"
+          },
+          {
+            "rang": 9,
+            "name": "Fabian Ax Swartz",
+            "nation": "SWE",
+            "rueckstand": "+1,82"
+          },
+          {
+            "rang": 10,
+            "name": "Laurie Taylor",
+            "nation": "GBR",
+            "rueckstand": "+1,87"
+          }
+        ]
+      },
       {
         "datum": "2026-12-06",
         "ort": "Beaver Creek",
@@ -118,64 +188,6 @@
           }
         ],
         "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
-      },
-      {
-        "datum": "2026-11-29",
-        "ort": "Copper Mountain",
-        "land": "USA",
-        "disziplin": "Riesenslalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Lucas Pinheiro Braathen",
-            "nation": "BRA",
-            "zeit": "2:21,01"
-          },
-          {
-            "rang": 2,
-            "name": "Stefan Brennsteiner",
-            "nation": "AUT",
-            "rueckstand": "+0,14"
-          },
-          {
-            "rang": 3,
-            "name": "Anton Grammel",
-            "nation": "GER",
-            "rueckstand": "+0,54"
-          },
-          {
-            "rang": 4,
-            "name": "Joshua Sturm",
-            "nation": "AUT",
-            "rueckstand": "+0,71"
-          },
-          {
-            "rang": 5,
-            "name": "Alban Elezi Cannaferina",
-            "nation": "FRA",
-            "rueckstand": "+0,75"
-          },
-          {
-            "rang": 6,
-            "name": "Flavio Vitale",
-            "nation": "FRA",
-            "rueckstand": "+0,78"
-          },
-          {
-            "rang": 7,
-            "name": "Marco Schwarz",
-            "nation": "AUT",
-            "rueckstand": "+0,95"
-          },
-          {
-            "rang": 8,
-            "name": "Marco Odermatt",
-            "nation": "SUI",
-            "rueckstand": "+0,96"
-          }
-        ],
-        "url": "https://sportnet.sme.sk/spravy/lyzovanie-vysledky-dnes-muzi-obrovsky-slalom-copper-mountain-svetovy-pohar-2026-2027/"
       }
     ],
     "gesamt": [
@@ -203,6 +215,40 @@
   },
   "damen": {
     "rennen": [
+      {
+        "datum": "2026-12-13",
+        "ort": "Beaver Creek",
+        "land": "USA",
+        "disziplin": "Super-G",
+        "wettbewerb": "Weltcup",
+        "url": "https://www.vol.at/raedler-dritte-bei-super-g-sieg-der-italienerin-goggia/11665541",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Sofia Goggia",
+            "nation": "ITA",
+            "zeit": "1:17,32"
+          },
+          {
+            "rang": 2,
+            "name": "Marta Bassino",
+            "nation": "ITA",
+            "rueckstand": "+0,15"
+          },
+          {
+            "rang": 3,
+            "name": "Ariane Rädler",
+            "nation": "AUT",
+            "rueckstand": "+0,19"
+          },
+          {
+            "rang": 4,
+            "name": "AJ Hurt",
+            "nation": "USA",
+            "rueckstand": "+0,44"
+          }
+        ]
+      },
       {
         "datum": "2026-11-29",
         "ort": "Killington",
@@ -317,72 +363,6 @@
           }
         ],
         "url": "https://skiracing.com/alice-robinson-edges-shiffrin-by-0-11-in-killington-giant-slalom/"
-      },
-      {
-        "datum": "2026-11-21",
-        "ort": "Gurgl",
-        "land": "AUT",
-        "disziplin": "Slalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Lara Colturi",
-            "nation": "ALB",
-            "zeit": "1:45,47"
-          },
-          {
-            "rang": 2,
-            "name": "Sara Hector",
-            "nation": "SWE",
-            "rueckstand": "+0,27"
-          },
-          {
-            "rang": 3,
-            "name": "Anna Swenn Larsson",
-            "nation": "SWE",
-            "rueckstand": "+0,30"
-          },
-          {
-            "rang": 4,
-            "name": "AJ Hurt",
-            "nation": "USA",
-            "rueckstand": "+0,39"
-          },
-          {
-            "rang": 5,
-            "name": "Hanna Aronsson Elfman",
-            "nation": "SWE",
-            "rueckstand": "+0,93"
-          },
-          {
-            "rang": 5,
-            "name": "Camille Rast",
-            "nation": "SUI",
-            "rueckstand": "+0,93"
-          },
-          {
-            "rang": 7,
-            "name": "Zrinka Ljutić",
-            "nation": "CRO"
-          },
-          {
-            "rang": 8,
-            "name": "Emma Aicher",
-            "nation": "GER"
-          },
-          {
-            "rang": 9,
-            "name": "Lara Della Mea",
-            "nation": "ITA"
-          },
-          {
-            "rang": 10,
-            "name": "Dzenifera Germane",
-            "nation": "LAT"
-          }
-        ],
-        "url": "https://skiracing.com/lara-colturi-claims-first-world-cup-win-in-gurgl/"
       }
     ],
     "gesamt": [
