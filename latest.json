@@ -1,115 +1,85 @@
 {
- "issue": 70,
- "date": "Montag, 14. Dezember 2026",
- "updated": "2026-12-14T05:51:11Z",
+ "issue": 71,
+ "date": "Dienstag, 15. Dezember 2026",
+ "updated": "2026-12-15T05:51:02Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "SCADENZE · VERSAMENTI",
-   "title": "Tax day del 16 dicembre: 132 versamenti, dal saldo IMU alle ritenute",
-   "url": "https://en.ilsole24ore.com/art/its-not-just-the-imu-there-are-132-payment-deadlines-with-tax-day-on-16-december-AJ0nKmjC"
+   "kicker": "LEGGE DI BILANCIO · SUPERBONUS",
+   "title": "Superbonus: il Governo propone di cancellare la rateizzazione decennale dei crediti",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/14/superbonus-verso-lo-stralcio-della-rateizzazione-decennale-obbligatoria-dei-crediti-dimposta/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STEUERN · ITALIEN",
-   "title": "Haushalt 2027: 30 Prozent weniger IRPEF für junge Neueingestellte",
-   "url": "https://en.ilsole24ore.com/art/budget-measures-for-newly-recruited-young-people-30-per-cent-irpef-cut-discounts-of-up-to-4000-euros-AJgm0NkC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · FORSCHUNG",
-   "title": "Anthropic-Ökonomen erwarten bis Ende 2028 deutlich schnelleren KI-Fortschritt",
-   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+   "kicker": "UNTERNEHMEN · ITALIEN",
+   "title": "Armani-Anteil: L'Oréal und EssilorLuxottica verhandeln, Abschluss bis Freitag möglich",
+   "url": "https://en.ilsole24ore.com/art/armani-valued-at-55-billion-essilux-and-loral-AJimd9lC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · ASSEGNAZIONE BENI",
-   "title": "Assegnazione agevolata dei beni ai soci da coordinare con il CPB",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134085_assegnazione_agevolata_dei_beni_da_coordinare_con_il_cpb.aspx"
+   "kicker": "FISCO · IVA · SCADENZE",
+   "title": "Acconto IVA 2026 entro il 28 dicembre: tre metodi di calcolo",
+   "url": "https://www.ecnews.it/fiscale/in-pratica/guida-agli-adempimenti/acconto-iva-2026-calcolo-esoneri-e-modalita-di-versamento/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IMPOSTE INDIRETTE · PRIMA CASA",
-   "title": "Prima casa: la dichiarazione mendace non si sana con atto integrativo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134667_la_cassazione_limita_il_campo_d_azione_dell_atto_integrativo_per.aspx"
+   "kicker": "FISCO · IVA · DETRAZIONE",
+   "title": "Detrazione IVA retroimputata: la Corte UE riapre il dibattito",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/detrazione-iva-retro-imputabile-norma-italiana-tutta-da-rifare/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · TRANSAZIONE FISCALE",
-   "title": "Composizione negoziata: transazione fiscale vincolata alla proposta indicata dall'esperto",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132423_contenuto_vincolante_dell_accordo_transattivo_se_la_cnc_si_e_conclusa.aspx"
+   "kicker": "FISCO · OPERAZIONI STRAORDINARIE",
+   "title": "Scissione asimmetrica di immobili: per le Entrate nessun abuso",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136225_l_agenzia_conferma_la_legittimita_della_scissione_asimmetrica.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IRAP · ENTI NON COMMERCIALI",
-   "title": "IRAP con metodo retributivo: contributi INAIL deducibili per la Cassazione",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134216_irap_degli_enti_non_commerciali_al_nodo_dei_contributi_inail.aspx"
+   "kicker": "ACCERTAMENTO · INDAGINI BANCARIE",
+   "title": "Indagini bancarie: serve prova contraria analitica, anche sui conti cointestati",
+   "url": "https://www.ecnews.it/fiscale/accertamento-e-contenzioso/accertamento/indagini-bancarie-con-prova-contraria-rafforzata/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · TRANSFER PRICING",
-   "title": "Transfer pricing: la tested party estera richiede dati finanziari affidabili",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133820_la_scelta_della_tested_party_dipende_anche_dai_dati_finanziari.aspx"
+   "kicker": "PROFESSIONE · VISTO DI CONFORMITÀ",
+   "title": "Visto di conformità: la polizza obbligatoria non copre tutto",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/la-responsabilita-del-vistatore-alla-prova-dei-limiti-della-garanzia-assicurativa/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DIRITTO · CESSIONE D'AZIENDA",
-   "title": "Cessione d'azienda: il cedente risponde dei contributi consortili arretrati",
-   "url": "https://www.eutekne.info/Sezioni/Art_1130334_cedente_dell_azienda_responsabile_solidale_per_i_debiti_consortili.aspx"
+   "kicker": "ACCERTAMENTO · STATUTO DEL CONTRIBUENTE",
+   "title": "Dicembre senza avvisi bonari e lettere di compliance",
+   "url": "https://www.ecnews.it/fiscale/accertamento-e-contenzioso/accertamento/il-dicembre-bianco-il-fisco-si-ferma/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · SICUREZZA",
-   "title": "Lavoratori agricoli stagionali: formazione sulla sicurezza entro 30 giorni",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135498_per_i_lavoratori_agricoli_la_formazione_deve_essere_completata.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · RITENUTE",
+   "title": "Spettacoli di società ungherese: niente ritenuta del 30% senza stabile organizzazione",
+   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/prestazioni-artistiche-di-societa-ungherese-in-italia-niente-ritenuta-del-30-senza-stabile-organizzazione/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "BAU · ITALIEN",
-   "title": "Condono: Regierung einigt sich auf Fristen für Denkmalschutzbehörden",
-   "url": "https://en.ilsole24ore.com/art/agreement-reached-on-the-condono-c-scheme-and-giulis-favourable-opinion-AJmmQ4kC"
+   "kicker": "ARBEITSMARKT · ITALIEN",
+   "title": "Tarifrunde für drei Millionen Beschäftigte im Handel und Dienstleistungssektor",
+   "url": "https://en.ilsole24ore.com/art/tertiary-sector-renew-employment-contracts-by-march-through-collective-bargaining-AJ6SynlC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "IMMOBILIEN · ITALIEN / EU",
-   "title": "Italien verpflichtet sich erstmals zur Umsetzung der EU-Gebäuderichtlinie",
-   "url": "https://en.ilsole24ore.com/art/green-homes-the-italian-government-formally-commits-to-transposing-the-directive-AJJuWZjC"
+   "kicker": "DIGITALPOLITIK · ITALIEN",
+   "title": "Haushalt 2027: IT-Verband kritisiert Ausschluss von US-Cloudanbietern",
+   "url": "https://en.ilsole24ore.com/art/anitec-assinform-motion-to-withdraw-the-provision-halting-the-use-of-us-suppliers-services-by-the-public-administration-AJ0cdplC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KLIMA · DEUTSCHLAND",
-   "title": "Bund fördert 13 Industrieprojekte mit bis zu 4,92 Milliarden Euro",
-   "url": "https://www.handelsblatt.com/politik/deutschland/klimaneutralitaet-wirtschaftsministerium-sagt-fuenf-milliarden-euro-fuer-industrie-zu/100277310.html"
+   "kicker": "KONJUNKTUR · DEUTSCHLAND",
+   "title": "Ifo: Aufschwung in Deutschland hält an, Prognose leicht gesenkt",
+   "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-ifo-sieht-deutschland-weiterhin-im-aufschwung/100277522.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · CYBERSICHERHEIT",
-   "title": "Datenleck bei Zahlungsdienstleister trifft Kunden von Ryanair und Jet2",
-   "url": "https://www.wiwo.de/unternehmen/dienstleister/ryanair-wizz-air-und-jet2-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277262.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · BUCHHALTUNG",
-   "title": "QuickBooks-Plugins bringen Buchhaltung und Kanzlei-Workflows in Claude",
-   "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · OPENAI",
-   "title": "OpenAI verfehlt laut Bericht im November die meisten Umsatzziele",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · USA",
-   "title": "Ehemalige Sicherheitsforscher von Anthropic und OpenAI werben für KI-Bremsgesetze",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · DEUTSCHLAND",
-   "title": "Xing-Gründer startet Mobilfunkanbieter mit Hunderten KI-Agenten",
-   "url": "https://www.handelsblatt.com/technik/it-internet/simsalasim-xing-gruender-baut-mobilfunkanbieter-mit-ki-agenten/100273730.html"
+   "kicker": "IMMOBILIEN · DEUTSCHLAND",
+   "title": "Hauskauf: Verkäufer geben bei den Preisen nach",
+   "url": "https://www.wiwo.de/finanzen/immobilien/hauskauf-jetzt-geben-verkaeufer-bei-preisen-fuer-immobilien-nach/100277363.html"
   }
  ]
 }
