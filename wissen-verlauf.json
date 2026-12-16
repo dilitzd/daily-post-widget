@@ -1643,5 +1643,50 @@
   "datum": "2026-12-15",
   "typ": "bau",
   "wert": "Fallingwater"
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "artikel",
+  "wert": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990"
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "ort",
+  "wert": "Hallstatt"
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "fakt",
+  "wert": "Bevölkerung: Rund 306.600 Menschen lebten 2025 in Südtiroler Gemeinden mit weniger als 10.000 Einwohnern."
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "fakt",
+  "wert": "Wirtschaft: Deutschlands Exporte sanken im Oktober 2026 um 2,1 Prozent auf 138,2 Milliarden Euro."
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "fakt",
+  "wert": "Klima: Die Meere (60°S–60°N) erreichten im November 2026 mit 20,92 °C einen Novemberrekord."
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "wiki",
+  "wert": "Boston Tea Party"
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "bild",
+  "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/1280px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg"
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "bildkat",
+  "wert": "Tiere"
+ },
+ {
+  "datum": "2026-12-16",
+  "typ": "bau",
+  "wert": "Galleria Vittorio Emanuele II"
  }
 ]
