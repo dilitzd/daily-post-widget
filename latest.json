@@ -1,85 +1,121 @@
 {
- "issue": 71,
- "date": "Dienstag, 15. Dezember 2026",
- "updated": "2026-12-15T05:51:02Z",
+ "issue": 72,
+ "date": "Mittwoch, 16. Dezember 2026",
+ "updated": "2026-12-16T05:50:56Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · SUPERBONUS",
-   "title": "Superbonus: il Governo propone di cancellare la rateizzazione decennale dei crediti",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/14/superbonus-verso-lo-stralcio-della-rateizzazione-decennale-obbligatoria-dei-crediti-dimposta/"
+   "kicker": "LEGGE DI BILANCIO · EMENDAMENTI",
+   "title": "Emendamenti del Governo: iperammortamento fino a giugno 2029 e nuova ritenuta sui pagamenti",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136592_depositati_gli_emendamenti_del_governo_al_ddl_di_bilancio_iper.aspx"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "HAUSHALT · ITALIEN",
+   "title": "Haushalt 2027: Frührente mit 64 und höhere Kontoabgabe für Unternehmen",
+   "url": "https://en.ilsole24ore.com/art/budget-measures-for-businesses-extension-of-the-hyper-depreciation-scheme-and-merger-bonus-AJn4JCnC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · SICHERHEIT",
+   "title": "Anthropic stuft Risiko automatisierter KI-Forschung auf „ungewiss“ hoch",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "DIRITTO CIVILE · INTERESSI",
+   "title": "Dal 1° gennaio 2027 il tasso di interesse legale sale al 3,4%",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136593_dal_1_gennaio_tasso_di_interesse_legale_al_3_4.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "AGEVOLAZIONI · TRANSIZIONE 5.0",
+   "title": "Contributo \"esodati\" Transizione 5.0: domande dal 16 dicembre al 15 aprile",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136540_da_oggi_le_domande_per_l_erogazione_del_contributo_esodati_transizione.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "FISCO · IVA · FATTURAZIONE",
+   "title": "Fattura omessa o irregolare: comunicazione TD29 entro 90 giorni",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/15/fattura-omessa-o-irregolare-segnalazione-entro-90-giorni-con-il-td29/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "DIRITTO · SOCIETÀ",
+   "title": "Srl sotto il minimo: la rinuncia ai crediti dei soci evita la ricapitalizzazione",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136475_ricapitalizzazione_non_necessaria_con_tempestiva_rinuncia_dei.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "BILANCIO · PERDITE",
+   "title": "Perdite Covid 2021: con il bilancio 2026 finisce la sospensione",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/gestione-delle-perdite-covid-e-conseguenze-civilistiche-nel-bilancio-di-esercizio-2026/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "TRIBUTI LOCALI · IMU",
+   "title": "Abitazione principale con stanze locate: il monolocale contiguo paga l'IMU",
+   "url": "https://www.ecnews.it/fiscale/in-pratica/casi-operativi-euroconference-news/stanze-locate-nellabitazione-principale-se-si-tratta-di-un-monolocale-contiguo-non-opera-lesenzione-dal-saldo-imu/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "FISCALITÀ INTERNAZIONALE · TRANSFER PRICING",
+   "title": "Transfer pricing: aggiustamenti da quantificare prima della chiusura dell'esercizio",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/sul-transfer-pricing-e-corsa-aggiustamenti-entro-fine-anno-AJyIzqlC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "UNTERNEHMEN · ITALIEN",
-   "title": "Armani-Anteil: L'Oréal und EssilorLuxottica verhandeln, Abschluss bis Freitag möglich",
-   "url": "https://en.ilsole24ore.com/art/armani-valued-at-55-billion-essilux-and-loral-AJimd9lC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCO · IVA · SCADENZE",
-   "title": "Acconto IVA 2026 entro il 28 dicembre: tre metodi di calcolo",
-   "url": "https://www.ecnews.it/fiscale/in-pratica/guida-agli-adempimenti/acconto-iva-2026-calcolo-esoneri-e-modalita-di-versamento/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCO · IVA · DETRAZIONE",
-   "title": "Detrazione IVA retroimputata: la Corte UE riapre il dibattito",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/detrazione-iva-retro-imputabile-norma-italiana-tutta-da-rifare/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCO · OPERAZIONI STRAORDINARIE",
-   "title": "Scissione asimmetrica di immobili: per le Entrate nessun abuso",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136225_l_agenzia_conferma_la_legittimita_della_scissione_asimmetrica.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · INDAGINI BANCARIE",
-   "title": "Indagini bancarie: serve prova contraria analitica, anche sui conti cointestati",
-   "url": "https://www.ecnews.it/fiscale/accertamento-e-contenzioso/accertamento/indagini-bancarie-con-prova-contraria-rafforzata/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "PROFESSIONE · VISTO DI CONFORMITÀ",
-   "title": "Visto di conformità: la polizza obbligatoria non copre tutto",
-   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/bilancio/la-responsabilita-del-vistatore-alla-prova-dei-limiti-della-garanzia-assicurativa/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · STATUTO DEL CONTRIBUENTE",
-   "title": "Dicembre senza avvisi bonari e lettere di compliance",
-   "url": "https://www.ecnews.it/fiscale/accertamento-e-contenzioso/accertamento/il-dicembre-bianco-il-fisco-si-ferma/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · RITENUTE",
-   "title": "Spettacoli di società ungherese: niente ritenuta del 30% senza stabile organizzazione",
-   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/tassazione-e-redditi-di-lavoro/prestazioni-artistiche-di-societa-ungherese-in-italia-niente-ritenuta-del-30-senza-stabile-organizzazione/"
+   "title": "Staatsbahn FS erwartet 2026 Verlust und plant 200 Milliarden Investitionen",
+   "url": "https://en.ilsole24ore.com/art/fs-strisciuglio-2026-a-net-loss-a-three-phase-plan-a-new-direction-AJymr0mC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEITSMARKT · ITALIEN",
-   "title": "Tarifrunde für drei Millionen Beschäftigte im Handel und Dienstleistungssektor",
-   "url": "https://en.ilsole24ore.com/art/tertiary-sector-renew-employment-contracts-by-march-through-collective-bargaining-AJ6SynlC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "DIGITALPOLITIK · ITALIEN",
-   "title": "Haushalt 2027: IT-Verband kritisiert Ausschluss von US-Cloudanbietern",
-   "url": "https://en.ilsole24ore.com/art/anitec-assinform-motion-to-withdraw-the-provision-halting-the-use-of-us-suppliers-services-by-the-public-administration-AJ0cdplC"
+   "kicker": "BRANCHEN · ITALIEN",
+   "title": "Modebranche: drittes Jahr mit sinkenden Umsätzen",
+   "url": "https://en.ilsole24ore.com/art/fashion-industry-third-year-of-falling-revenues-but-things-will-improve-by-2025-AJMVtjmC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "KONJUNKTUR · DEUTSCHLAND",
-   "title": "Ifo: Aufschwung in Deutschland hält an, Prognose leicht gesenkt",
-   "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-ifo-sieht-deutschland-weiterhin-im-aufschwung/100277522.html"
+   "title": "ZEW-Konjunkturerwartungen fallen stärker als erwartet",
+   "url": "https://www.handelsblatt.com/politik/konjunktur/zew-prognose-fuer-konjunktur-sinkt-staerker-als-erwartet/100277937.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "IMMOBILIEN · DEUTSCHLAND",
-   "title": "Hauskauf: Verkäufer geben bei den Preisen nach",
-   "url": "https://www.wiwo.de/finanzen/immobilien/hauskauf-jetzt-geben-verkaeufer-bei-preisen-fuer-immobilien-nach/100277363.html"
+   "kicker": "PREISE · DEUTSCHLAND",
+   "title": "Großhandelspreise steigen im November um 8 Prozent",
+   "url": "https://www.wiwo.de/unternehmen/handel/preisentwicklung-grosshandelspreise-steigen-langsamer-plus-acht-prozent-im-november/100277842.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · MISSBRAUCH",
+   "title": "Anthropic stoppt Netzwerk, das Claude für Söldneranwerbung nutzte",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · FINANZIERUNG",
+   "title": "Perplexity sammelt Geld bei 35 Milliarden Dollar Bewertung ein",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MODELLE · AGENTEN",
+   "title": "OpenAI stellt „Skydive“ zur Sprachsteuerung des Computers vor",
+   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-skydive-openai-laesst-computer-mit-ki-steuern/100277764.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · ARBEITSWELT",
+   "title": "OECD: KI hebt Produktivität, wird bei der Arbeit aber wenig genutzt",
+   "url": "https://www.handelsblatt.com/technik/ki/oecd-ki-steigert-produktivitaet-trotz-geringer-nutzung-am-arbeitsplatz/100277097.html"
+  },
+  {
+   "block": "Box",
+   "kicker": "USECASE DER WOCHE · TAXATION",
+   "title": "Copeland Buhl: KI für Steuerrecherche und Antwortschreiben an Finanzbehörden",
+   "url": "https://tax.thomsonreuters.com/en/insights/case-studies/from-hours-to-minutes-how-cocounsel-reimagined-tax-workflow-efficiency-at-copeland-buhl"
   }
  ]
 }
