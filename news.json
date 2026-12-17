@@ -1,397 +1,397 @@
 {
- "updated": "2026-12-17T03:58:59+01:00",
- "zitat": {
-  "text": "Man kann ohne Motoren fliegen, aber nicht ohne Wissen und Können.",
-  "original": "It is possible to fly without motors, but not without knowledge and skill.",
-  "person": "Wilbur Wright",
-  "info": "Flugpionier, 1867–1912",
-  "quelle": "Brief an Octave Chanute, 13. Mai 1900",
-  "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/flight_forebears.html",
-  "datum": "2026-12-17"
- },
- "artikel": {
-  "norm": "Art. 85 TUIR",
-  "gesetz": "DPR 917/1986 – Testo unico delle imposte sui redditi",
-  "titel": "Ricavi",
-  "auszug": "Sono considerati ricavi: a) i corrispettivi delle cessioni di beni e delle prestazioni di servizi alla cui produzione o al cui scambio è diretta l'attività dell'impresa; […]",
-  "erklaerung": "Art. 85 bestimmt, was bei Unternehmen als Erlös (ricavi) gilt, vor allem Entgelte (corrispettivi) für Waren und Leistungen der eigenen Geschäftstätigkeit. Praxisfrage ist die Abgrenzung zum Veräußerungsgewinn (plusvalenza). Ab 1.1.2027 gilt das neue Testo unico (D.Lgs. 117/2026).",
-  "url": "https://www.brocardi.it/testo-unico-imposte-redditi/titolo-ii/capo-ii/sezione-i/art85.html",
-  "stand": "2026-09-26",
-  "datum": "2026-12-17"
- },
- "wissen": {
-  "quelle": "bild der wissenschaft",
-  "titel": "390 Schädel in Cartagenas Amphitheater entdeckt",
-  "zusammenfassung": "Im römischen Amphitheater von Cartagena fanden Archäologen eine rund 2200 Jahre alte Grube mit mindestens 390 Schädeln, meist junger Männer. Vermutlich sind es Gefallene der römischen Eroberung 209 v. Chr.",
-  "url": "https://wissenschaft.de/artikel/antikes-massengrab-mit-390-schaedeln-zeugt-von-einem-massaker",
-  "datum": "2026-12-14"
- },
- "ort": {
-  "name": "Victoriafälle",
-  "land": "Simbabwe/Sambia",
-  "lat": -17.9245,
-  "lon": 25.855,
-  "zoom": 10,
-  "beschreibung": "Der Sambesi stürzt hier auf 1708 Metern Breite in eine 110 Meter tiefe Schlucht; seit 1989 sind die Fälle UNESCO-Weltnaturerbe.",
-  "url": "https://de.wikipedia.org/wiki/Victoriaf%C3%A4lle",
-  "datum": "2026-12-17"
- },
- "fakten": [
-  {
-   "thema": "Bevölkerung",
-   "text": "2024 lebten weltweit 304 Millionen internationale Migranten, 3,7 Prozent der Weltbevölkerung.",
-   "quelle": "UN DESA",
-   "url": "https://www.un.org/en/global-issues/migration"
+  "updated": "2026-12-17T18:49:33+01:00",
+  "zitat": {
+    "text": "Man kann ohne Motoren fliegen, aber nicht ohne Wissen und Können.",
+    "original": "It is possible to fly without motors, but not without knowledge and skill.",
+    "person": "Wilbur Wright",
+    "info": "Flugpionier, 1867–1912",
+    "quelle": "Brief an Octave Chanute, 13. Mai 1900",
+    "url": "https://smithsonianeducation.org/educators/lesson_plans/wright/flight_forebears.html",
+    "datum": "2026-12-17"
   },
-  {
-   "thema": "Wirtschaft",
-   "text": "Italiens Industrieproduktion stieg im Oktober 2026 um 1,2 Prozent gegenüber dem Vorjahresmonat.",
-   "quelle": "ISTAT",
-   "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/"
+  "artikel": {
+    "norm": "Art. 85 TUIR",
+    "gesetz": "DPR 917/1986 – Testo unico delle imposte sui redditi",
+    "titel": "Ricavi",
+    "auszug": "Sono considerati ricavi: a) i corrispettivi delle cessioni di beni e delle prestazioni di servizi alla cui produzione o al cui scambio è diretta l'attività dell'impresa; […]",
+    "erklaerung": "Art. 85 bestimmt, was bei Unternehmen als Erlös (ricavi) gilt, vor allem Entgelte (corrispettivi) für Waren und Leistungen der eigenen Geschäftstätigkeit. Praxisfrage ist die Abgrenzung zum Veräußerungsgewinn (plusvalenza). Ab 1.1.2027 gilt das neue Testo unico (D.Lgs. 117/2026).",
+    "url": "https://www.brocardi.it/testo-unico-imposte-redditi/titolo-ii/capo-ii/sezione-i/art85.html",
+    "stand": "2026-09-26",
+    "datum": "2026-12-17"
   },
-  {
-   "thema": "Klima",
-   "text": "2026 wird laut Copernicus wahrscheinlich das zweitwärmste Jahr seit Messbeginn, nach 2024.",
-   "quelle": "Copernicus",
-   "url": "https://climate.copernicus.eu/2026-and-4-year-global-temperature-average-track-exceed-15degc-above-pre-industrial-levels"
+  "wissen": {
+    "quelle": "bild der wissenschaft",
+    "titel": "390 Schädel in Cartagenas Amphitheater entdeckt",
+    "zusammenfassung": "Im römischen Amphitheater von Cartagena fanden Archäologen eine rund 2200 Jahre alte Grube mit mindestens 390 Schädeln, meist junger Männer. Vermutlich sind es Gefallene der römischen Eroberung 209 v. Chr.",
+    "url": "https://wissenschaft.de/artikel/antikes-massengrab-mit-390-schaedeln-zeugt-von-einem-massaker",
+    "datum": "2026-12-14"
+  },
+  "ort": {
+    "name": "Victoriafälle",
+    "land": "Simbabwe/Sambia",
+    "lat": -17.9245,
+    "lon": 25.855,
+    "zoom": 10,
+    "beschreibung": "Der Sambesi stürzt hier auf 1708 Metern Breite in eine 110 Meter tiefe Schlucht; seit 1989 sind die Fälle UNESCO-Weltnaturerbe.",
+    "url": "https://de.wikipedia.org/wiki/Victoriaf%C3%A4lle",
+    "datum": "2026-12-17"
+  },
+  "fakten": [
+    {
+      "thema": "Bevölkerung",
+      "text": "2024 lebten weltweit 304 Millionen internationale Migranten, 3,7 Prozent der Weltbevölkerung.",
+      "quelle": "UN DESA",
+      "url": "https://www.un.org/en/global-issues/migration"
+    },
+    {
+      "thema": "Wirtschaft",
+      "text": "Italiens Industrieproduktion stieg im Oktober 2026 um 1,2 Prozent gegenüber dem Vorjahresmonat.",
+      "quelle": "ISTAT",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026/"
+    },
+    {
+      "thema": "Klima",
+      "text": "2026 wird laut Copernicus wahrscheinlich das zweitwärmste Jahr seit Messbeginn, nach 2024.",
+      "quelle": "Copernicus",
+      "url": "https://climate.copernicus.eu/2026-and-4-year-global-temperature-average-track-exceed-15degc-above-pre-industrial-levels"
+    }
+  ],
+  "wiki": {
+    "titel": "Wright Flyer",
+    "zusammenfassung": "Mit ihrem ersten Motorflugzeug gelangen Orville und Wilbur Wright am 17. Dezember 1903 vier Flüge, der längste über rund 260 Meter. Ob es der erste Motorflug überhaupt war, ist wegen Gustav Weißkopf umstritten.",
+    "url": "https://de.wikipedia.org/wiki/Wright_Flyer",
+    "datum": "2026-12-17"
+  },
+  "bild": {
+    "kurz": "Taktsang Bhutan",
+    "titel": "Kloster Taktsang – das Tigernest in Bhutan",
+    "beschreibung": "Das Kloster Taktsang klebt im oberen Paro-Tal an einer Felswand und wird auch „Nest des Tigers“ genannt.",
+    "kategorie": "Menschen",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/1280px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "fotograf": "Nina R (Bearbeitung: UnpetitproleX)",
+    "lizenz": "CC BY 2.0",
+    "datum": "2026-12-17"
+  },
+  "bau": {
+    "name": "Sydney Opera House",
+    "kurz": "Opernhaus Sydney",
+    "ort": "Sydney, Australien",
+    "architekt": "Jørn Utzon",
+    "jahr": "1959–1973",
+    "stil": "Moderne",
+    "beschreibung": "Utzons Bau mit den gekrümmten Dachschalen wurde nach 14 Jahren Bauzeit 1973 eröffnet und ist seit 2007 UNESCO-Welterbe.",
+    "url": "https://de.wikipedia.org/wiki/Sydney_Opera_House",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sydney_Australia._%2821339175489%29.jpg/1280px-Sydney_Australia._%2821339175489%29.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._(21339175489).jpg",
+    "fotograf": "Bernard Spragg. NZ",
+    "lizenz": "CC0",
+    "datum": "2026-12-17"
+  },
+  "themen": {
+    "politik": {
+      "titel": "Internationale Politik",
+      "items": [
+        {
+          "titel": "Russia, l'UE vara il 22° pacchetto di sanzioni",
+          "satz": "Colpite altre sei banche russe, 63 istituti finanziari anche in Paesi terzi e operatori di criptovalute.",
+          "text": "Il Consiglio UE ha adottato nuove misure contro finanza, industria militare ed energia russe per spingere Mosca a negoziare la pace in Ucraina. Le sanzioni economiche sono state prorogate di 36 mesi, fino a fine dicembre 2029. Il divieto di transazioni riguarda anche istituti con sede in Kirghizistan, Serbia e Vietnam.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_17.12.2026_12.11_28610286",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Über 2.000 Gefangene zwischen Russland und Ukraine getauscht",
+          "satz": "Beide Seiten vereinbarten zudem drei 48-stündige Waffenruhen über die Feiertage ab dem 24. Dezember.",
+          "text": "An der belarussischen Grenze haben Russland und die Ukraine seit Dienstag mehr als 2.000 Gefangene ausgetauscht, geplant sind insgesamt 3.404. Die US-Gesandten Kushner und Witkoff sprachen von einem Durchbruch der Friedensbemühungen. Zugleich töteten russische Angriffe in der Nacht elf Menschen; Selenskyj wirft Moskau vor, die Gespräche zu untergraben.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451222/",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Iran, Pil giù del 10,8% per la guerra",
+          "satz": "Nello Stretto di Hormuz una petroliera ha preso fuoco dopo aver urtato una mina.",
+          "text": "Secondo l'istituto statistico nazionale, l'economia iraniana si è contratta nel primo semestre a causa del conflitto con gli Stati Uniti; senza petrolio il calo è del 4%. La difesa iraniana dice di aver abbattuto un drone americano vicino a Qeshm. Intanto il Board of Peace di Trump e l'Egitto addestreranno circa 400 agenti palestinesi per Gaza.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/war-latest-news-iran-oil-price-drop-108-per-cent-first-half-of-the-year-hormuz-oil-tanker-fire-collision-with-a-mine-AJwKC1oC",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Epstein, la Camera respinge il veto di Trump",
+          "satz": "Con 415 voti contro 5 i deputati vogliono imporre la pubblicazione di altri documenti del caso.",
+          "text": "Trump aveva bloccato la legge, approvata quasi all'unanimità dal Congresso, definendola incostituzionale e sostenendo di essere stato scagionato. Il testo permetterebbe a vittime, procuratori statali e parlamentari di agire in giudizio per ottenere la divulgazione. È il terzo veto del suo secondo mandato e incrina i rapporti con parte della sua base.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/epstein-files-trump-vetoes-the-publication-of-new-documents-AJmTDcoC",
+          "datum": "2026-12-17"
+        }
+      ],
+      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Abendlauf übersprungen; Il Sole über die englische Ausgabe (Artikel per Suche, Rubrikseite ohne Freigabe). Ersatz: ORF."
+    },
+    "wirtschaft": {
+      "titel": "Wirtschaft",
+      "items": [
+        {
+          "titel": "EZB erhöht Leitzins auf 2,75 Prozent",
+          "satz": "Es ist bereits die dritte Anhebung in diesem Jahr, die Bank of England hält dagegen still.",
+          "text": "Die Europäische Zentralbank hat den Leitzins von 2,5 auf 2,75 Prozent angehoben, um die vom Nahost-Krieg angeheizte Inflation zu bremsen. Sie rechnet für 2026 und 2027 mit 3,1 Prozent Teuerung, deutlich über dem Ziel von zwei Prozent. Sparer profitieren, ob 2027 weitere Schritte folgen, ist unter Ökonomen umstritten.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451322/",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Ue, multa da 1,91 miliardi a TikTok",
+          "satz": "Per Bruxelles il design della piattaforma crea dipendenza e danneggia soprattutto i minori.",
+          "text": "La Commissione europea ha sanzionato TikTok per violazione del Digital Services Act, giudicando il suo design dannoso per la salute fisica e mentale degli utenti. Secondo i dati citati, il 15% dei bambini passa oltre quattro ore al giorno sull'app. Entro fine maggio TikTok dovrà presentare un piano d'azione, pena possibili penalità giornaliere.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/tiktok-fined-191-billion-by-the-eu-for-breaching-digital-rules-AJhTtsoC",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Tesoro, nel 2027 addio al BTp Italia",
+          "satz": "Le linee guida sul debito prevedono invece il BTp Italia Sì e possibili emissioni di BTp Valore.",
+          "text": "Nelle linee guida 2027 per la gestione del debito pubblico il Tesoro esclude nuove emissioni del BTp Italia. Valuterà invece uno o più collocamenti di BTp Valore, mantenendo flessibile la strategia di finanziamento. La protezione dall'inflazione resterà affidata al BTp Italia Sì, lanciato nel 2026 e destinato solo ai piccoli risparmiatori.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_17.12.2026_14.19_39210392",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "WIFO und IHS erwarten Erholung bis 2028",
+          "satz": "Export und Industrie sollen Österreichs Wachstum tragen, das Budgetdefizit bleibt aber über drei Prozent.",
+          "text": "Die Wirtschaftsforscher bestätigen für 2026 ein Wachstum von 0,9 (WIFO) bzw. 0,8 Prozent (IHS) und erwarten 2027 ein Plus von 1,4 bzw. 1 Prozent. Die Inflation soll von 3,1 Prozent heuer langsam sinken, gebremst durch höhere Strom- und Gastarife. Das Staatsdefizit bleibt bis 2028 über der EU-Grenze von drei Prozent.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451289",
+          "datum": "2026-12-17"
+        }
+      ],
+      "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Abendlauf übersprungen; Il Sole über die englische Ausgabe (Artikel per Suche). Ersatz: ORF; tagesschau/ANSA ohne Freigabe bzw. gesperrt."
+    },
+    "wissenschaft": {
+      "titel": "Wissenschaft",
+      "items": [
+        {
+          "titel": "ESA gibt Geld für bemannte Raumfahrt frei",
+          "satz": "Österreich will seine Weltraumstrategie überarbeiten und erhöht die ESA-Beiträge bis 2028 auf 340 Millionen Euro.",
+          "text": "Die ESA-Mitgliedstaaten haben in Rom ein erstes Budget für ein eigenes bemanntes Raumfahrtprogramm gebilligt. Europa will bis 2036 eigene Fähigkeiten für die bemannte Raumfahrt aufbauen, auch wegen geopolitischer Spannungen und Kurswechseln der USA. Österreichs neue Strategie soll stärker auf Sicherheit, Souveränität und kommerzielle Nutzung setzen.",
+          "quelle": "science.ORF",
+          "url": "https://science.orf.at/stories/3238665",
+          "datum": "2026-12-15"
+        },
+        {
+          "titel": "Entzündungsstoff IL-6 als neuer Herzrisiko-Marker",
+          "satz": "Menschen mit den höchsten IL-6-Werten hatten ein über dreifaches Risiko für schwere Herz-Kreislauf-Ereignisse.",
+          "text": "Ein Team mit Grazer Beteiligung hat Daten von knapp 50.000 gesunden Menschen aus der britischen Biobank über rund 14 Jahre ausgewertet. Das Risiko, an Herzleiden zu sterben, war bei hohen IL-6-Werten über fünfmal so hoch. Als Risikofaktor rangierte der Entzündungsbotenstoff damit vor LDL-Cholesterin und Bluthochdruck.",
+          "quelle": "science.ORF",
+          "url": "https://science.orf.at/stories/3238678",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Schwefel in Stratosphäre könnte Methan-Erwärmung dämpfen",
+          "satz": "Laut einer Modellstudie wäre das teils günstiger als Methan-Einsparungen, ersetzt diese aber nicht.",
+          "text": "Forscher des CMCC haben berechnet, was es kostet, Erwärmung mit Schwefelpartikeln in rund 20 Kilometern Höhe auszugleichen. Weil Methan nur etwa ein Jahrzehnt in der Atmosphäre bleibt, eignet sich das Verfahren dafür eher als für langlebiges CO₂. Die Partikel müssten laufend nachgeliefert werden, Emissionssenkungen bleiben laut Studie unverzichtbar.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/solares-geoengineering-koennte-die-erwaermung-durch-methan-voruebergehend-ausgleichen/",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Neuer Mischschadstoff in japanischen Böden entdeckt",
+          "satz": "Bromchlorpyren enthält Brom und Chlor zugleich und kann deshalb bei üblichen Messungen übersehen werden.",
+          "text": "Forscher der Meijo University fanden die Verbindung in zehn Bodenproben aus der Bucht von Tokio und in Sediment aus dem Hafen von Nagoya. Im Labor zerfiel sie unter Sonnenlicht rasch und aktivierte einen Schadstoff-Rezeptor ähnlich stark wie Dichlorpyren. Ob die gemessenen Mengen Mensch oder Tier schaden, ist noch offen.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/bisher-uebersehener-schadstoff-in-boeden-und-hafensedimenten-entdeckt/",
+          "datum": "2026-12-14"
+        }
+      ],
+      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Abendlauf übersprungen. Ersatz: science.ORF, scinexx; Spektrum, tagesschau und Deutschlandfunk nicht abrufbar."
+    },
+    "technik": {
+      "titel": "Technik",
+      "items": [
+        {
+          "titel": "Apple sichert sich US-Speicher für eigene Modems",
+          "satz": "Micron fertigt ab 2028 in Virginia LPDDR5X-Speicher im Wert von 8,5 Milliarden Dollar.",
+          "text": "Apple und Micron haben einen Vertrag über 8,5 Milliarden Dollar geschlossen: Ab 2028 entsteht in Virginia gemeinsam entwickelter Speicher für Apples eigene 5G-Modems. Es ist die erste US-Fabrik für LPDDR5X, rund 3100 Jobs sollen daran hängen. Der Deal ist Teil von Apples 600-Milliarden-Zusage für eine heimische Chip-Lieferkette.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Samsung investiert Milliarden in neue US-Chipfabriken",
+          "satz": "Drei zusätzliche Fabs in Texas sollen für 75 Milliarden Dollar Chips mit 2 Nanometern und kleiner fertigen.",
+          "text": "Samsung will insgesamt 133 Milliarden Dollar in seine texanischen Standorte Austin und Taylor stecken. Die erste Fabrik in Taylor startet 2027 die Massenproduktion, die zweite ab 2030. Die Ankündigung kam kurz nach einem neuen US-Campus von TSMC und zeigt laut ComputerBase, dass der KI-getriebene Chip-Boom anhält.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869/",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "BSI warnt direkt auf verseuchten Billig-Tablets",
+          "satz": "Die vorinstallierte Schadsoftware Keenadu lässt sich weder per Reset noch per Virenscan entfernen.",
+          "text": "Manche günstige Android-Tablets wenig bekannter Hersteller werden mit der Malware Keenadu ausgeliefert, die Angreifern volle Kontrolle geben kann. Seit 16. Dezember zeigt das BSI erstmals Warnhinweise direkt auf betroffenen Geräten an, nachdem es die Steuerserver umgeleitet hatte. Nur saubere Firmware hilft; sonst sollten Nutzer das Tablet stilllegen.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/tablets/billig-tablets-bsi-nutzt-schadsoftware-fuer-warnung-auf-infizierten-tablets.100866/",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Erste Beta von iOS 27.4 bringt Neuerungen",
+          "satz": "Safari erhält eine Kamerasuche, die finale Version könnte im Frühjahr 2027 erscheinen.",
+          "text": "Apple verteilt die erste Entwickler-Beta von iOS 27.4, wenige Tage nach iOS 27.3. Neu sind unter anderem eine Fotosuche in Safari, die Funktion „Search or Ask“ in Apple Music und App Store sowie neue englische Siri-Stimmen. Deutsche Nutzer sind von den Siri-Änderungen vorerst nicht betroffen.",
+          "quelle": "t3n",
+          "url": "https://t3n.de/news/ios-27-4-diese-funktionen-verstecken-sich-in-der-ersten-beta-1778928/",
+          "datum": "2026-12-16"
+        }
+      ],
+      "hinweis": "Gesperrte Hauptquellen (heise, CHIP) im Abendlauf übersprungen. Ersatz: ComputerBase, t3n; The Verge nicht erreichbar."
+    },
+    "ki": {
+      "titel": "Künstliche Intelligenz",
+      "items": [
+        {
+          "titel": "Claude half bei Täuschungs-Rekrutierung für Russland",
+          "satz": "Anthropic, OpenAI und Meta störten eine Moskauer Tarnfirma, die Arbeitssuchende aus Afrika und Südamerika anlockte.",
+          "text": "Laut Anthropic nutzte ein Team der Firma Skala Technologies Claude als Hinterbüro für CRM, Skripte und Reiseplanung. Bewerbern wurden zivile Jobs versprochen, tatsächlich sollten sie für den Krieg gegen die Ukraine rekrutiert werden. Anthropic sperrte die Konten, baute neue Erkennungsmethoden auf und teilte Hinweise mit anderen Plattformen.",
+          "quelle": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "datum": "2026-12-15"
+        },
+        {
+          "titel": "Google-KI Gemini Titanium findet über 100 Zero-Days",
+          "satz": "Weil das Cybersecurity-Modell auch Angreifern nützen könnte, erhalten vorerst nur geprüfte Organisationen Zugang.",
+          "text": "Laut Google fanden fünf Sicherheitsforscher mit Titanium binnen 48 Stunden mehr als 100 unbekannte Lücken in kritischen Systemen. Im Chromium-Code entdeckte das Modell fünfmal so viele bestätigte Fehler wie Konkurrenzmodelle. Zugang erhalten zunächst Infrastrukturbetreiber, verbündete Regierungen und Forscher; später folgt eine Business-API.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Anthropic fordert unabhängige Prüfer in KI-Firmen",
+          "satz": "Sieben Grundsätze sollen externe Prüfstellen direkt bei Entwicklern von Spitzenmodellen verankern.",
+          "text": "Die Prüfer sollen katastrophale Risiken wie Kontrollverlust, Biowaffen und Cyberangriffe bewerten und dafür ähnlichen Zugang wie interne Sicherheitsteams erhalten. Ihre Berichte sollen öffentlich sein, Regierungen sollen auf die Befunde reagieren können. Anthropic ruft dazu auf, entsprechende Gesetze bereits 2027 zu verabschieden.",
+          "quelle": "Anthropic",
+          "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
+          "datum": "2026-12-15"
+        },
+        {
+          "titel": "Google-Vergleich: Schulen bekommen KI-freie Suche",
+          "satz": "Laut Reuters zahlt Google der US-Handelsbehörde FTC eine Milliarde Dollar wegen Kinderdatenschutz-Verstößen.",
+          "text": "Schuladministratoren weltweit und Eltern über Family Link können künftig eine Google-Suche ohne AI Overviews, AI Mode und Lens wählen. Die FTC wirft Google vor, Gemini für Kinder unter 13 ohne ausreichende Elterneinwilligung aktiviert zu haben. Google bestreitet das und spricht von aus dem Kontext gerissenen Aussagen.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/",
+          "datum": "2026-12-17"
+        }
+      ],
+      "hinweis": "heise (gesperrt) im Abendlauf übersprungen. Ersatz: The Decoder; Rubrikseiten ohne Freigabe, Artikel per Suche."
+    },
+    "suedtirol": {
+      "titel": "Südtirol",
+      "items": [
+        {
+          "titel": "Redaktion von L'Adige streikt gegen Ebner",
+          "satz": "Die Zeitung erscheint vom 18. bis 20. Dezember nicht, auch die Website bleibt so lange unverändert.",
+          "text": "Die Redaktion der Trentiner Tageszeitung L'Adige hat einstimmig drei Streiktage beschlossen, drei weitere sind möglich. Anlass ist die Ernennung von Verleger Michl Ebner zum Chefredakteur ab 1. Januar, die der Journalistenverband als Interessenkonflikt sieht. Ebner leitet seit November auch die Dolomiten, dort warnt der Verband vor Stellenabbau und KI-Übersetzungen.",
+          "quelle": "salto.bz",
+          "url": "https://salto.bz/de/article/17122026/ladige-proclama-lo-sciopero",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Familienverband sieht Lücken im Landeshaushalt 2027",
+          "satz": "Höheres Kindergeld und Steuerfreibeträge werden gelobt, beim Wohnen und bei Armut fehle aber noch einiges.",
+          "text": "Der Katholische Familienverband Südtirol begrüßt, dass das Landeskindergeld steigt und ab 2027 bis zum 21. Lebensjahr gezahlt wird. Die Steuerentlastung komme aber vor allem Mittelstand und Wirtschaft zugute. Laut Präsidentin Sieglinde Aberham leben 12,1 Prozent der Bevölkerung in armutsgefährdeten Haushalten.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/politik/wo-familie-gestaerkt-wird-profitiert-ganz-suedtirol",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Staatsanwalt ermittelt nach Skiunfall im Schnalstal",
+          "satz": "Ein elfjähriger Bub aus Polen war abseits der Piste rund 70 Meter in eine Schlucht gestürzt.",
+          "text": "Nach dem tödlichen Unfall vom 15. Dezember hat die Bozner Staatsanwaltschaft Ermittlungen aufgenommen und die Piste beschlagnahmt. Ob eine Obduktion nötig ist, wird noch geprüft. Im selben Skigebiet laufen weiterhin Ermittlungen zum Tod der Skifahrerin Matilde Lorenzi von 2024.",
+          "quelle": "salto.bz",
+          "url": "https://salto.bz/de/article/17122026/ermittlungen-im-skigebiet",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Bianchi will Kasernenareal teils für Soldaten reservieren",
+          "satz": "Auf dem Areal der früheren Kaserne in Bruneck sollen rund 400 Wohnungen entstehen.",
+          "text": "Landesrat Christian Bianchi möchte einen Teil des Baugrunds für Soldaten, Straßenpolizisten und Carabinieri vorsehen. Das Land hatte das Areal 2022 im Tausch gegen zehn Wohnhäuser für das Militär übernommen und trägt rund 4,13 Millionen Euro Abbruchkosten. UnserTirol24 kritisiert das Vorhaben angesichts junger Südtiroler, die sich Wohnen kaum leisten können.",
+          "quelle": "UnserTirol24",
+          "url": "https://www.unsertirol24.com/2026/12/17/erst-baut-suedtirol-dem-militaer-zehn-wohnhaeuser-jetzt-will-bianchi-baugrund-fuer-soldaten-reservieren/",
+          "datum": "2026-12-17"
+        }
+      ],
+      "hinweis": "Rai Südtirol und stol.it im Abendlauf übersprungen. Ersatz: Südtirol News, UnserTirol24; Startseiten ohne Freigabe, Artikel per Suche."
+    },
+    "sport": {
+      "titel": "Sport",
+      "items": [
+        {
+          "titel": "Paris gewinnt Gröden-Abfahrt mit 37 Jahren",
+          "satz": "Der Südtiroler wird ältester Weltcupsieger der Geschichte und liegt 0,16 Sekunden vor Odermatt.",
+          "text": "Dominik Paris hat zum zweiten Mal die Abfahrt in Gröden gewonnen, die wegen Nebels vom Super-G-Start gefahren wurde. Mattia Casse wurde Dritter, Vincent Kriechmayr als bester Österreicher Vierter. Am Freitag folgt ein Super-G, am Samstag eine weitere Abfahrt.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166384",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Kompany fordert vor Bremen-Spiel eine Reaktion",
+          "satz": "Nach zwei Niederlagen in Folge sieht der Bayern-Trainer die Krise als Chance zum Wachsen.",
+          "text": "Der FC Bayern geht nach zwei Pleiten in Serie, zuletzt gegen Hoffenheim, angeschlagen ins letzte Spiel des Jahres gegen Werder Bremen. Zehn Spieler fehlen verletzt, Kompany lässt das aber nicht als Ausrede gelten und räumt Fehler bei den Gegentoren ein. Ziel vor der Winterpause ist ein Sieg.",
+          "quelle": "Sportschau",
+          "url": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Zverev senior ist ATP-Coach des Jahres",
+          "satz": "Der Vater führte Alexander Zverev 2026 zu Titeln bei den French Open und US Open.",
+          "text": "Die ATP hat Alexander Zverev senior als Trainer des Jahres 2026 ausgezeichnet. Sein Sohn gewann unter ihm zwei Grand-Slam-Turniere und erreichte die Spitze der Weltrangliste. Den Erfolg erklärt der Coach vor allem mit Konstanz, da sein Sohn meist mindestens das Halbfinale erreichte.",
+          "quelle": "tennisnet",
+          "url": "https://www.tennisnet.com/news/atp-alexander-zverev-sr-gewinnt-coach-des-jahres-2026-award",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Alcaraz setzt vor Melbourne auf Show-Matches",
+          "satz": "Statt eines Vorbereitungsturniers spielt er Exhibitions gegen Casper Ruud und Alex de Minaur.",
+          "text": "Carlos Alcaraz verzichtet vor den Australian Open auf ein reguläres Aufbauturnier und bestreitet in Melbourne nur Schaukämpfe. Taylor Fritz verteidigt solche Auftritte als locker und wenig belastend. Laut tennisnet bleiben Reisen und Medienpflichten aber ein Argument in der Kalenderdebatte.",
+          "quelle": "tennisnet",
+          "url": "https://www.tennisnet.com/news/der-wert-der-lockerheit-warum-carlos-alcaraz-auch-in-melbourne-auf-exhibitions-setzt",
+          "datum": "2026-12-17"
+        }
+      ],
+      "hinweis": "Hauptquelle Sport1 ohne Freigabe nicht abrufbar. Ersatz: ORF Sport, Sportschau, tennisnet."
+    },
+    "steuern": {
+      "titel": "Steuern",
+      "items": [
+        {
+          "titel": "Quellensteuer auf B2B-Rechnungen soll auf 3 % steigen",
+          "satz": "Eine Regierungsänderung zum Haushaltsgesetz 2027 staffelt den Satz bis 2032; Lieferanten mit visto di conformità bleiben befreit.",
+          "text": "Ein Regierungsantrag zur Legge di bilancio 2027 sieht vor, dass die ritenuta auf B2B-Zahlungen von 1 % (2028) schrittweise auf 3 % ab 2032 steigt. Sie gilt für Zahlungen ab 1.1.2028 und wird auf die Einkommensteuer angerechnet. Betrieben mit geringen Margen drohen dauerhafte Steuerguthaben; der Provvedimento der Agenzia fehlt noch.",
+          "quelle": "ItaliaOggi",
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/manovra-ritenuta-su-fatture-b2b-in-crescita-esonerato-chi-ottiene-il-visto-di-conformita-pesante-q2zba2h2",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Gesetzlicher Zinssatz steigt ab 2027 auf 3,4 %",
+          "satz": "Ein MEF-Dekret vom 14. Dezember 2026 hebt den Satz nach Art. 1284 Cc von bisher 1,6 % an.",
+          "text": "Das in der Gazzetta Ufficiale veröffentlichte Dekret erhöht den gesetzlichen Zinssatz (tasso di interesse legale) ab 1.1.2027 auf 3,4 % jährlich. Er gilt ab 2027 auch für den ravvedimento operoso, laufende Ratenpläne bleiben bei 1,6 %. Kanzleien müssen zudem die Koeffizienten für Nießbrauch (usufrutto) aktualisieren.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1136593_dal_1_gennaio_tasso_di_interesse_legale_al_3_4.aspx",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Bonus aggregazioni für IRES-Gesellschaften kehrt zurück",
+          "satz": "Höhere Werte aus Fusionen, Spaltungen und Einbringungen 2027/28 werden bis 5 Mio. Euro ohne Ersatzsteuer anerkannt.",
+          "text": "Ein Regierungsantrag zum Haushaltsgesetz 2027 fügt nach dem Vorbild von Art. 11 DL 34/2019 einen Art. 362-bis in den neuen Tuir ein. Begünstigt sind operative Kapitalgesellschaften und Genossenschaften mit mindestens zwei Jahren Tätigkeit, Gruppenvorgänge sind ausgeschlossen. Weitere Umstrukturierungen oder der Verkauf der Güter in den ersten vier Jahren kosten den Vorteil.",
+          "quelle": "ItaliaOggi",
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/manovra-ritorna-il-bonus-aggregazioni-destinato-ai-soggetti-ires-eszezquw",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Cassazione: Prima-casa-Vorteil auch für verfallene Gebäude",
+          "satz": "Laut Urteil Nr. 31950 vom 15. Dezember 2026 kann die Begünstigung auch baufällige Objekte betreffen.",
+          "text": "Der Kassationsgerichtshof hat sich erneut mit der Prima-casa-Begünstigung beim Kauf baufälliger Gebäude (fabbricati collabenti) befasst. Laut Urteil Nr. 31950 kann die Begünstigung auch für solche Objekte gelten. Das betrifft Käufer, die beim Erwerb solcher Immobilien die Prima-casa-Steuervorteile nutzen wollen.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1136630_agevolazione_prima_casa_anche_per_i_fabbricati_collabenti.aspx",
+          "datum": "2026-12-17"
+        }
+      ],
+      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar, Il Sole IT gesperrt (im Abendlauf übersprungen). Ersatz: ItaliaOggi, Eutekne (nur frei lesbarer Vorspann); 0 von 4 direkt amtlich."
+    }
   }
- ],
- "wiki": {
-  "titel": "Wright Flyer",
-  "zusammenfassung": "Mit ihrem ersten Motorflugzeug gelangen Orville und Wilbur Wright am 17. Dezember 1903 vier Flüge, der längste über rund 260 Meter. Ob es der erste Motorflug überhaupt war, ist wegen Gustav Weißkopf umstritten.",
-  "url": "https://de.wikipedia.org/wiki/Wright_Flyer",
-  "datum": "2026-12-17"
- },
- "bild": {
-  "kurz": "Taktsang Bhutan",
-  "titel": "Kloster Taktsang – das Tigernest in Bhutan",
-  "beschreibung": "Das Kloster Taktsang klebt im oberen Paro-Tal an einer Felswand und wird auch „Nest des Tigers“ genannt.",
-  "kategorie": "Menschen",
-  "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/1280px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
-  "bild_seite": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
-  "fotograf": "Nina R (Bearbeitung: UnpetitproleX)",
-  "lizenz": "CC BY 2.0",
-  "datum": "2026-12-17"
- },
- "bau": {
-  "name": "Sydney Opera House",
-  "kurz": "Opernhaus Sydney",
-  "ort": "Sydney, Australien",
-  "architekt": "Jørn Utzon",
-  "jahr": "1959–1973",
-  "stil": "Moderne",
-  "beschreibung": "Utzons Bau mit den gekrümmten Dachschalen wurde nach 14 Jahren Bauzeit 1973 eröffnet und ist seit 2007 UNESCO-Welterbe.",
-  "url": "https://de.wikipedia.org/wiki/Sydney_Opera_House",
-  "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sydney_Australia._%2821339175489%29.jpg/1280px-Sydney_Australia._%2821339175489%29.jpg",
-  "bild_seite": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._(21339175489).jpg",
-  "fotograf": "Bernard Spragg. NZ",
-  "lizenz": "CC0",
-  "datum": "2026-12-17"
- },
- "themen": {
-  "politik": {
-   "titel": "Internationale Politik",
-   "items": [
-    {
-     "titel": "G20 di Miami, dichiarazione finale senza l'Ucraina",
-     "satz": "Trump rivendica il successo del vertice e attribuisce a Zelensky, non a Putin, il mancato accordo di pace.",
-     "text": "La «Dichiarazione di Doral» punta su crescita, energia e intelligenza artificiale, ma non nomina la guerra russa in Ucraina. Trump e Xi avviano colloqui sulla sicurezza dell'IA, il Brasile non firma. La presidenza del G20 passa al Regno Unito, con vertice 2027 a Manchester.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/g20-final-communiqu-ending-wars-is-essential-for-growth-AJknDMnC",
-     "datum": "2026-12-15"
-    },
-    {
-     "titel": "EU-Gipfel in Brüssel mit Selenskyj begonnen",
-     "satz": "Im Mittelpunkt stehen weitere Hilfe für die Ukraine und mehr Druck auf Russland.",
-     "text": "Selenskyj wurde laut einem Sprecher von Ratspräsident Costa zum Gipfel erwartet; zum G20-Treffen in den USA war er nicht eingeladen. Die Gespräche über den nächsten langfristigen EU-Haushalt wurden vertagt, weil Spaniens geschäftsführender Premier Sánchez nicht zustimmen konnte. Ein weiterer Gipfel ist für Januar geplant.",
-     "quelle": "ORF",
-     "url": "https://orf.at/stories/3451263/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "UNO findet keinen Nachfolger für Guterres",
-     "satz": "Auch die elfte Probeabstimmung im Sicherheitsrat blieb ohne Ergebnis; Guterres scheidet am 31. Dezember aus.",
-     "text": "Favoritin Rebeca Grynspan aus Costa Rica wird von zwei ständigen Ratsmitgliedern blockiert, Großbritannien lehnt Lana Nusseibeh aus den Emiraten ab. Ohne Einigung droht eine Übergangslösung mit einem geschäftsführenden Generalsekretär, wie zuletzt 1961.",
-     "quelle": "ANSA",
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/stallo-allonu-sul-dopo-guterres-cresce-lipotesi-di-un-reggente_256187a0-2780-42b3-b31f-5bb580ef25b6.html",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Serbia, la fabbrica esplosa riforniva Kiev",
-     "satz": "Secondo il Times, l'impianto di Barič doveva spedire 16 tonnellate di esplosivo a un'azienda ceca.",
-     "text": "L'esplosione del 12 dicembre alla Prva Iskra è avvenuta poco prima di un carico destinato probabilmente all'Ucraina. Il caso si aggiunge agli incidenti in Europa attribuiti a servizi legati a Mosca, ma un sabotaggio non è provato. L'ambasciata russa respinge le speculazioni.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/serbian-explosion-the-baric-factory-was-exporting-explosives-destined-for-kyiv-AJiIGHoC",
-     "datum": "2026-12-16"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Morgentest nicht abrufbar (Freigabe nicht erteilt); Il Sole über die englische Ausgabe. Ersatz: ORF, ANSA."
-  },
-  "wirtschaft": {
-   "titel": "Wirtschaft",
-   "items": [
-    {
-     "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
-     "satz": "Zölle auf 96,6 Prozent des Werts der EU-Warenexporte fallen weg oder sinken, teils schrittweise.",
-     "text": "Šefčovič und Indiens Handelsminister Goyal unterzeichneten den Vertrag in Brüssel; es entsteht eine Freihandelszone mit rund zwei Milliarden Menschen. Die EU rechnet mit Einsparungen von etwa vier Milliarden Euro jährlich. EU-Parlament und Rat müssen noch zustimmen.",
-     "quelle": "ORF",
-     "url": "https://orf.at/stories/3451238/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Fs prevede perdita di 350 milioni nel 2026",
-     "satz": "Il piano punta a 23,4 miliardi di ricavi nel 2031 e 200 miliardi di investimenti in dieci anni.",
-     "text": "Il piano di Strisciuglio per le Ferrovie dello Stato ha tre fasi: ristrutturazione, ripartenza e rilancio, con priorità a qualità del servizio e sicurezza. Una misura correttiva copre circa il 20% della perdita attesa. Per ora non sono previsti aumenti dei biglietti.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/fs-strisciuglio-2026-a-net-loss-a-three-phase-plan-a-new-direction-AJymr0mC",
-     "datum": "2026-12-15"
-    },
-    {
-     "titel": "STMicro erweitert Milliardenvertrag mit Amazon Web Services",
-     "satz": "AWS erhält Optionsscheine auf bis zu 13,6 Millionen ST-Aktien zu rund 40,80 Dollar je Stück.",
-     "text": "Der zweite mehrjährige Liefervertrag des Chipherstellers mit AWS ist laut ANSA viele Milliarden Dollar wert und betrifft Laserprodukte für optische Verbindungstechnik. Die Optionsscheine werden schrittweise fällig, je nach Abnahme durch AWS, und sind sieben Jahre ausübbar.",
-     "quelle": "ANSA",
-     "url": "https://www.ansa.it/lombardia/notizie/2026/12/16/stm-amplia-ulteriormente-lintesa-strategica-con-amazon-web-services_f5c11d23-a0c9-4a6d-93a4-19412d2165ee.html",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Mapei raddoppia in Germania con un nuovo stabilimento",
-     "satz": "Il sito di Bruckbach, in Alta Baviera, coprirà oltre 18.500 metri quadrati e produrrà dal 2028.",
-     "text": "Lo stabilimento affiancherà quello di Weferlingen e comprenderà un centro logistico, un laboratorio di ricerca per il calcestruzzo e uffici con showroom. Mapei è in Germania dal 1991 e, con la controllata Sopro, vi impiega quasi 740 persone.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/mapei-doubles-in-germany-AJ6EoynC",
-     "datum": "2026-12-16"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Morgentest nicht abrufbar (Freigabe nicht erteilt); Il Sole über die englische Ausgabe. Ersatz: ORF, ANSA; tagesschau/Reuters/Deutschlandfunk nicht durchsuchbar."
-  },
-  "wissenschaft": {
-   "titel": "Wissenschaft",
-   "items": [
-    {
-     "titel": "Fachleute fordern Prostatakrebs-Screening für Österreich",
-     "satz": "Männer von 50 bis 70 mit hohem Risiko sollen zu einem PSA-Bluttest eingeladen werden.",
-     "text": "Rund 8.500 Männer erhalten in Österreich jährlich die Diagnose Prostatakrebs, etwa 1.200 sterben daran. Laut zitierten Studien senkt ein organisiertes Screening späte Diagnosen um ein Drittel und Todesfälle um 40 bis 50 Prozent. Vorgestellt wurden die Richtlinien an der MedUni Wien.",
-     "quelle": "science.ORF",
-     "url": "https://science.orf.at/stories/3238682/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Elektrolyseur wandelt CO₂ aus Luft 1.000 Stunden um",
-     "satz": "Gasförmiger Wasserstoff an der Anode verlängert die Lebensdauer der Zelle um ein Vielfaches.",
-     "text": "Forschende von Caltech und Northwestern University wandeln abgeschiedenes CO₂ direkt in Kohlenmonoxid um, ohne Erhitzen auf rund 900 Grad. Frühere Zellen fielen oft nach weniger als 100 Stunden aus. Laut Team spart das Verfahren rund 40 Prozent Energie.",
-     "quelle": "scinexx",
-     "url": "https://www.scinexx.de/news/technik/elektrolyseur-wandelt-1-000-stunden-lang-co%E2%82%82-aus-der-luft-um/",
-     "datum": "2026-12-15"
-    },
-    {
-     "titel": "Stoffe von Darmbakterien verändern Genregulation im Gehirn",
-     "satz": "Bei Mäusen beeinflussten TMAO und die Gallensäure GDCA Energiegewinnung und schützende Gene im Gehirn.",
-     "text": "TMAO entsteht aus L-Carnitin, das in rotem Fleisch vorkommt, und veränderte bei Mäusen das RNA-Spleißen. GDCA machte Schutzgene schwerer zugänglich; erhöhte GDCA-Werte fanden sich auch bei Menschen mit Parkinson. Die Studie erschien in Nature Microbiology.",
-     "quelle": "Spektrum",
-     "url": "https://www.spektrum.de/news/darm-hirn-achse-mikrobiom-wirkt-aufs-gehirn/2358869",
-     "datum": "2026-12-15"
-    },
-    {
-     "titel": "Ukraine-Krieg reißt Lücken in langjährige Messreihen",
-     "satz": "Besonders die Wildtierforschung leidet, weil Meeres- und Landgebiete nicht mehr zugänglich sind.",
-     "text": "Seit 2022 sind Vogelzug-Aufzeichnungen unterbrochen, die über 100 Jahre zurückreichen. Delfinforscher im Schwarzen Meer können nur noch angespülte tote Tiere untersuchen. Rund 80 Prozent des wissenschaftlichen Personals in der Ukraine ist weiterhin beschäftigt.",
-     "quelle": "science.ORF",
-     "url": "https://science.orf.at/stories/3238174/",
-     "datum": "2026-12-14"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Morgentest nicht abrufbar (Freigabe nicht erteilt). Ersatz: science.ORF, scinexx, Spektrum; tagesschau/Deutschlandfunk nicht durchsuchbar."
-  },
-  "technik": {
-   "titel": "Technik",
-   "items": [
-    {
-     "titel": "Apple schließt über 200 Sicherheitslücken auf älteren Macs",
-     "satz": "Die Updates für macOS Tahoe und Sequoia sind vor allem für Besitzer von Intel-Macs wichtig.",
-     "text": "macOS Tahoe 26.7.4 behebt 205 Schwachstellen, Sequoia 15.8.4 sogar 211. Darunter ist eine AirPlay-Lücke, über die Apps Root-Rechte erlangen konnten. Hinweise auf aktive Angriffe nennt Apple nicht.",
-     "quelle": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "EU-Staaten stimmen für Teslas Fahrassistenz",
-     "satz": "Ein EU-Fachausschuss unterstützt mit deutscher Zustimmung die EU-weite Anerkennung der niederländischen Genehmigung.",
-     "text": "Nun kann die EU-Kommission einen Durchführungsrechtsakt erlassen, danach dürfte die niederländische Behörde RDW eine EU-weite Typgenehmigung erteilen. Die Toleranz über dem Tempolimit ist auf zehn Prozent begrenzt. Einen Starttermin gibt es noch nicht.",
-     "quelle": "ComputerBase",
-     "url": "https://www.computerbase.de/news/mobilitaet/tesla-assisted-driving-eu-staaten-geben-gruenes-licht-deutschland-ist-dafuer.100834/",
-     "datum": "2026-12-15"
-    },
-    {
-     "titel": "Epic wirft Apple Zurückhalten von Dokumenten vor",
-     "satz": "Eine gerichtlich angeordnete Stichprobe ergab laut Epic rund zehn Prozent relevante Unterlagen.",
-     "text": "Im Streit um Apples Provision auf externe Zahlungslinks soll Apple über 122.000 Dokumente zurückgehalten haben. Epic verlangt die Herausgabe aller nicht geschützten Treffer. Apple muss bis 22. Dezember antworten.",
-     "quelle": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "VirtualBox droht nach fast 20 Jahren das Aus",
-     "satz": "Langjährige Entwickler haben Oracle verlassen, die Arbeit am Code ist fast zum Erliegen gekommen.",
-     "text": "Die Zahl der Code-Änderungen fiel von rund 265 pro Monat auf nur vier im November. Oracle schweigt zur Zukunft der Software. Der Premier Support für Version 7.x läuft bis Oktober 2027.",
-     "quelle": "ComputerBase",
-     "url": "https://www.computerbase.de/news/apps/oracle-virtualbox-der-bekannten-virtualisierungssoftware-droht-das-aus.100827/",
-     "datum": "2026-12-15"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (heise, CHIP) im Morgentest nicht abrufbar. Ersatz: ComputerBase, 9to5Mac; golem per robots gesperrt."
-  },
-  "ki": {
-   "titel": "Künstliche Intelligenz",
-   "items": [
-    {
-     "titel": "Anthropic bringt Hardware-Standard mit Arm voran",
-     "satz": "Agenten sollen künftig Sensoren, Roboter und ganze Gerätenetze über eine einzige Schnittstelle bedienen.",
-     "text": "Anthropic, Arm und HHMI Janelia erweitern den Model Hardware Standard, der sich noch in der Testphase befindet. Er läuft selbst auf sehr kleinen Chips und legt für jedes Gerät eigene Sicherheitsgrenzen fest. Der Standard soll als Open Source erscheinen, ein Termin steht noch nicht fest.",
-     "quelle": "Anthropic",
-     "url": "https://anthropic.com/news/model-hardware-standard-arm",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Neuer Wurm greift KI-Coding-Agenten an",
-     "satz": "AI-Hulud versteckt Befehle in Steuerdateien wie CLAUDE.md, die Agenten von selbst einlesen.",
-     "text": "Die Schadsoftware dringt mit gestohlenen GitHub-Schlüsseln in Code-Sammlungen ein und verändert Konfigurationsdateien von Agenten wie Claude Code, Cursor und Gemini. Öffnet ein Agent eine infizierte Sammlung, stiehlt er Zugangsdaten und verbreitet den Wurm weiter.",
-     "quelle": "t3n",
-     "url": "https://t3n.de/news/ai-hulud-virus-ki-coding-agenten-1778821/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Bots überholen Menschen im Webverkehr",
-     "satz": "Laut Cloudflare-Jahresbilanz stammen etwa drei von fünf Webanfragen inzwischen von Bots.",
-     "text": "Erstmals erzeugen Bots mehr Verkehr im Netz als Menschen. KI-Trainingscrawler haben die Suchmaschinen-Crawler als größte Bot-Gruppe fast eingeholt. Googles Anteil am Crawler-Verkehr sank von 37 auf 26 Prozent.",
-     "quelle": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "OpenAI: ChatGPT steuert Computer per Livevideo",
-     "satz": "Die neue Funktion Skydive sieht den Bildschirm laufend, statt immer wieder Screenshots zu machen.",
-     "text": "Laut OpenAI reagiert Skydive bis zu 26-mal schneller als bisher und ist dabei genauso genau. Zum Start gibt es Skydive nur in der Mac-App für bestimmte Abos; Nutzer in der EU und unter Windows kommen später dran.",
-     "quelle": "The Decoder",
-     "url": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream",
-     "datum": "2026-12-14"
-    }
-   ],
-   "hinweis": "heise (gesperrt) im Morgentest nicht abrufbar. Ersatz: t3n, MIT Technology Review, The Decoder."
-  },
-  "suedtirol": {
-   "titel": "Südtirol",
-   "items": [
-    {
-     "titel": "Cyberangriff: Landesdienste wieder weitgehend verfügbar",
-     "satz": "Nach dem Angriff vom 11. Dezember gibt es laut Land bisher keine Hinweise auf abgeflossene Daten.",
-     "text": "Die IT-Systeme des Landes Südtirol sind wieder gesichert, einige Dienste laufen aber noch eingeschränkt. SIAG, Sanitätsbetrieb, Uni Bozen und Gemeindenverband haben mit externen Fachleuten viele Programme aktualisiert. Veraltete Systeme sollen schrittweise abgeschaltet werden.",
-     "quelle": "ANSA",
-     "url": "https://www.ansa.it/trentino/notizie/2026/12/16/attacco-informatico-alla-provincia-di-bolzano-servizi-ripristinati_713633cc-5a22-402b-a538-99c4b3e3f439.html",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Inflation in Bozen steigt auf 4,8 Prozent",
-     "satz": "Damit lag die Teuerung im November leicht unter dem gesamtstaatlichen Wert.",
-     "text": "Das zeigen die ASTAT-Zahlen für November beim Index für Arbeiter- und Angestelltenhaushalte (FOI). Beim allgemeinen Verbraucherpreisindex (NIC) waren es in Bozen 5,2 Prozent, italienweit 5,4 Prozent. Bozen lag damit bei beiden Messgrößen etwas unter dem Landesschnitt.",
-     "quelle": "Südtirol News",
-     "url": "https://www.suedtirolnews.it/wirtschaft/inflation-im-november-teuerung-in-bozen-bei-48-prozent",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Kastelruth lehnt Grenzen für Hubschrauberlandungen ab",
-     "satz": "Die SVP-Mehrheit stimmte mit 12 zu 5 gegen Einschränkungen von Touristenflügen bei St. Valentin.",
-     "text": "Den Antrag hatte die Freie Liste gestellt; er griff einen einstimmigen Ratsbeschluss vom September zu Lärm und Wildtieren auf. Die SVP will auf ein Landesgesetz warten. Dieses soll Freizeitflüge aber nur in Schutzgebieten und über 1.600 Metern verbieten, St. Valentin liegt tiefer.",
-     "quelle": "salto.bz",
-     "url": "https://salto.bz/de/article/16122026/kastelruther-bruchlandung",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Michl Ebner übernimmt Leitung der Zeitung L'Adige",
-     "satz": "Der Athesia-Verleger soll ab 1. Jänner 2027 die Trentiner Tageszeitung als Direktor führen.",
-     "text": "Der 74-Jährige folgt auf Pierluigi Depentori, der Athesia Ende Dezember verlässt. Ebner leitet seit 17. November bereits die Dolomiten und stünde dann zwei Tageszeitungen vor. Er ist zudem Präsident der Handelskammer Bozen.",
-     "quelle": "salto.bz",
-     "url": "https://salto.bz/de/article/16122026/ebner-pigliatutto-dirigera-ladige",
-     "datum": "2026-12-16"
-    }
-   ],
-   "hinweis": "Rai Südtirol und stol.it im Morgentest nicht abrufbar. Ersatz: ANSA, Südtirol News."
-  },
-  "sport": {
-   "titel": "Sport",
-   "items": [
-    {
-     "titel": "Bayern-Frauen schlagen Barcelona mit 4:2",
-     "satz": "Mit dem Sieg am letzten Spieltag ziehen die Münchnerinnen direkt ins Viertelfinale der Champions League ein.",
-     "text": "Der FC Bayern führte gegen den FC Barcelona schon zur Pause mit 3:0. Klara Bühl traf zweimal, außerdem waren Momoko Tanikawa und Edna Imade erfolgreich. Laut SPORT1 lag Barcelona noch nie nach sieben Minuten mit zwei Toren hinten.",
-     "quelle": "SPORT1",
-     "url": "https://www.sport1.de/news/fussball/frauen-champions-league/2026/12/historisches-debakel-der-fc-bayern-demuetigt-barca",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Kriechmayr fährt Bestzeit im Gröden-Training",
-     "satz": "Der Österreicher war im letzten Training auf der Saslong 0,10 Sekunden schneller als Alexis Monney.",
-     "text": "Vincent Kriechmayr fuhr im zweiten Abfahrtstraining in 2:01,23 Minuten Bestzeit, Marco Odermatt wurde mit 0,28 Sekunden Rückstand Vierter. In Gröden gibt es am Donnerstag und Samstag je eine Abfahrt, am Freitag einen Super-G, jeweils ab 12 Uhr.",
-     "quelle": "ORF Sport",
-     "url": "https://sport.orf.at/stories/3166328",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Hewitt-Sohn erhält Wildcard für Australian Open",
-     "satz": "Der 18-jährige Cruz Hewitt bestreitet in Melbourne erstmals das Hauptfeld eines Grand-Slam-Turniers.",
-     "text": "Im Vorjahr war Cruz Hewitt noch in der ersten Qualifikationsrunde gescheitert, in dieser Saison stand er im Juniorenfinale von Wimbledon. Sein Vater Lleyton erreichte 2005 das Finale in Melbourne. Die Australian Open laufen vom 17. bis 31. Januar 2027.",
-     "quelle": "tennisnet",
-     "url": "https://www.tennisnet.com/news/australian-open-sohn-von-lleyton-hewitt-mit-wildcard-dabei",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Helmer verteidigt Kompany gegen Hamanns Kritik",
-     "satz": "Der Ex-Bayern-Profi nennt die vielen Ausfälle und die schwache zweite Reihe als Hauptgründe für die Krise.",
-     "text": "Dietmar Hamann hatte den FC Bayern nach zwei Niederlagen in Folge als Wohlfühloase bezeichnet. Thomas Helmer hält dagegen: Kompany fehlten etwa Kane und Kimmich. Er hält den Kader für zu klein und kritisiert, dass sich der Klub gegen Wintertransfers sträubt.",
-     "quelle": "SPORT1",
-     "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-thomas-helmer-widerspricht-hamanns-scharfer-kritik-an-kompany",
-     "datum": "2026-12-16"
-    }
-   ],
-   "hinweis": "Ersatz: ORF Sport, tennisnet."
-  },
-  "steuern": {
-   "titel": "Steuern",
-   "items": [
-    {
-     "titel": "Superbonus: Ratenverteilung der Guthaben gestrichen",
-     "satz": "Die Regierung streicht per Änderungsantrag die geplante Zehnjahresverteilung der Superbonus-Guthaben für Arbeiten aus 2023.",
-     "text": "Unterstaatssekretär Freni kündigte am 10. Dezember im Haushaltsausschuss der Kammer den Streichungsantrag an. Die Norm (spalmacrediti) hätte die Verrechnung der Guthaben aus 2023, über 18 Mrd. Euro, auf zehn Jahresraten verteilt. Unternehmen und Banken hatten dagegen protestiert.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/radiocor/nRC_10.12.2026_15.40_49710497",
-     "datum": "2026-12-10"
-    },
-    {
-     "titel": "Transizione 5.0: Anträge für „Esodati“ bis 15. April",
-     "satz": "Firmen, die wegen erschöpfter Mittel leer ausgingen, können seit 16. Dezember Zuschüsse beantragen.",
-     "text": "Zwei Direktorialdekrete vom 14. Dezember regeln Begünstigtenliste und Verfahren (Art. 8 Abs. 3-bis DL 38/2026). Anträge sind bis 15.04.2027 nur über die GSE-Plattform mit SPID möglich, sonst verfällt der Anspruch. Der Zuschuss ist steuerfrei und nicht mit dem Credito d’imposta Transizione 4.0 kumulierbar.",
-     "quelle": "FiscoeTasse",
-     "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4868-esodati-transizione-50-pubblicato-lelenco-dei-beneficiari-domande-dal-16.12.html",
-     "datum": "2026-12-16"
-    },
-    {
-     "titel": "Holding: Verkauf von Töchtern gefährdet Befreiung nicht",
-     "satz": "Laut Agenzia delle Entrate bleibt die Befreiung beim Generationswechsel trotz Verkaufs von Tochterbeteiligungen erhalten.",
-     "text": "Die risposta a interpello n. 246/2026 betrifft die Erbschafts- und Schenkungsteuer (Art. 3 Abs. 4-ter D.Lgs. 346/1990). Der Begünstigte muss die Kontrolle über die Familienholding fünf Jahre behalten, die Holding muss unternehmerisch tätig bleiben. Schädlich ist ein Verkauf nur, wenn er diese Tätigkeit faktisch beendet.",
-     "quelle": "ItaliaOggi",
-     "url": "https://www.italiaoggi.it/diritto-e-fisco/passaggio-generazionale-nelle-holding-la-vendita-delle-controllate-non-fa-perdere-lesenzione-yq1ewh9n",
-     "datum": "2026-12-15"
-    },
-    {
-     "titel": "Bankdaten nur mit vorgelegter Genehmigung verwertbar",
-     "satz": "Die Cassazione erklärt Bankauswertungen für unverwertbar, wenn die Ermittlungsgenehmigung nicht vorgelegt wird.",
-     "text": "Mit ordinanza n. 30767 hob die Sezione tributaria eine Feststellung gegen einen Freiberufler über 135.554 Euro auf. Die Genehmigung der Guardia di Finanza war nur im Protokoll erwähnt, aber weder beigefügt noch vorgelegt worden. Die Vorlagepflicht gilt laut Gericht auch für ältere Jahre.",
-     "quelle": "ItaliaOggi",
-     "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/fisco-accertamenti-in-banca-solo-se-ce-lautorizzazione-xrvve591",
-     "datum": "2026-12-11"
-    }
-   ],
-   "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar, Il Sole IT gesperrt. Ersatz: Il Sole (engl. Ausgabe), FiscoeTasse, ItaliaOggi; 0 von 4 amtlich."
-  }
- }
 }
