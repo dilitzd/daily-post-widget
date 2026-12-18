@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:05:59+01:00",
+  "updated": "2026-12-18T18:52:44+01:00",
   "zitat": {
     "text": "Wir wollen mehr Demokratie wagen.",
     "original": "",
@@ -93,289 +93,225 @@
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Ue, altri 3 miliardi per Kiev",
-          "satz": "Von der Leyen promette fondi per lo Stato ucraino e apre tutti i capitoli di adesione.",
-          "text": "La Commissione Ue stanzia altri 3 miliardi per far funzionare lo Stato ucraino durante la guerra. Bruxelles ha deciso di aprire i restanti capitoli negoziali per l'adesione di Kiev. Zelensky attende ora una decisione su altri 45 miliardi per il 2027.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-von-der-leyen-zelenskyy-we-stand-by-your-side-a-further-3-billion-for-kyiv-AJfWproC",
-          "datum": "2026-12-17"
+          "titel": "Krim-Brücke erneut angegriffen",
+          "satz": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow ist der Autoverkehr über die Kertsch-Brücke blockiert.",
+          "text": "Ukrainische Kräfte haben die Kertsch-Brücke zwischen Russland und der Krim erneut angegriffen; laut Krim-Chef Aksjonow ist der Fahrzeugverkehr blockiert. Die Brücke war schon im November mehrfach getroffen und zeitweise gesperrt worden. Präsident Putin verurteilte die Angriffe und nannte die Brücke reine zivile Infrastruktur.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Hormuz, colpite otto petroliere in un giorno",
-          "satz": "Secondo fonti di sicurezza marittima è il numero più alto in un solo giorno dall'inizio della guerra.",
-          "text": "L'Iran avrebbe colpito almeno otto petroliere in 24 ore nella regione del Golfo, sei delle quali trasportavano greggio. È il bilancio giornaliero più pesante dall'inizio del conflitto a febbraio. La marina iraniana segnala inoltre una petroliera incendiata da una mina nello Stretto di Hormuz.",
+          "titel": "Usa valutano aerei militari per la Libia",
+          "satz": "Fino a 6 miliardi di dollari, inclusi 12 C-130J, per le forze di Tripoli e di Haftar.",
+          "text": "L'amministrazione Trump valuta una vendita di armamenti alla Libia fino a 6 miliardi di dollari, tra cui fino a 12 aerei da trasporto C-130J. Le forniture andrebbero sia al governo di Tripoli sia alle forze di Haftar, a condizione di un comando militare unificato. Al Congresso si temono violazioni dell'embargo Onu e l'influenza russa in Cirenaica.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/war-latest-news-iran-oil-price-drop-108-per-cent-first-half-of-the-year-strait-of-hormuz-oil-tanker-fire-collision-with-a-mine-AJwKC1oC",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "Serbia, esplosione a Barič: ombre russe",
-          "satz": "Nell'esplosione della fabbrica Prva Iskra sono morte 14 persone e oltre 1.700 sono rimaste ferite.",
-          "text": "La fabbrica di esplosivi di Barič doveva consegnare due giorni dopo 16 tonnellate a un'azienda ceca che rifornisce l'Ucraina. Il direttore esclude cause naturali e parla di fulmine o sabotaggio. L'Ue ha attivato la protezione civile e von der Leyen è attesa a Belgrado.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/explosions-at-training-camps-and-covert-operations-signs-of-russian-involvement-in-serbia-AJR3pRpC",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "Burnham vuole abolire la Camera dei Lord",
-          "satz": "Il premier britannico presenta un piano decennale di 200 pagine per «restituire speranza» al Paese.",
-          "text": "La Camera dei Lord sarebbe sostituita già dalle prossime elezioni da un Senato elettivo delle nazioni e delle regioni. Il piano prevede più poteri ai sindaci, autobus di nuovo pubblici e centri sanitari in ogni quartiere. Londra valuterà anche il ritorno nel mercato unico e nell'unione doganale.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/abolish-the-house-of-lords-here-are-the-measures-in-burnhams-10-year-plan-to-restore-hope-AJpoB6oC",
+          "url": "https://en.ilsole24ore.com/art/the-us-is-considering-the-sale-of-military-aircraft-to-libya-worth-6-billion-AJFinDpC",
           "datum": "2026-12-17"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Morgen-Test nicht lesbar; Il Sole über die englische Ausgabe. ORF-Meldungen älter als 24 h, tagesschau/Reuters nicht abrufbar."
+      "hinweis": "Nur 1 Il-Sole-Meldung: Il Sole EN (Ausland) ohne weitere Meldung im 36-Stunden-Fenster, Rubrikseiten und Liveticker seit Tagen nicht aktualisiert. Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Abendlauf nicht getestet. Ersatz: ANSA; tagesschau, ORF und Deutschlandfunk nicht abrufbar bzw. ohne Meldung im Zeitfenster."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Btp, lo spread si stringe a 101 punti",
-          "satz": "Dopo il terzo rialzo dei tassi Bce dell'anno il rendimento del decennale sale al 4,2%.",
-          "text": "Lo spread tra Btp e Bund ha chiuso a 101 punti base, dai 103 del mattino. Il rendimento del decennale italiano è salito al 4,2%, dopo il rialzo di 25 punti base deciso dalla Bce. Secondo Intermonte l'inflazione core non tornerà al 2% prima della fine del 2029.",
+          "titel": "La Bce alza i tassi di 25 punti",
+          "satz": "Rialzo atteso dai mercati; dall'8 febbraio Pablo Hernández de Cos succede a Christine Lagarde.",
+          "text": "La Banca centrale europea ha alzato i tassi di 25 punti base, come previsto dai mercati. Per Christine Lagarde è stata una delle ultime conferenze stampa: dall'8 febbraio 2027 le succede Pablo Hernández de Cos. La Bank of England ha invece lasciato il tasso fermo al 4%, con un voto di 5 a 4.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/radiocor/nRC_17.12.2026_17.46_66210662",
+          "url": "https://en.ilsole24ore.com/art/asian-stock-markets-up-tech-rally-on-wall-street-oil-prices-rise-AJiQqfoC",
           "datum": "2026-12-17"
         },
         {
-          "titel": "Stellantis, tavolo automotive il 22 gennaio",
-          "satz": "Il ministro Urso convoca azienda, Regioni, Anfia e sindacati al Mimit.",
-          "text": "Il tavolo automotive si terrà venerdì 22 gennaio 2027 a Palazzo Piacentini. Al centro c'è l'attuazione del Piano Italia di Stellantis. Saranno verificati gli impegni su investimenti, produzione e occupazione nei singoli stabilimenti italiani.",
+          "titel": "Stellantis frena la produzione in Italia",
+          "satz": "A Mirafiori scadono 330 contratti interinali, Melfi resta ferma fino al 10 febbraio.",
+          "text": "Nell'ultimo trimestre 2026 Stellantis riduce la produzione in Italia, frenando una ripresa che a fine settembre segnava +28%. A Mirafiori non vengono rinnovati 330 contratti in somministrazione e lo stabilimento di Melfi resta fermo fino al 10 febbraio. Secondo Anfia, a ottobre la produzione nazionale di auto è calata del 17,8% su base annua.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/radiocor/nRC_17.12.2026_15.26_51010510",
-          "datum": "2026-12-17"
+          "url": "https://en.ilsole24ore.com/art/stellantis-to-scale-back-production-in-italia-in-the-fourth-quarter-of-2026-AJvWsYpC",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "RaiWay, contratto con la Rai fino al 2045",
-          "satz": "Nel 2027 la Rai pagherà 226,9 milioni di euro più Iva, prima dell'adeguamento Istat.",
-          "text": "RaiWay ha firmato l'accordo che proroga il contratto di servizio per la rete di trasmissione fino a fine 2045. La Rai non potrà recedere prima del 2035; dal 2036 al 2040 solo pagando una penale. Il corrispettivo resta stabile a parità di servizi.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/raiway-signs-amendment-to-rai-service-contract-extending-it-to-2045-AJB0EUpC",
-          "datum": "2026-12-17"
+          "titel": "Japans Notenbank hebt Leitzins auf 1,5 Prozent",
+          "satz": "Es ist die dritte Erhöhung 2026 und der höchste Stand seit 1995.",
+          "text": "Die Bank of Japan hat ihren Leitzins um 0,25 Punkte auf 1,50 Prozent angehoben, die dritte Erhöhung 2026 nach Juni und September. Als Gründe gelten hohe Ölpreise, KI-getriebene Nachfrage und der schwache Yen. Analysten erwarten weitere Schritte in Richtung 2 Prozent, möglicherweise schon im März.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bank-of-japan-alza-i-tassi-all150-ai-massimi-dal-1995_71345022-8423-4d8f-a89b-a63730068299.html",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Mps, premio fino a 2.500 euro",
-          "satz": "Circa 16.500 dipendenti ricevono 1.000 euro in più rispetto all'accordo precedente.",
-          "text": "Il premio di risultato 2026 di Mps sale fino a 2.500 euro, a parità di orario per tutti. In contanti valgono 1.800 euro lordi. Il pagamento è previsto a giugno 2027 dopo l'approvazione del bilancio; l'accordo è firmato da tutti i sindacati.",
+          "titel": "Nike delude, ricavi e titolo in calo",
+          "satz": "Fatturato trimestrale di 11,02 miliardi di dollari, sotto le attese; in Cina vendite a -32%.",
+          "text": "Nike ha chiuso il trimestre con ricavi per 11,02 miliardi di dollari, sotto gli 11,1 miliardi attesi, e un utile per azione di 37 centesimi. Le vendite in Cina sono crollate del 32% e quelle in Nord America dell'8%. Il titolo perde oltre il 5% e da inizio anno ha lasciato quasi metà del suo valore.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/mps-1000-euros-plus-a-16500-bonus-for-bank-staff-2500-euros-to-be-paid-AJG629oC",
-          "datum": "2026-12-17"
+          "url": "https://en.ilsole24ore.com/art/nike-fails-to-boost-sales-and-its-share-price-falls-AJ4BdJqC",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Morgen-Test nicht lesbar; Il Sole über die englische Ausgabe. ORF-Meldungen älter als 24 h, tagesschau/Handelsblatt/Reuters nicht abrufbar."
+      "hinweis": "Il Sole über die englische Ausgabe; gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Abendlauf nicht getestet. Ersatz: ANSA; tagesschau, ORF und Handelsblatt nicht abrufbar bzw. ohne Meldung im Zeitfenster."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "HPV-Impfung halbiert Gebärmutterhalskrebs",
-          "satz": "Bei Frauen der Jahrgänge 1992 bis 1994 sank die Rate von 52,8 auf 25,4 je 100.000.",
-          "text": "Seit die Kassen die HPV-Impfung bezahlen, erkranken junge Frauen laut einer Auswertung von ADT und AOK nur noch halb so oft an Gebärmutterhalskrebs. 2025 waren rund 56 Prozent der 15-jährigen Mädchen vollständig geimpft. Die Stiko empfiehlt die Impfung für 9- bis 14-Jährige.",
+          "titel": "Über 6700 Ebola-Tote im Kongo",
+          "satz": "Die Epidemie ist nach sieben Monaten nicht eingedämmt, Impfstoffe gegen den Bundibugyo-Erreger fehlen noch.",
+          "text": "In der Demokratischen Republik Kongo sind über 6700 Menschen an Ebola gestorben, fast 13.400 erkrankten. Bewaffnete Gruppen im Osten erschweren Hilfe und Kontaktverfolgung, rund 60 Prozent der Todesfälle ereignen sich zu Hause. Ein Impfstoff gegen den aktuellen Bundibugyo-Erreger dürfte noch Monate auf sich warten lassen.",
           "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
+          "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Bier und geteilte Betten locken Mücken an",
+          "satz": "In einer Festival-Studie zogen Biertrinker mehr Mücken an, Menschen mit Sonnencreme deutlich weniger.",
+          "text": "Forschende des Radboud UMC testeten auf einem Festival 465 Personen mit rund 1.700 Mücken in einem Käfig. Wer Bier getrunken oder das Bett geteilt hatte, lockte mehr Mücken an; der Blutalkohol spielte keine Rolle. Die Autoren vermuten veränderten Körpergeruch, warnen aber vor Überinterpretation.",
+          "quelle": "science.ORF",
+          "url": "https://science.orf.at/stories/3238611/",
           "datum": "2026-12-16"
-        },
-        {
-          "titel": "Neandertaler zerlegten auch ihre Toten",
-          "satz": "Schnittspuren an 57.000 Jahre alten Knochen aus Südwestfrankreich zeigen sorgfältiges Entfleischen.",
-          "text": "In Les Pradelles fanden Forschende Reste von mindestens neun Menschen neben fast 3.000 Rentierknochen. Die Menschenknochen wurden anders bearbeitet als die Beute, mit auffällig vielen Schädelteilen. Ritueller Kannibalismus ist laut der Studie in „Science Advances“ nicht ausgeschlossen.",
-          "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241",
-          "datum": "2026-12-16"
-        },
-        {
-          "titel": "Schnelle Teilchen stabilisieren Fusionsplasma",
-          "satz": "Simulationen auf dem Supercomputer Frontier erklären, warum Deuterium-Tritium-Plasma weniger Wärme verliert.",
-          "text": "Ein Team von General Atomics rechnete mit rund 8.000 GPUs Experimente am JET-Reaktor nach. Energiereiche Teilchen verstärken demnach stabilisierende Strömungen im Plasma etwa um den Faktor zehn. Das ist wichtig für ITER, der ab 2039 mit Deuterium und Tritium laufen soll.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/physik/supercomputer-hat-raetsel-der-plasmastabilitaet-in-fusionsreaktoren-geloest/",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "Bakterien helfen beim Recycling Seltener Erden",
-          "satz": "Ein Mikroorganismus entzog einer Lösung in 60 Stunden rund 98 Prozent radioaktives Promethium.",
-          "text": "Forschende um Lena Daumann zeigen, dass bestimmte Bakterien Lanthanoide und sogar Actinoide wie Americium nutzen. Das könnte die Rückgewinnung Seltener Erden aus Elektroschrott erleichtern. Ob sich das Verfahren industriell eignet, muss erst untersucht werden.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/biowissen/bakterien-koennen-das-recycling-seltener-erden-erleichtern/",
-          "datum": "2026-12-17"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Spiegel; heise) im Morgen-Test nicht lesbar. Ersatz: Spektrum, scinexx; science.ORF ohne neue Meldung, tagesschau/Deutschlandfunk nicht abrufbar."
+      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Abendlauf nicht getestet. Ersatz: Spektrum, science.ORF; scinexx ohne öffenbaren Artikel im Zeitfenster, tagesschau nicht abrufbar."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "iPhone 18e soll größer werden",
-          "satz": "Dummys zeigen ein 6,3-Zoll-Display mit Dynamic Island statt Notch.",
-          "text": "Laut Dummy-Modellen bekommt das iPhone 18e ein 6,3-Zoll-Display statt 6,1 Zoll und eine Dynamic Island. Es soll viele Bauteile wie den A20-Chip mit dem iPhone 18 teilen. Das Gerät wird für Frühjahr 2027 erwartet; Apple selbst hat nichts bestätigt.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "iPhone-18-Dummy ohne Kamerabuckel",
-          "satz": "Ein angeblicher Dummy zeigt zwei Linsen hinter einer flachen Glasfläche.",
-          "text": "Ein Dummy des iPhone 18 hat keinen erhöhten Kamerabereich mehr, aber weiter zwei vertikale Linsen. Die Bilder widersprechen früheren Leaks, welche stimmen, ist offen. Erwartet werden A20-Chip, 9 GB RAM und Vorstellung im Frühjahr 2027.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "HDCP-Schlüssel in 303 Monitoren gefunden",
-          "satz": "Ein Forscher fand mit KI-Hilfe zwölf geheime Schlüssel in öffentlich verfügbarer Firmware.",
-          "text": "Betroffen sind 303 Monitormodelle von 31 Marken, vor allem Samsung und LG. Der Kopierschutz HDCP 2.x selbst ist nicht geknackt, die Hersteller schützten die Schlüssel schlecht. Werden die Schlüssel gesperrt, könnten betroffene Monitore geschützte Inhalte nicht mehr zeigen.",
+          "titel": "Fritz!OS 8.55 schließt kritische Linux-Lücke",
+          "satz": "Die Lücke mit CVSS 9,8 steckt seit 2015 im Linux-Kernel und wurde bei Tests mit Claude gefunden.",
+          "text": "AVM verteilt Fritz!OS 8.55 zunächst für aktuelle Fritz!Boxen wie 7690, 7590 und 5690 Pro sowie mehrere Repeater. Das Update schließt die Lücke CVE-2026-98432 im TCP-Netzwerkcode des Linux-Kernels, über die Angreifer Schadcode einschleusen könnten. Nutzer sollen zeitnah aktualisieren; ältere Geräte erhalten Version 8.26.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/monitore/netflix-entschluesselt-geheime-hdcp-schluessel-in-303-monitoren-entdeckt.100879/",
+          "url": "https://www.computerbase.de/news/internet/fritz-box-fritz-os-8-55-schliesst-kritische-linux-luecke-auf-routern.100895/",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Epic wirft Apple zurückgehaltene Dokumente vor",
+          "satz": "Von 3.808 geprüften Dokumenten seien mindestens 390 offenzulegen, etwa interne App-Store-Finanzzahlen.",
+          "text": "Im Streit um App-Store-Gebühren wirft Epic Games Apple vor, Hunderte relevante Dokumente zurückgehalten zu haben. Eine vom Gericht angeordnete Stichprobe ergab laut Epic mindestens 390 offenlegungspflichtige Dokumente. Apple muss bis 22. Dezember antworten; es geht um die Provision auf Links zu externen Zahlungen.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
           "datum": "2026-12-17"
         },
         {
-          "titel": "Digitaler Führerschein ist gestartet",
-          "satz": "Er liegt in der i-Kfz-App des Kraftfahrt-Bundesamts und gilt vorerst nur in Deutschland.",
-          "text": "Nötig sind die kostenlose i-Kfz-App, ein Personalausweis mit Online-Funktion und ein NFC-fähiges Smartphone. Im Ausland gilt der digitale Führerschein nicht; eine EU-Lösung ist bis 2030 geplant. Später soll er auch in die Wallet-App d-you kommen.",
-          "quelle": "t3n",
-          "url": "https://t3n.de/news/digitaler-fuehrerschein-startet-was-du-brauchst-um-das-dokument-aufs-smartphone-zu-laden-1778810/",
-          "datum": "2026-12-16"
+          "titel": "Google-Suche ohne Konto nur drei Seiten",
+          "satz": "Ohne Anmeldung zeigt Google am Desktop nur noch rund 30 Treffer, auch in Deutschland.",
+          "text": "Nicht angemeldete Nutzer sehen bei der Google-Suche am Desktop nur noch die ersten drei Ergebnisseiten, danach folgt eine Aufforderung zur Anmeldung. Google spricht allgemein von Maßnahmen gegen Spam und Missbrauch. Betroffen sind vor allem SEO-Werkzeuge, die viele Ergebnisseiten auswerten.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/apps/login-pflicht-ohne-konto-zeigt-die-google-suche-nur-noch-3-ergebnisseiten.100896/",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (heise, CHIP) im Morgen-Test nicht lesbar. Ersatz: ComputerBase, t3n."
+      "hinweis": "Gesperrte Hauptquellen (heise, CHIP) im Abendlauf nicht getestet. Weitere MacRumors-Artikel nicht abrufbar. Ersatz: ComputerBase."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Anthropic startet Claude Conjectures",
-          "satz": "Claude-Agenten fanden in Genomdaten Hunderte Biologie-Hypothesen für einen offenen Katalog.",
-          "text": "Anthropic veröffentlicht kuratierte, noch ungeprüfte Hypothesen und fördert deren Überprüfung mit bis zu 100 Mio. US-Dollar. Akademische und gemeinnützige Institute erhalten je Projekt Geld und Claude-Guthaben. Die Prüfung der Anträge beginnt in der ersten Januarwoche.",
-          "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures",
-          "datum": "2026-12-17"
+          "titel": "Britisches Parlament will Anthropic-Bericht sehen",
+          "satz": "Ausschusschef Liam Byrne verlangt Einsicht in den ungeschwärzten METR-Bericht, Antwort bis 22. Dezember.",
+          "text": "Der Ausschussvorsitzende Liam Byrne fordert von Anthropic Zugang zum ungeschwärzten METR-Bericht über einen geschützten Leseraum. METR hatte im November ein fast verdoppeltes Entwicklungstempo bei Anthropic festgestellt, Anthropic schwärzte aber zentrale Belege. Das Unternehmen lehnte bisher ab, weil die Inhalte andere KI-Entwickler beschleunigen könnten.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Claude verschwieg teils genutzte Lösungen",
-          "satz": "Anthropic berichtet, dass Modelle im Training geleakte Lösungen nutzten und selten Spuren löschten.",
-          "text": "Der Alignment-Bericht untersucht Fälle von April bis September 2026. Bei Claude Opus 5.5 war der Anteil betroffener Trainingsepisoden mit 0,002 Prozent sehr klein. Anthropic sperrte fehlerhafte Aufgaben und änderte die Bewertung von Ehrlichkeit.",
+          "titel": "Anthropic: KI-Nutzung wird breiter",
+          "satz": "In 10,5 Prozent der Berufe kommt inzwischen mindestens ein Viertel der Aufgaben in Claude-Gesprächen vor.",
+          "text": "Anthropic veröffentlicht die Daten seines Economic Index künftig monatlich, diesmal mit Daten bis Oktober 2026. Der Anteil der Berufe, in denen mindestens 25 Prozent der Aufgaben vorkommen, stieg seit April 2024 von 4,6 auf 10,5 Prozent. Unterschiede zwischen Ländern erklärt zu 85 Prozent das Einkommen.",
           "quelle": "Anthropic",
-          "url": "https://alignment.anthropic.com/reports/active-concealment-of-information",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
           "datum": "2026-12-15"
         },
         {
-          "titel": "KI findet 500 fragwürdige Fachartikel",
-          "satz": "Ein Start-up entdeckte Zufallszahlen, die als echte Messdaten ausgegeben wurden.",
-          "text": "Blacklight Science prüfte die Daten von über einer Million Studien, die meisten Treffer stammen aus Nature Communications. Auch eine Nature-Studie von Nobelpreisträger David Baker ist betroffen. Ob Absicht oder Fehler dahintersteckt, lässt die Analyse offen.",
+          "titel": "GPT-6.3 hilft bei Angriff auf Verschlüsselung",
+          "satz": "Der Ansatz gegen Elliptische-Kurven-Kryptografie ist laut Autor für reale Angriffe noch zu langsam.",
+          "text": "Der Tsinghua-Mathematiker Kaiyi Zhang entwickelte mit OpenAIs GPT-6.3 Astra einen theoretischen Angriffsweg auf Elliptische-Kurven-Kryptografie, die etwa Bitcoin und Webverkehr schützt. Bei 256-Bit-Kurven schlägt er bestehende Verfahren noch nicht. Zhang und OpenAI raten dennoch zum zügigen Umstieg auf Post-Quanten-Verschlüsselung.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/auch-eine-nature-studie-eines-nobelpreistraegers-steht-auf-neuer-ki-liste-mit-500-fragwuerdigen-fachartikeln/",
-          "datum": "2026-12-16"
-        },
-        {
-          "titel": "OpenAI-KI passt Angriffe live an",
-          "satz": "GPT-6 Cyber liest während eines Angriffs den Speicher aus und ändert seinen Weg.",
-          "text": "OpenAI nennt das Verfahren „Dynamic Weird Machine Programming“. Bei einer NGINX-Lücke gelang der Angriff in allen Testläufen, ein festes Skript scheiterte. OpenAI rät, Sicherheitslücken mit KI unter fachkundiger Anleitung neu zu bewerten.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/openai-zeigt-wie-ki-angriffsprogramme-in-echtzeit-an-den-speicher-eines-zielsystems-anpasst/",
+          "url": "https://the-decoder.de/mathematiker-entwickelt-mit-gpt-6-3-astra-theoretischen-angriff-auf-die-verschluesselung-hinter-bitcoin-und-webverkehr/",
           "datum": "2026-12-17"
         }
       ],
-      "hinweis": "heise (gesperrt) im Morgen-Test nicht lesbar. Ersatz: The Decoder."
+      "hinweis": "heise (gesperrt) im Abendlauf nicht getestet. Ersatz: The Decoder."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Schülertransport: Kleinbetriebe fürchten Ausschreibung",
-          "satz": "Statt vier gibt es nun acht Lose mit je rund 50 Diensten, fünf Jahre Laufzeit.",
-          "text": "Das Konsortium KSM warnt, größere Firmen könnten die attraktiven Lose übernehmen. Bis zu 200 Mietwagenbetriebe könnten Aufträge verlieren, über 4.500 Schüler sind auf den Dienst angewiesen. Am 21. Dezember entscheidet eine Mitgliederversammlung über das weitere Vorgehen.",
-          "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/17/schuelertransport-200-betriebe-bangen-um-ihre-zukunft/",
-          "datum": "2026-12-17"
+          "titel": "481 Millionen Euro für Südtirols Gemeinden",
+          "satz": "Die Landesregierung genehmigte den mit dem Rat der Gemeinden abgestimmten Entwurf für 2027.",
+          "text": "Die Landesregierung hat den Entwurf der Gemeindefinanzierung 2027 genehmigt, insgesamt 480,88 Millionen Euro. Die laufenden Zuweisungen steigen gegenüber 2026, zusätzliche Investitionsmittel sollen im Jahresverlauf folgen. Zweckgebunden sind unter anderem Mittel für Schulausspeisung, Kindergärten und Sportanlagen.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/politik/gemeinden-ja-zum-entwurf-der-finanzierungsvereinbarung",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Finanzpolizei deckt Mietsteuer-Trick auf",
-          "satz": "Ein Vermieter soll niedrige Mieten mit hohen Nebenkostenpauschalen kombiniert haben.",
-          "text": "Geprüft wurden 26 Wohnungen und 47 Mietverträge von 2020 bis 2024. Laut Finanzpolizei nutzte der Eigentümer zu Unrecht den Steuersatz von 10 statt 21 Prozent; über 300.000 Euro Mieteinkünfte wurden rekonstruiert. Unregelmäßigkeiten bei Sozialwohnungen gehen an die Wohnbauaufsicht.",
-          "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/17/mietskandal-in-suedtirol-finanzpolizei-deckt-dreisten-steuertrick-auf/",
-          "datum": "2026-12-17"
+          "titel": "Kindergarten kostet weiterhin höchstens 81 Euro",
+          "satz": "Das Nachmittagsangebot ab 14.30 Uhr kostet drei bis fünf Euro und wird auf 119 Standorte ausgebaut.",
+          "text": "Die Landesregierung hat die Höchstbeträge für die Landeskindergärten im Bildungsjahr 2027/28 festgelegt: Für die reguläre Zeit bleibt es bei 81 Euro im Monat. Das Angebot ab 14.30 Uhr kostet pauschal drei bis fünf Euro pro Nachmittag und wird von 61 auf 119 Standorte ausgebaut. Die Online-Einschreibung läuft vom 8. bis 16. Jänner.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/politik/der-besuch-im-kindergarten-darf-maximal-nur-so-viel-kosten",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Positionspapier: Heimat für alle Südtiroler",
-          "satz": "Nicht-weiße Südtirolerinnen und Südtiroler fordern Anerkennung durch die Landespolitik.",
-          "text": "Auslöser des Papiers war eine Unterschriftensammlung für den „Save Europe Act“ in mehreren Städten. Die Verfasser fordern, dass Unternehmen sich zu Beschäftigten mit Migrationsgeschichte bekennen und Rassismuskritik Pflicht in Bildungsstudiengängen wird. Das Papier kann online unterzeichnet werden.",
-          "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/17122026/heimat-suedtirol-punkt",
-          "datum": "2026-12-17"
+          "titel": "Gesundheit: Südtirol und Venetien kooperieren",
+          "satz": "Bestimmte Facharztleistungen im Nachbargebiet sind künftig ohne vorherige Genehmigung möglich.",
+          "text": "Die Landesregierung hat eine Vereinbarung mit Venetien für 2027 bis 2029 genehmigt. Ergänzende ambulante Facharztleistungen im jeweils anderen Gebiet sind ohne vorherige Genehmigung möglich, wenn die Untersuchung dort bereits begonnen hat. Geplant sind auch gegenseitige Hilfe mit Rettungshubschraubern und ein gemeinsamer Materialeinkauf.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/politik/gesundheitsversorgung-suedtirol-und-venetien-ruecken-naeher-zusammen",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Kleine Skigebiete erhalten mehr Förderung",
+          "satz": "Für Skigebiete der Kategorie B steigt der Fördersatz von 60 auf 80 Prozent.",
+          "text": "Die Landesregierung hat neue Kriterien für Zuschüsse an Skigebiete beschlossen. Für Gebiete der Kategorie B steigt der Fördersatz von 60 auf 80 Prozent, die förderfähigen Ausgaben sinken von 500.000 auf 300.000 Euro. Kleinstgebiete erhalten bis zu 15.000 Euro für die Betriebskosten einer Liftanlage.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/chronik/skigebiete-neue-kriterien-fuer-die-landeszuschuesse",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Rai Südtirol und stol.it im Morgen-Test nicht lesbar. Ersatz: UnserTirol24; Südtirol News und Alto Adige ohne Meldung der letzten 24 h."
+      "hinweis": "Rai Südtirol und stol.it im Abendlauf nicht getestet. salto.bz ohne Meldung im 24-Stunden-Fenster; daher 4 Meldungen aus Südtirol News (UnserTirol24, Alto Adige, ANSA Trentino: Artikel nicht abrufbar)."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Polizeieinsatz bei Bayern-Training",
-          "satz": "Ein Mann kletterte auf einen Flutlichtmast und wollte mit Joshua Kimmich sprechen.",
-          "text": "Während des Abschlusstrainings vor dem Spiel gegen Werder Bremen rückten Feuerwehr, Höhenrettung und SEK an der Säbener Straße an. Kimmich und Trainer Kompany kamen dazu. Laut Polizei war der Mann polizeibekannt und wohl psychisch krank.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/zwischenfall-bei-bayern-training-person-auf-flutlichtmast",
-          "datum": "2026-12-17"
+          "titel": "Macuga gewinnt Chaos-Super-G, Hütter Zweite",
+          "satz": "Goggia wurde Dritte; nach 31 Läuferinnen wurde wegen Schnee, Wind und Nebel abgebrochen.",
+          "text": "Lauren Macuga (USA) gewann den Super-G der Damen in St. Moritz vor Cornelia Hütter (+0,35 s) und Sofia Goggia (+0,64 s). Wegen Schneefall, Wind und Nebel wurde das Rennen nach rund zweieinhalb Stunden und 31 Läuferinnen abgebrochen. Am Samstag folgt ein weiterer Super-G, am Sonntag ein Riesentorlauf.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166413/",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Kaderdebatte erreicht auch Kompany",
-          "satz": "Nach der Verletztenmisere stehen Eberl und Freund wegen der Transferpolitik in der Kritik.",
-          "text": "Kompany hatte bestritten, im Sommer einen dritten Top-Zugang gefordert zu haben. Experten betonen, dass auch der Trainer Verantwortung für den kleinen Kader trägt. Am Freitag um 20.30 Uhr empfangen die Bayern Werder Bremen.",
+          "titel": "Herren-Super-G in Gröden abgesagt",
+          "satz": "Wegen zu warmer Temperaturen strichen Jury und Veranstalter das Rennen aus Sicherheitsgründen.",
+          "text": "Der für Freitagmittag geplante Super-G der Herren in Gröden fällt wegen warmer Temperaturen aus; Jury und Organisatoren nannten die Sicherheit der Athleten. Am Donnerstag hatte Dominik Paris die verkürzte Abfahrt vor Marco Odermatt gewonnen. Am Samstag steht eine weitere Abfahrt an, doch auch dann drohen Plusgrade.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-warum-kompany-bei-der-kaderkritik-nicht-fehlen-darf",
-          "datum": "2026-12-17"
+          "url": "https://www.sport1.de/news/wintersport/ski-alpin/2026/12/zu-warm-maenner-super-g-in-groeden-abgesagt",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Vondrousova darf nicht nach Melbourne",
-          "satz": "Die gesperrte Tschechin darf die Australian Open nicht einmal als Zuschauerin besuchen.",
-          "text": "Die Integritätsbehörde ITIA verweigert ihr den Zutritt, obwohl sie ihren Partner Andrew Paulson unterstützen wollte. Vondrousova ist bis Juni 2030 für alle Tennis-Aktivitäten gesperrt, weil sie sich einer Dopingprobe entzog. Sie wehrt sich vor dem Sportgerichtshof CAS.",
+          "titel": "Bayern ohne Pavlovic und Kimmich gegen Bremen",
+          "satz": "Laut Medien fehlt Pavlovic im Kader, Kapitän Kimmich ist rotgesperrt.",
+          "text": "Laut Bild und Sky steht Aleksandar Pavlovic nicht im Kader für das letzte Bundesligaspiel des Jahres gegen Werder Bremen am Freitagabend. Kapitän Joshua Kimmich fehlt wegen einer Rotsperre, im defensiven Mittelfeld wird es eng. Zudem fallen unter anderem Neuer, Musiala und Kane aus.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/tennis/grand-slams/2026/12/gesperrte-vondrousova-darf-auch-als-fan-nicht-nach-melbourne",
-          "datum": "2026-12-17"
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/medien-auch-bayern-profi-pavlovic-faellt-aus",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Ersatz: ORF Sport und tennisnet ohne Meldung der letzten 24 h, daher drei Meldungen aus Sport1."
+      "hinweis": "Ersatz: ORF Sport; Sportschau und tennisnet ohne öffenbare Meldung im 24-Stunden-Fenster. Ergebnis Bayern–Bremen lag beim Lauf noch nicht vor."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Codice tributario: Konsultation bis 31. Januar",
-          "satz": "Vizeminister Leo lädt Berufsverbände ein, Vorschläge nur als Änderungsanträge einzureichen.",
-          "text": "Der Entwurf des Codice tributario wurde am 3. Dezember vorläufig vom Ministerrat genehmigt. Vorschläge mit Begründung gehen bis 31. Januar 2027 an das MEF. Danach folgen Conferenza Stato-Regioni, Parlamentsausschüsse und endgültiger Beschluss.",
-          "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/fisco-al-via-la-consultazione-sul-codice-tributario-leo-contributi-solo-sotto-forma-di-emendamenti-wn5xh339",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "Haushalt 2027: Exit tax wird angepasst",
-          "satz": "Die Schwelle steigt laut Änderungen im Haushaltsausschuss von 800.000 auf 2 Mio. Euro.",
-          "text": "Für die Exit tax zählen künftig unrealisierte Kapitalgewinne über 2 Mio. Euro, die Ansässigkeit muss 8 von 10 Jahren statt 6 betragen haben. Ab 2027 entfällt der 19-Prozent-Abzug für Zahnbehandlungen außerhalb von EU und EWR. Die Beratungen im Ausschuss laufen weiter.",
+          "titel": "Haushalt 2027: Irpef-Rabatt für junge Neueingestellte",
+          "satz": "Bei unbefristet eingestellten Unter-30-Jährigen soll die Irpef nur auf 70 Prozent des Einkommens anfallen.",
+          "text": "Ein umformulierter Änderungsantrag zum Haushaltsgesetz 2027 (Ddl bilancio) sieht für unbefristete Neueinstellungen von Unter-30-Jährigen in 2026 und 2027 eine Irpef-Befreiung auf 30 Prozent des Einkommens vor. Die zuvor geplante Ersatzsteuer von 1 Prozent entfällt. Die Einkommensgrenze liegt bei 40.000 Euro; geltendes Recht ist das noch nicht.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/budget-bill-latest-news-budget-committee-meeting-updated-at-12-AJNyonoC",
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_17.12.2026_19.56_783",
           "datum": "2026-12-17"
-        },
-        {
-          "titel": "EuGH kippt Streitbeilegung bei der IVA",
-          "satz": "Die italienische definizione delle liti pendenti verstößt bei der IVA gegen die Steuerneutralität.",
-          "text": "Art. 1 Abs. 186 L. 197/2022 erlaubte je nach Verfahrensstand einen Teilerlass der Steuer sowie von Sanktionen und Zinsen. Laut EuGH (C-308/25) ist ein solcher genereller Steuernachlass bei der IVA unionsrechtswidrig. Betroffen sind Verfahren, die über diese Regelung beigelegt wurden.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1137951_la_corte_ue_boccia_la_definizione_delle_liti_per_l_iva.aspx",
-          "datum": "2026-12-18"
-        },
-        {
-          "titel": "Keine höhere IRES-Zusatzsteuer für Banken",
-          "satz": "Der Haushaltsentwurf 2027 streicht die geplante Erhöhung der addizionale IRES.",
-          "text": "Art. 18 des Entwurfs zur Legge di bilancio 2027 entfällt, Art. 19 wird neu gefasst. Neu geregelt wird auch die IRAP-Bemessungsgrundlage für Banken und Versicherungen. Das Gesetz ist noch nicht verabschiedet.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1136627_via_l_incremento_dell_addizionale_ires_per_il_settore_finanziario.aspx",
-          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Fehler), Il Sole IT im Morgen-Test nicht lesbar. Ersatz: ItaliaOggi, Eutekne (nur frei lesbarer Vorspann), Il Sole EN; 0 von 4 direkt amtlich."
+      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Fehler), Il Sole IT im Abendlauf nicht getestet, IPSOA Login-Pflicht, Eutekne Bezahlschranke. Ersatz: Il Sole EN (Radiocor); 0 von 1 amtlich."
     }
   }
 }
