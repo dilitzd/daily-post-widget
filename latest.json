@@ -1,85 +1,121 @@
 {
- "issue": 73,
- "date": "Donnerstag, 17. Dezember 2026",
- "updated": "2026-12-17T05:50:46Z",
+ "issue": 74,
+ "date": "Freitag, 18. Dezember 2026",
+ "updated": "2026-12-18T05:51:05Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "FORFETARI · FINE ANNO",
-   "title": "Forfetari: entro il 31 dicembre le verifiche su incassi, contributi e rimborsi",
-   "url": "https://www.ecnews.it/fiscale/in-pratica/guida-agli-adempimenti/forfetari-le-verifiche-di-fine-anno-sul-reddito-2026/"
+   "kicker": "IVA · TESTO UNICO",
+   "title": "Testo unico IVA dal 2027: aliquote invariate, ma la Tabella A cambia numerazione",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/testo-unico-iva-aliquote-invariate-ma-la-tabella-a-cambia-numerazione/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · ITALIEN",
-   "title": "Armani-Stiftung verkauft 15 Prozent an L'Oréal, EssilorLuxottica und Erben",
-   "url": "https://en.ilsole24ore.com/art/the-armani-foundation-is-selling-15-per-cent-to-loral-10-per-cent-to-essilux-2-per-cent-to-the-designers-heirs-AJLimBoC"
+   "kicker": "HAUSHALT · ITALIEN",
+   "title": "Cedolare secca: Einschreiben an den Mieter soll entfallen",
+   "url": "https://en.ilsole24ore.com/art/simpler-flat-rate-tax-scheme-for-landlords-final-rush-in-the-Chamber-of-Deputies-AJLseOoC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · FORSCHUNG",
+   "title": "Claude Conjectures: Claude-Agenten liefern Hunderte neue Biologie-Hypothesen",
+   "url": "https://www.anthropic.com/conjectures"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · DECADENZA",
-   "title": "Cartelle: il 31 dicembre scadono i termini per REDDITI e IVA 2023",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132476_i_modelli_redditi_e_iva_2023_per_la_liquidazione_automatica_scadono.aspx"
+   "kicker": "INTERESSI · USUFRUTTO",
+   "title": "Tasso legale al 3,4%: ravvedimenti più cari, coefficienti di usufrutto da aggiornare",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136614_col_tasso_di_interesse_legale_al_3_4_da_aggiornare_i_coefficienti.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · SOCIETÀ ESTINTE",
-   "title": "Società cancellata: serve un atto motivato contro il socio",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/operazioni-straordinarie/debiti-fiscali-della-societa-cancellata-quando-rispondono-i-soci/"
+   "kicker": "FISCALITÀ INTERNAZIONALE · IMPATRIATI",
+   "title": "Impatriati: la prevalenza del lavoro in Italia si verifica ogni anno",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/lavoratori-impatriati-la-prevalenza-dellattivita-in-italia-da-verificare-ogni-anno/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · GRUPPI SOCIETARI",
-   "title": "Antieconomicità: conta l'interesse complessivo del gruppo",
-   "url": "https://www.ecnews.it/fiscale/accertamento-e-contenzioso/accertamento/lantieconomicita-non-puo-prescindere-da-una-valutazione-globale-degli-interessi-del-gruppo-societario/"
+   "kicker": "OPERAZIONI STRAORDINARIE · STP",
+   "title": "Conferimento dello studio in STP: la clientela deve restare nel perimetro",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/operazioni-straordinarie/conferimento-di-studio-professionale-il-perimetro-degli-elementi-che-lo-costituiscono/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IMPOSTE INDIRETTE · DONAZIONI",
-   "title": "Bonifico milionario alla figlia: liberalità indiretta tassata all'8%",
-   "url": "https://www.ecnews.it/legale/diritto-di-famiglia-e-successioni/diritto-successorio-e-donazioni/donazione-nulla-per-mancanza-di-forma-e-tassazione/"
+   "kicker": "BILANCIO · TRASPARENZA FISCALE",
+   "title": "Public Country-by-Country Reporting: prima scadenza il 31 dicembre 2026",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/gli-adempimenti-relativi-alla-comunicazione-annuale-public-country-by-country-reporting/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IMPOSTE INDIRETTE · PRIMA CASA",
-   "title": "Prima casa possibile anche per i fabbricati collabenti",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136630_agevolazione_prima_casa_anche_per_i_fabbricati_collabenti.aspx"
+   "kicker": "NORMATIVA · AGEVOLAZIONI",
+   "title": "Convertito il DL 193/2026 su autotrasporto, agricoltura e pesca",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136657_convertito_in_legge_il_decreto_con_misure_di_sostegno_per_autotrasporto.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · FERIE",
-   "title": "Ferie: entro il 31 dicembre almeno due settimane godute",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136617_tempo_fino_al_31_dicembre_per_la_verifica_del_saldo_ferie_dei.aspx"
+   "kicker": "CRISI D'IMPRESA · SOVRAINDEBITAMENTO",
+   "title": "Esdebitazione dell'incapiente: irrisolto il nodo del compenso OCC",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134976_irrisolto_il_nodo_del_compenso_dell_occ_nell_esdebitazione_dell.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · UNIONE EUROPEA",
-   "title": "Agenzie di viaggio e trasporto passeggeri: la UE propone nuove regole IVA",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136639_proposta_di_riforma_ue_per_le_norme_iva_su_agenzie_di_viaggio.aspx"
+   "kicker": "LAVORO · LICENZIAMENTO",
+   "title": "Assenze senza certificato: la clausola del CCNL non basta per la giusta causa",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136655_non_sempre_la_mancanza_del_certificato_medico_legittima_il_licenziamento.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KAPITALMARKT · ITALIEN",
-   "title": "Inwit: Übernahmeangebot zu 7,30 Euro soll Börsenrückzug bringen",
-   "url": "https://en.ilsole24ore.com/art/inwit-shares-close-down-765-euros-above-the-takeover-bid-price-AJAPRCoC"
+   "kicker": "ARBEITSMARKT · ITALIEN",
+   "title": "Esselunga: erster Haustarifvertrag seit 22 Jahren mit Prämie und Fünftagewoche",
+   "url": "https://en.ilsole24ore.com/art/esselunga-supplementary-christmas-pay-5-day-week-bonus-public-holiday-and-long-part-time-allowances-AJk3xqoC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "IMMOBILIEN · ITALIEN / EU",
-   "title": "Gebäuderichtlinie: EU verschärft Vertragsverletzungsverfahren gegen Italien",
-   "url": "https://en.ilsole24ore.com/art/green-homes-the-eu-is-pursuing-infringement-proceedings-against-italia-AJXaXqnC"
+   "kicker": "BANKEN · ITALIEN",
+   "title": "MPS erhöht Prämie für 16.500 Beschäftigte auf bis zu 2.500 Euro",
+   "url": "https://en.ilsole24ore.com/art/mps-1000-euros-plus-a-16500-bonus-for-bank-staff-2500-euros-to-be-paid-AJG629oC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "WETTBEWERB · EU",
-   "title": "Frankreich verhängt 275 Millionen Euro Strafe gegen Meta",
-   "url": "https://www.handelsblatt.com/unternehmen/it-medien/wettbewerb-frankreich-verhaengt-275-millionen-euro-strafe-gegen-meta/100278102.html"
+   "kicker": "GELDPOLITIK · EU",
+   "title": "Pablo Hernández de Cos wird neuer EZB-Präsident",
+   "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "BAU · DEUTSCHLAND",
-   "title": "Auftragsmangel drückt Stimmung im Wohnungsbau",
-   "url": "https://www.wiwo.de/unternehmen/industrie/wohnraum-auftragsmangel-daempft-stimmung-im-deutschen-wohnungsbau/100278200.html"
+   "kicker": "INSOLVENZ · DEUTSCHLAND",
+   "title": "Berliner Digitalspedition Forto meldet Insolvenz an",
+   "url": "https://www.wiwo.de/unternehmen/logistik-unicorn-berliner-start-up-forto-meldet-insolvenz-an/100278236.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · AGENTEN",
+   "title": "Model Hardware Standard: Arm hilft, KI-Agenten an Geräte anzubinden",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · MODELLE",
+   "title": "Google stellt Cybersecurity-Modell Titanium vor",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "RECHT · DATENSCHUTZ",
+   "title": "Google zahlt eine Milliarde Dollar wegen KI in Schul-Suchmaschine",
+   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-us-schulen/100278440.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · FINANZEN",
+   "title": "Ausgabenplattform Ramp sammelt 3 Milliarden Dollar für KI-Werkzeuge",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+  },
+  {
+   "block": "Box",
+   "kicker": "CLAUDE-TIPP FÜR FORTGESCHRITTENE",
+   "title": "Lange Akten richtig anordnen: Dokumente oben, Auftrag unten, erst zitieren",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
   }
  ]
 }
