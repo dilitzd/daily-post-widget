@@ -1,317 +1,381 @@
 {
-  "updated": "2026-12-18T18:52:44+01:00",
+  "updated": "2026-12-19T04:05:13+01:00",
   "zitat": {
-    "text": "Wir wollen mehr Demokratie wagen.",
-    "original": "",
-    "person": "Willy Brandt",
-    "info": "Bundeskanzler, 1913–1992",
-    "quelle": "Regierungserklärung, 28. Oktober 1969",
-    "url": "https://www.bpb.de/izpb/10109/sozialliberale-koalition-und-innere-reformen?p=all",
-    "datum": "2026-12-18"
+    "text": "Die Gesundheit analysiert sich nicht selbst und schaut sich nicht einmal im Spiegel an. Nur wir Kranken wissen etwas über uns selbst.",
+    "original": "La salute non analizza se stessa e neppur si guarda nello specchio. Solo noi malati sappiamo qualche cosa di noi stessi.",
+    "person": "Italo Svevo",
+    "info": "Schriftsteller, 1861–1928",
+    "quelle": "La coscienza di Zeno",
+    "url": "https://it.wikiquote.org/wiki/Italo_Svevo",
+    "datum": "2026-12-19"
   },
   "artikel": {
-    "norm": "Art. 13 DPR 633/1972",
-    "gesetz": "DPR 633/1972 – Istituzione e disciplina dell'imposta sul valore aggiunto",
-    "titel": "Base imponibile",
-    "auszug": "La base imponibile delle cessioni di beni e delle prestazioni di servizi è costituita dall'ammontare complessivo dei corrispettivi dovuti al cedente o prestatore secondo le condizioni contrattuali, […]",
-    "erklaerung": "Art. 13 legt die Bemessungsgrundlage (base imponibile) der IVA fest: das vertraglich geschuldete Gesamtentgelt samt Nebenkosten und vom Kunden übernommener Lasten. In der Praxis zählt das bei weiterbelasteten Spesen und bei Zuzahlungen Dritter (integrazioni).",
-    "url": "https://www.brocardi.it/testo-unico-iva/titolo-i/art13.html",
+    "norm": "Art. 38 DPR 600/1973",
+    "gesetz": "DPR 600/1973 – Disposizioni comuni in materia di accertamento delle imposte sui redditi",
+    "titel": "Rettifica delle dichiarazioni delle persone fisiche",
+    "auszug": "L'ufficio, indipendentemente dalle disposizioni recate dai commi precedenti e dall'articolo 39, può sempre determinare sinteticamente il reddito complessivo del contribuente sulla base delle spese di qualsiasi genere sostenute nel corso del periodo d'imposta […]",
+    "erklaerung": "Regelt die Berichtigung der Erklärungen natürlicher Personen, vor allem die synthetische Einkommensermittlung aus Ausgaben (accertamento sintetico). Der Steuerpflichtige kann z. B. mit Ersparnissen früherer Jahre gegenbeweisen. Ab 1.1.2027 gilt der Testo unico adempimenti e accertamento (D.Lgs. 141/2026).",
+    "url": "https://www.brocardi.it/disposizioni-accertamento-imposte-redditi/titolo-iv/art38.html",
     "stand": "2026-08-12",
-    "datum": "2026-12-18"
+    "datum": "2026-12-19"
   },
   "wissen": {
-    "quelle": "Welt der Wunder",
-    "titel": "Wo Briefe an den Weihnachtsmann landen",
-    "zusammenfassung": "Kinderbriefe an Weihnachtsmann, Christkind oder Nikolaus beantworten eigene Weihnachtspostämter, unterstützt von Ehrenamtlichen. Das älteste davon besteht seit 1967 in Himmelsthür bei Hildesheim.",
-    "url": "https://www.weltderwunder.de/wo-landet-der-brief-an-den-weihnachtsmann/",
-    "datum": "2026-12-07"
+    "quelle": "National Geographic",
+    "titel": "Riesenmaulhai: seltene Aufnahmen aus der Tiefsee",
+    "zusammenfassung": "Meeresforscher Paul Clerkin filmte vor Taiwan vier der äußerst seltenen Riesenmaulhaie und versah sie mit Satellitensendern. Die Daten belegen Tauchgänge bis mindestens 1200 Meter; entdeckt wurde die Art erst 1976.",
+    "url": "https://nationalgeographic.de/tiere/2026/12/exklusiv-seltene-videoaufnahmen-zeigt-raetselhaften-riesenmaulhai/",
+    "datum": "2026-12-08"
   },
   "ort": {
-    "name": "Wulingyuan",
-    "land": "China",
-    "lat": 29.3667,
-    "lon": 110.4833,
-    "zoom": 9,
-    "beschreibung": "Im UNESCO-Weltnaturerbe in der Provinz Hunan ragen über 3.100 schmale Sandsteinsäulen auf, viele davon über 200 Meter hoch.",
-    "url": "https://de.wikipedia.org/wiki/Wulingyuan",
-    "datum": "2026-12-18"
+    "name": "Cinque Terre",
+    "land": "Italien",
+    "lat": 44.1269,
+    "lon": 9.7094,
+    "zoom": 10,
+    "beschreibung": "Fünf Dörfer an der steilen ligurischen Küste nordwestlich von La Spezia, als Nationalpark geschützt und seit 1997 UNESCO-Welterbe.",
+    "url": "https://de.wikipedia.org/wiki/Cinque_Terre",
+    "datum": "2026-12-19"
   },
   "fakten": [
     {
       "thema": "Bevölkerung",
-      "text": "Ende 2025 hatten 9,3 Prozent der Einwohner Italiens eine ausländische Staatsbürgerschaft.",
-      "quelle": "ISTAT",
-      "url": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/"
+      "text": "Deutschland zählte Ende 2025 rund 83,5 Millionen Einwohner, 0,1 Prozent weniger als im Vorjahr.",
+      "quelle": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_203_124.html"
     },
     {
       "thema": "Wirtschaft",
-      "text": "Südtirols Arbeitslosenquote lag 2025 bei nur 1,8 Prozent.",
-      "quelle": "ASTAT",
-      "url": "https://astat.provinz.bz.it/de/publikationen/erwerbstaetigkeit-und-arbeitslosigkeit-2025"
+      "text": "Österreich verbuchte 2025 vorläufig 157,3 Millionen Nächtigungen, 1,9 Prozent mehr als 2024.",
+      "quelle": "Statistik Austria",
+      "url": "https://www.statistik.at/fileadmin/announcement/2026/01/20260130AnkuenfteNaechtigungenDezember2025.pdf"
     },
     {
       "thema": "Klima",
-      "text": "Europas Landflächen waren im November 2026 um 0,70 °C wärmer als im Mittel 1991–2020.",
-      "quelle": "Copernicus",
-      "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+      "text": "Methan erreichte 2025 global 1948 ppb, 267 Prozent des vorindustriellen Niveaus von 1750.",
+      "quelle": "WMO",
+      "url": "https://wmo.int/news/media-centre/greenhouse-gas-levels-once-again-reach-record-high"
     }
   ],
   "wiki": {
-    "titel": "Schillerpromenade",
-    "zusammenfassung": "Die 50 Meter breite Schillerpromenade ist die zentrale Straße des Schillerkiezes in Berlin-Neukölln, eines um 1900 für gutsituierte Bürger angelegten Gründerzeitviertels. Heute prägen Gentrifizierung und eine Drogenszene das Viertel.",
-    "url": "https://de.wikipedia.org/wiki/Schillerpromenade",
-    "datum": "2026-12-18"
+    "titel": "Apollo 17",
+    "zusammenfassung": "Apollo 17 war der letzte Flug des Apollo-Programms und die sechste bemannte Mondlandung. Eugene Cernan und Harrison Schmitt erkundeten gut drei Tage das Taurus-Littrow-Tal. Am 19. Dezember 1972 kehrte die Crew zur Erde zurück.",
+    "url": "https://de.wikipedia.org/wiki/Apollo_17",
+    "datum": "2026-12-19"
   },
   "bild": {
-    "kurz": "Axishirsch",
-    "titel": "Axishirsch im Keoladeo-Nationalpark, Indien",
-    "beschreibung": "Ein Axishirsch mit weiß geflecktem Fell steht im Keoladeo-Nationalpark im indischen Bundesstaat Rajasthan.",
-    "kategorie": "Tiere",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/1280px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
-    "fotograf": "Giles Laurent",
+    "kurz": "Burg Hohenwerfen",
+    "titel": "Gang in der Festung Hohenwerfen",
+    "beschreibung": "Ein Gang in der mittelalterlichen Felsenburg Hohenwerfen, die hoch über Werfen im Salzachtal bei Salzburg thront.",
+    "kategorie": "Menschen",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg/1280px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg",
+    "fotograf": "Diego Delso",
     "lizenz": "CC BY-SA 4.0",
-    "datum": "2026-12-18"
+    "datum": "2026-12-19"
   },
   "bau": {
-    "name": "Empire State Building",
-    "kurz": "Empire State",
-    "ort": "New York, USA",
-    "architekt": "Shreve, Lamb & Harmon",
-    "jahr": "1931",
-    "stil": "Art déco",
-    "beschreibung": "Der in rund 18 Monaten errichtete, 381 Meter hohe Wolkenkratzer war von 1931 bis 1972 das höchste Gebäude der Welt.",
-    "url": "https://de.wikipedia.org/wiki/Empire_State_Building",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28vertical_crop%29.jpg/1280px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28vertical_crop%29.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg",
-    "fotograf": "Dllu",
-    "lizenz": "CC BY-SA 4.0",
-    "datum": "2026-12-18"
+    "name": "Chilehaus",
+    "kurz": "Chilehaus",
+    "ort": "Hamburg, Deutschland",
+    "architekt": "Fritz Höger",
+    "jahr": "1924",
+    "stil": "Backsteinexpressionismus",
+    "beschreibung": "Das Kontorhaus mit schiffsbugartiger Spitze gilt als Ikone des Backsteinexpressionismus und gehört seit 2015 zum UNESCO-Welterbe.",
+    "url": "https://de.wikipedia.org/wiki/Chilehaus",
+    "bild_url": "https://commons.wikimedia.org/w/thumb.php?f=Chilehaus_Hamburg_1.jpg&w=1280",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Chilehaus_Hamburg_1.jpg",
+    "fotograf": "SKopp",
+    "lizenz": "CC BY-SA 3.0",
+    "datum": "2026-12-19"
   },
   "themen": {
     "politik": {
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Krim-Brücke erneut angegriffen",
-          "satz": "Laut dem von Moskau eingesetzten Krim-Chef Aksjonow ist der Autoverkehr über die Kertsch-Brücke blockiert.",
-          "text": "Ukrainische Kräfte haben die Kertsch-Brücke zwischen Russland und der Krim erneut angegriffen; laut Krim-Chef Aksjonow ist der Fahrzeugverkehr blockiert. Die Brücke war schon im November mehrfach getroffen und zeitweise gesperrt worden. Präsident Putin verurteilte die Angriffe und nannte die Brücke reine zivile Infrastruktur.",
-          "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html",
+          "titel": "Droni colpiscono tre navi mercantili nel Mar Nero",
+          "satz": "Una nave in fiamme vicino a Sulina, in Romania: salvati tredici marinai, disperso il comandante.",
+          "text": "Il 18 dicembre alcuni droni hanno colpito tre mercantili partiti da porti turchi e diretti in Ucraina e Romania, vicino all'ingresso del canale di Sulina. La Oris Sofi ha preso fuoco e un altro drone è esploso vicino alla nave dei soccorsi. Bucarest ha informato gli alleati della Nato.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-new-attacks-on-the-kerch-bridge-in-crimea-AJZzIwpC",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Usa valutano aerei militari per la Libia",
-          "satz": "Fino a 6 miliardi di dollari, inclusi 12 C-130J, per le forze di Tripoli e di Haftar.",
-          "text": "L'amministrazione Trump valuta una vendita di armamenti alla Libia fino a 6 miliardi di dollari, tra cui fino a 12 aerei da trasporto C-130J. Le forniture andrebbero sia al governo di Tripoli sia alle forze di Haftar, a condizione di un comando militare unificato. Al Congresso si temono violazioni dell'embargo Onu e l'influenza russa in Cirenaica.",
+          "titel": "Ue, 3 miliardi a Kiev e sanzioni prorogate",
+          "satz": "Il Consiglio Ue adotta il 22° pacchetto e proroga le sanzioni economiche alla Russia fino a fine 2029.",
+          "text": "Ursula von der Leyen ha annunciato altri 3 miliardi di euro per tenere in funzione lo Stato ucraino durante la guerra. Bruxelles ha anche firmato un accordo per integrare l'industria della difesa e ha aperto i restanti capitoli di adesione. Secondo Zelensky la Russia non è pronta a trattative serie.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/the-us-is-considering-the-sale-of-military-aircraft-to-libya-worth-6-billion-AJFinDpC",
+          "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-von-der-leyen-zelenskyy-we-stand-by-your-side-a-further-3-billion-for-kyiv-AJfWproC",
           "datum": "2026-12-17"
+        },
+        {
+          "titel": "Europa und Golfstaaten drängen auf Iran-Diplomatie",
+          "satz": "Außenminister des Formats E4/R4 berieten in Berlin über Angriffe auf Schiffe in der Straße von Hormus.",
+          "text": "Deutschland, Großbritannien, Frankreich und Italien suchen zusammen mit der Türkei, Ägypten, Saudi-Arabien und Pakistan eine dauerhafte Einigung zwischen den USA und dem Iran. Ägypten warnte vor verheerenden Folgen eines neuen Krieges weit über die Region hinaus. Die nächste Runde ist im ersten Quartal 2027 in Ägypten geplant.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451444/",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Frankreichs Regierung bringt Haushalt 2027 durch",
+          "satz": "Premier Lecornu überstand dabei insgesamt 14 Misstrauensvoten, zuletzt vier an einem Abend.",
+          "text": "Die Regierung von Premierminister Sébastien Lecornu hat den Haushalt für 2027 durch das Parlament gebracht. Das gelang nur mit teuren Zugeständnissen an Marine Le Pens Rassemblement National, die stärkste Einzelfraktion im Parlament. Damit hat Frankreich einen beschlossenen Haushalt für das kommende Jahr.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451465",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Nur 1 Il-Sole-Meldung: Il Sole EN (Ausland) ohne weitere Meldung im 36-Stunden-Fenster, Rubrikseiten und Liveticker seit Tagen nicht aktualisiert. Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Abendlauf nicht getestet. Ersatz: ANSA; tagesschau, ORF und Deutschlandfunk nicht abrufbar bzw. ohne Meldung im Zeitfenster."
+      "hinweis": "Rubrikseiten (Il Sole EN/IT, Spiegel, NZZ, SZ, Economist, tagesschau, ANSA) verlangten eine Freigabe und wurden nicht geöffnet; Il-Sole-Artikel über Suchergebnisse. Ersatz: ORF."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "La Bce alza i tassi di 25 punti",
-          "satz": "Rialzo atteso dai mercati; dall'8 febbraio Pablo Hernández de Cos succede a Christine Lagarde.",
-          "text": "La Banca centrale europea ha alzato i tassi di 25 punti base, come previsto dai mercati. Per Christine Lagarde è stata una delle ultime conferenze stampa: dall'8 febbraio 2027 le succede Pablo Hernández de Cos. La Bank of England ha invece lasciato il tasso fermo al 4%, con un voto di 5 a 4.",
+          "titel": "Piazza Affari vola, Ftse Mib vicino a 50mila",
+          "satz": "Nella seduta delle tre scadenze il listino milanese chiude in rialzo dell'1,08% a 49.773 punti.",
+          "text": "Le Borse europee hanno avviato il rally di Natale dopo la settimana delle banche centrali. A Milano brillano Fincantieri e Leonardo, spinte da una commessa per due navi della Marina, mentre A2A cede il 4,7% per i timori sull'idroelettrico. Il Brent resta vicino a 90 dollari per le tensioni a Hormuz.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/asian-stock-markets-up-tech-rally-on-wall-street-oil-prices-rise-AJiQqfoC",
-          "datum": "2026-12-17"
-        },
-        {
-          "titel": "Stellantis frena la produzione in Italia",
-          "satz": "A Mirafiori scadono 330 contratti interinali, Melfi resta ferma fino al 10 febbraio.",
-          "text": "Nell'ultimo trimestre 2026 Stellantis riduce la produzione in Italia, frenando una ripresa che a fine settembre segnava +28%. A Mirafiori non vengono rinnovati 330 contratti in somministrazione e lo stabilimento di Melfi resta fermo fino al 10 febbraio. Secondo Anfia, a ottobre la produzione nazionale di auto è calata del 17,8% su base annua.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/stellantis-to-scale-back-production-in-italia-in-the-fourth-quarter-of-2026-AJvWsYpC",
+          "url": "https://en.ilsole24ore.com/art/stock-market-europe-sparks-christmas-rally-milan-up-11-per-cent-one-step-away-from-50000-points-AJB8lZqC",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Japans Notenbank hebt Leitzins auf 1,5 Prozent",
-          "satz": "Es ist die dritte Erhöhung 2026 und der höchste Stand seit 1995.",
-          "text": "Die Bank of Japan hat ihren Leitzins um 0,25 Punkte auf 1,50 Prozent angehoben, die dritte Erhöhung 2026 nach Juni und September. Als Gründe gelten hohe Ölpreise, KI-getriebene Nachfrage und der schwache Yen. Analysten erwarten weitere Schritte in Richtung 2 Prozent, möglicherweise schon im März.",
+          "titel": "Stellantis, debito e bond preoccupano il mercato",
+          "satz": "Un bond da 2,2 miliardi emesso a 99,5 scende a 62 centesimi, con rendimento vicino al 20%.",
+          "text": "Il titolo ha perso circa il 73% da inizio anno e il debito lordo era di 56 miliardi a fine settembre. Gli investitori temono una ricapitalizzazione, già smentita dal gruppo, ed Equita vede il rischio di un declassamento a 'junk'. Il 22 gennaio 2027 è convocato il tavolo automotive al ministero.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/stellantis-remains-under-pressure-as-debt-and-bonds-cause-concern-AJGL31pC",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Bundesbank erwartet anhaltenden Aufschwung",
+          "satz": "Die Notenbank rechnet 2026 mit 1,3 und 2027 mit 1,2 Prozent Wachstum, aber mit höherer Inflation.",
+          "text": "Laut der neuen Prognose tragen Staatsausgaben, Exporte und eine wieder anziehende Nachfrage im Inland die Erholung. Wegen teurer Energie soll die Inflation 2027 auf 3,2 Prozent steigen, das Wachstumspotenzial liegt nur bei 0,4 Prozent. Künstliche Intelligenz könnte ab Ende des Jahrzehnts die Produktivität stärken.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung/100278935.html",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Bankitalia hebt Inflationsprognose für Italien an",
+          "satz": "Das Wachstum bleibt bei 0,9 Prozent 2026 und 0,7 Prozent 2027, die Teuerung soll 3,4 Prozent erreichen.",
+          "text": "Wegen der Energiepreise erwartet die italienische Notenbank auch für 2027 eine höhere Inflation von 2,8 Prozent. Sie warnt vor hoher Unsicherheit durch einen Krieg im Nahen Osten und eine mögliche Marktkorrektur im KI-Sektor. Im Negativszenario würde Italiens Wirtschaft 2027 um 1,3 Prozent schrumpfen.",
           "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bank-of-japan-alza-i-tassi-all150-ai-massimi-dal-1995_71345022-8423-4d8f-a89b-a63730068299.html",
-          "datum": "2026-12-18"
-        },
-        {
-          "titel": "Nike delude, ricavi e titolo in calo",
-          "satz": "Fatturato trimestrale di 11,02 miliardi di dollari, sotto le attese; in Cina vendite a -32%.",
-          "text": "Nike ha chiuso il trimestre con ricavi per 11,02 miliardi di dollari, sotto gli 11,1 miliardi attesi, e un utile per azione di 37 centesimi. Le vendite in Cina sono crollate del 32% e quelle in Nord America dell'8%. Il titolo perde oltre il 5% e da inizio anno ha lasciato quasi metà del suo valore.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/nike-fails-to-boost-sales-and-its-share-price-falls-AJ4BdJqC",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/bankitalia-conferma-la-crescita-ma-cresce-linflazione-incertezza-elevata_24b90e06-6715-4793-8baa-48169785bf18.html",
           "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Il Sole über die englische Ausgabe; gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Abendlauf nicht getestet. Ersatz: ANSA; tagesschau, ORF und Handelsblatt nicht abrufbar bzw. ohne Meldung im Zeitfenster."
+      "hinweis": "Rubrikseiten (Il Sole EN/IT, NZZ, SZ, Economist, WSJ) verlangten eine Freigabe und wurden nicht geöffnet; Il-Sole-Artikel über Suchergebnisse. Ersatz: Handelsblatt, ANSA."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Über 6700 Ebola-Tote im Kongo",
-          "satz": "Die Epidemie ist nach sieben Monaten nicht eingedämmt, Impfstoffe gegen den Bundibugyo-Erreger fehlen noch.",
-          "text": "In der Demokratischen Republik Kongo sind über 6700 Menschen an Ebola gestorben, fast 13.400 erkrankten. Bewaffnete Gruppen im Osten erschweren Hilfe und Kontaktverfolgung, rund 60 Prozent der Todesfälle ereignen sich zu Hause. Ein Impfstoff gegen den aktuellen Bundibugyo-Erreger dürfte noch Monate auf sich warten lassen.",
+          "titel": "HPV-Impfung halbiert Gebärmutterhalskrebs-Fälle",
+          "satz": "Registerdaten zeigen bei den ersten geimpften Jahrgängen rund 52 Prozent weniger invasive Tumoren.",
+          "text": "Eine Auswertung deutscher Krebsregister durch ADT und AOK verglich Frauen der Jahrgänge 1992–1994 mit denen von 1987–1989. Die Rate sank von 52,8 auf 25,4 Fälle je 100.000 Frauen, obwohl damals weniger als die Hälfte geimpft war. 2025 waren rund 56 Prozent der 15-jährigen Mädchen vollständig geimpft.",
           "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+          "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Frühe Homo-sapiens-Gruppe scheiterte in Arabien",
+          "satz": "Sie lebte rund 14.000 Jahre im Süden Omans und verschwand, als die Region austrocknete.",
+          "text": "Eine Gruppe aus dem Niltal, erkennbar an ihrer Steinwerkzeug-Technik, erreichte vor etwa 100.000 Jahren Südarabien. Funde in der Region Dhofar belegen eine Besiedlung während einer Feuchtphase vor rund 109.000 bis 95.000 Jahren. Laut der Studie hing der Erfolg früher Auswanderungswellen von Klimafenstern und Wasser ab.",
+          "quelle": "science.ORF",
+          "url": "https://science.orf.at/stories/3238701/",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Uralter Stern fast ohne Eisen entdeckt",
+          "satz": "DESI 1917 könnte über 13 Milliarden Jahre alt sein und stammt womöglich aus einer frühen Supernova.",
+          "text": "Ein Team vom Astrophysikalischen Institut der Kanaren fand den rund 14.000 Lichtjahre entfernten Stern in Daten des DESI-Instruments. Eisen war nicht nachweisbar, Kohlenstoff und Stickstoff sind im Verhältnis dazu extrem angereichert. Als Ursprung gilt ein Vorgängerstern mit 22 bis 50 Sonnenmassen.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/kosmos/uralter-stern-mit-einzigartiger-chemischer-zusammensetzung-entdeckt/",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Bier und geteilte Betten locken Mücken an",
-          "satz": "In einer Festival-Studie zogen Biertrinker mehr Mücken an, Menschen mit Sonnencreme deutlich weniger.",
-          "text": "Forschende des Radboud UMC testeten auf einem Festival 465 Personen mit rund 1.700 Mücken in einem Käfig. Wer Bier getrunken oder das Bett geteilt hatte, lockte mehr Mücken an; der Blutalkohol spielte keine Rolle. Die Autoren vermuten veränderten Körpergeruch, warnen aber vor Überinterpretation.",
-          "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238611/",
-          "datum": "2026-12-16"
+          "titel": "Kunststoff direkt aus CO₂ der Luft",
+          "satz": "Ein japanisches Team erzeugt das Material bei Raumtemperatur, ohne Katalysator und organisches Lösungsmittel.",
+          "text": "Forschende des RIKEN binden CO₂ über Salzbrücken in Polymere aus Aminen und Guanidinen; mit normaler Luft entstand der Kunststoff binnen Stunden. Eine Variante versteift sich bei schnellem Aufprall stark. Feuchtebeständigkeit, Haltbarkeit und tatsächlicher Klimanutzen sind noch offen.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/technik/kunststoff-laesst-sich-bei-raumtemperatur-direkt-mit-co%E2%82%82-aus-der-luft-herstellen/",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Abendlauf nicht getestet. Ersatz: Spektrum, science.ORF; scinexx ohne öffenbaren Artikel im Zeitfenster, tagesschau nicht abrufbar."
+      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) nicht testbar (Freigabe verlangt). Ersatz: Spektrum, science.ORF, scinexx."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "Fritz!OS 8.55 schließt kritische Linux-Lücke",
-          "satz": "Die Lücke mit CVSS 9,8 steckt seit 2015 im Linux-Kernel und wurde bei Tests mit Claude gefunden.",
-          "text": "AVM verteilt Fritz!OS 8.55 zunächst für aktuelle Fritz!Boxen wie 7690, 7590 und 5690 Pro sowie mehrere Repeater. Das Update schließt die Lücke CVE-2026-98432 im TCP-Netzwerkcode des Linux-Kernels, über die Angreifer Schadcode einschleusen könnten. Nutzer sollen zeitnah aktualisieren; ältere Geräte erhalten Version 8.26.",
+          "titel": "EU verhängt 1,9-Milliarden-Strafe gegen TikTok",
+          "satz": "Grund ist das süchtig machende Design mit Endlos-Feed, Autoplay und stark personalisierten Inhalten.",
+          "text": "Es ist die bisher höchste Strafe nach dem Digital Services Act. TikTok soll den Endlos-Feed abschalten, Bildschirmpausen einführen und Minderjährige nachts aussperren; einen Plan muss es bis Ende Mai 2027 vorlegen. TikTok kündigte Berufung an.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/internet/fritz-box-fritz-os-8-55-schliesst-kritische-linux-luecke-auf-routern.100895/",
-          "datum": "2026-12-18"
-        },
-        {
-          "titel": "Epic wirft Apple zurückgehaltene Dokumente vor",
-          "satz": "Von 3.808 geprüften Dokumenten seien mindestens 390 offenzulegen, etwa interne App-Store-Finanzzahlen.",
-          "text": "Im Streit um App-Store-Gebühren wirft Epic Games Apple vor, Hunderte relevante Dokumente zurückgehalten zu haben. Eine vom Gericht angeordnete Stichprobe ergab laut Epic mindestens 390 offenlegungspflichtige Dokumente. Apple muss bis 22. Dezember antworten; es geht um die Provision auf Links zu externen Zahlungen.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+          "url": "https://www.computerbase.de/news/netzpolitik/eu-kommission-1-9-milliarden-euro-strafe-fuer-tiktoks-doomscrolling-algorithmus.100883/",
           "datum": "2026-12-17"
         },
         {
-          "titel": "Google-Suche ohne Konto nur drei Seiten",
-          "satz": "Ohne Anmeldung zeigt Google am Desktop nur noch rund 30 Treffer, auch in Deutschland.",
-          "text": "Nicht angemeldete Nutzer sehen bei der Google-Suche am Desktop nur noch die ersten drei Ergebnisseiten, danach folgt eine Aufforderung zur Anmeldung. Google spricht allgemein von Maßnahmen gegen Spam und Missbrauch. Betroffen sind vor allem SEO-Werkzeuge, die viele Ergebnisseiten auswerten.",
+          "titel": "HDCP-Schlüssel in 303 Monitormodellen gefunden",
+          "satz": "Ein Forscher entdeckte zwölf private Kopierschutz-Schlüssel in frei herunterladbarer Firmware von 31 Marken.",
+          "text": "Xusheng Li analysierte mit einem KI-Agenten 814 Firmware-Dateien; am häufigsten betroffen sind Samsung und LG. Mit den Schlüsseln nahm er nach eigenen Angaben 4K-Videos von Netflix auf. Werden die Schlüssel widerrufen, könnten betroffene Monitore geschützte Inhalte nicht mehr anzeigen.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/apps/login-pflicht-ohne-konto-zeigt-die-google-suche-nur-noch-3-ergebnisseiten.100896/",
-          "datum": "2026-12-18"
+          "url": "https://www.computerbase.de/news/monitore/netflix-entschluesselt-geheime-hdcp-schluessel-in-303-monitoren-entdeckt.100879/",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Öffentliche Betas von iOS 27.4 verfügbar",
+          "satz": "Apple verteilt die Testversionen auch für iPadOS, macOS, tvOS und watchOS, zwei Tage nach den Entwicklerbetas.",
+          "text": "Teilnehmen kann, wer sich auf Apples Beta-Website registriert; installiert wird über die Softwareaktualisierung. iOS 27.4 bringt wenige Neuerungen, etwa eine Bildsuche in Safari per Foto-Upload. Zudem lassen sich Tempo und Ausdruck einiger englischer Siri-Stimmen anpassen.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "iPhone 18e soll größer werden",
+          "satz": "Attrappen deuten auf ein 6,3-Zoll-Display und Dynamic Island statt Notch hin.",
+          "text": "Die Angaben stammen von Vadim Yuryev (Max Tech) und beruhen auf Dummy-Modellen. Das iPhone 17e hat ein 6,1-Zoll-Display; ob das 18e 120 Hz erhält, ist offen. Erwartet werden der A20-Chip und ein Marktstart im Frühjahr 2027.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
+          "datum": "2026-12-17"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (heise, CHIP) im Abendlauf nicht getestet. Weitere MacRumors-Artikel nicht abrufbar. Ersatz: ComputerBase."
+      "hinweis": "heise und CHIP nicht testbar (Freigabe verlangt). Ersatz: ComputerBase."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Britisches Parlament will Anthropic-Bericht sehen",
-          "satz": "Ausschusschef Liam Byrne verlangt Einsicht in den ungeschwärzten METR-Bericht, Antwort bis 22. Dezember.",
-          "text": "Der Ausschussvorsitzende Liam Byrne fordert von Anthropic Zugang zum ungeschwärzten METR-Bericht über einen geschützten Leseraum. METR hatte im November ein fast verdoppeltes Entwicklungstempo bei Anthropic festgestellt, Anthropic schwärzte aber zentrale Belege. Das Unternehmen lehnte bisher ab, weil die Inhalte andere KI-Entwickler beschleunigen könnten.",
+          "titel": "Anthropic und Arm erweitern Standard für KI-Geräte",
+          "satz": "Mit dem Model Hardware Standard sollen KI-Agenten Sensoren und Roboter sicher steuern, bald auch quelloffen.",
+          "text": "Anthropic hat ein Jahr lang mit dem Chipdesigner Arm und dem Forschungscampus HHMI Janelia am Model Hardware Standard gearbeitet. Die Spezifikation ist eine Forschungsvorschau und reicht vom einzelnen Temperatursensor bis zu großen Geräteflotten. Infineon, NXP, Universal Robots, AWS und Oracle setzen sie ein oder prüfen sie.",
+          "quelle": "Anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "datum": "2026-12-16"
+        },
+        {
+          "titel": "Google startet günstiges Modell Gemini Helium",
+          "satz": "Laut einem Index erreicht es das Niveau von Claude Opus 5.5, kostet aber nur rund ein Drittel.",
+          "text": "Google hat Gemini Helium weltweit eingeführt, ein schnelles Modell für Routinearbeit, Programmierung und Agenten-Aufgaben. Es wird Standardmodell des neuen Gemini-Agenten und verarbeitet bis zu einer Million Token Kontext. Auf der höchsten Denkstufe erfindet es allerdings häufiger Fakten als der Vorgänger Hydrogen.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/",
+          "url": "https://the-decoder.de/google-startet-neues-ki-modell-gemini-helium-als-schnelles-arbeits-und-agentenmodell/",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Anthropic: KI-Nutzung wird breiter",
-          "satz": "In 10,5 Prozent der Berufe kommt inzwischen mindestens ein Viertel der Aufgaben in Claude-Gesprächen vor.",
-          "text": "Anthropic veröffentlicht die Daten seines Economic Index künftig monatlich, diesmal mit Daten bis Oktober 2026. Der Anteil der Berufe, in denen mindestens 25 Prozent der Aufgaben vorkommen, stieg seit April 2024 von 4,6 auf 10,5 Prozent. Unterschiede zwischen Ländern erklärt zu 85 Prozent das Einkommen.",
+          "titel": "Anthropic stoppt Rekrutierungsnetz für Russlands Krieg",
+          "satz": "Eine Moskauer Tarnfirma nutzte Claude für Verwaltung und Software, um Arbeitssuchende aus armen Ländern anzuwerben.",
+          "text": "Anthropic, OpenAI und Meta haben ein Netzwerk gestört, das Arbeitssuchende etwa aus Simbabwe und Ecuador mit angeblichen Zivil-Jobs anlockte, um sie als Frontsoldaten einzusetzen. Rund 190 Menschen gerieten in die Abläufe, mindestens 15 kamen in Russland an. Anthropic sperrte die Konten und führte eine Richtlinie gegen betrügerische Anwerbung ein.",
           "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
           "datum": "2026-12-15"
         },
         {
-          "titel": "GPT-6.3 hilft bei Angriff auf Verschlüsselung",
-          "satz": "Der Ansatz gegen Elliptische-Kurven-Kryptografie ist laut Autor für reale Angriffe noch zu langsam.",
-          "text": "Der Tsinghua-Mathematiker Kaiyi Zhang entwickelte mit OpenAIs GPT-6.3 Astra einen theoretischen Angriffsweg auf Elliptische-Kurven-Kryptografie, die etwa Bitcoin und Webverkehr schützt. Bei 256-Bit-Kurven schlägt er bestehende Verfahren noch nicht. Zhang und OpenAI raten dennoch zum zügigen Umstieg auf Post-Quanten-Verschlüsselung.",
+          "titel": "Google zeigt KI-Modell für Cyberabwehr",
+          "satz": "Laut Google fand Gemini Titanium in 48 Stunden über 100 bisher unbekannte Sicherheitslücken.",
+          "text": "Google Deepmind hat mit Gemini Titanium ein Modell vorgestellt, das auf Cyberverteidigung spezialisiert ist. Weil es auch für Angriffe taugen könnte, erhalten vorerst nur geprüfte Organisationen Zugang. Im Chromium-Code fand es nach Googles Angaben fünfmal so viele bestätigte Fehler wie Konkurrenzmodelle.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/mathematiker-entwickelt-mit-gpt-6-3-astra-theoretischen-angriff-auf-die-verschluesselung-hinter-bitcoin-und-webverkehr/",
-          "datum": "2026-12-17"
+          "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden",
+          "datum": "2026-12-16"
         }
       ],
-      "hinweis": "heise (gesperrt) im Abendlauf nicht getestet. Ersatz: The Decoder."
+      "hinweis": "heise nicht testbar (Freigabe verlangt); Anthropic-Artikel über Suchergebnisse. Ersatz: The Decoder."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "481 Millionen Euro für Südtirols Gemeinden",
-          "satz": "Die Landesregierung genehmigte den mit dem Rat der Gemeinden abgestimmten Entwurf für 2027.",
-          "text": "Die Landesregierung hat den Entwurf der Gemeindefinanzierung 2027 genehmigt, insgesamt 480,88 Millionen Euro. Die laufenden Zuweisungen steigen gegenüber 2026, zusätzliche Investitionsmittel sollen im Jahresverlauf folgen. Zweckgebunden sind unter anderem Mittel für Schulausspeisung, Kindergärten und Sportanlagen.",
+          "titel": "Landtag beschließt Rekordhaushalt von 9,24 Milliarden",
+          "satz": "Am meisten Geld bekommt die Gesundheit mit 2,12 Milliarden, der Sozialbereich erstmals rund eine Milliarde.",
+          "text": "Der Südtiroler Landtag hat am Freitag den Landeshaushalt 2027 genehmigt. Vorgesehen sind unter anderem ein niedrigerer regionaler Irpef-Zuschlag, ein höheres Landeskindergeld und eine weitere Senkung der Irap. Finanziert werden auch Bahnprojekte wie die Elektrifizierung der Vinschgerbahn.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/politik/gemeinden-ja-zum-entwurf-der-finanzierungsvereinbarung",
+          "url": "https://www.suedtirolnews.it/politik/suedtiroler-landtag-genehmigt-landeshaushalt-2027",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Kindergarten kostet weiterhin höchstens 81 Euro",
-          "satz": "Das Nachmittagsangebot ab 14.30 Uhr kostet drei bis fünf Euro und wird auf 119 Standorte ausgebaut.",
-          "text": "Die Landesregierung hat die Höchstbeträge für die Landeskindergärten im Bildungsjahr 2027/28 festgelegt: Für die reguläre Zeit bleibt es bei 81 Euro im Monat. Das Angebot ab 14.30 Uhr kostet pauschal drei bis fünf Euro pro Nachmittag und wird von 61 auf 119 Standorte ausgebaut. Die Online-Einschreibung läuft vom 8. bis 16. Jänner.",
-          "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/politik/der-besuch-im-kindergarten-darf-maximal-nur-so-viel-kosten",
+          "titel": "Bozen und Trient wollen gegen Wasserkraft-Regel klagen",
+          "satz": "Zusammen mit sechs Regionen wollen sie den Verfassungsgerichtshof gegen einen Passus im Staatshaushalt anrufen.",
+          "text": "Die Provinzen Bozen und Trient sowie sechs Regionen, darunter die Lombardei und Venetien, wollen eine Änderung zur Wasserkraft im Haushaltsgesetz anfechten. Das kündigte der lombardische Präsident Attilio Fontana an. Die Neuregelung nehme den Regionen eine Zuständigkeit und bedeute eine Rückkehr zum Zentralismus.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/regioni-nord-ricorso-a-consulta-contro-articolo-su-idroelettrico-in-manovra_3d06b467-e5d1-4bbd-b86f-99709800cf2c.html",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Gesundheit: Südtirol und Venetien kooperieren",
-          "satz": "Bestimmte Facharztleistungen im Nachbargebiet sind künftig ohne vorherige Genehmigung möglich.",
-          "text": "Die Landesregierung hat eine Vereinbarung mit Venetien für 2027 bis 2029 genehmigt. Ergänzende ambulante Facharztleistungen im jeweils anderen Gebiet sind ohne vorherige Genehmigung möglich, wenn die Untersuchung dort bereits begonnen hat. Geplant sind auch gegenseitige Hilfe mit Rettungshubschraubern und ein gemeinsamer Materialeinkauf.",
-          "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/politik/gesundheitsversorgung-suedtirol-und-venetien-ruecken-naeher-zusammen",
+          "titel": "Kompatscher: Im Transitstreit fehlt beiden Seiten Mut",
+          "satz": "Ein EuGH-Urteil zu Tirols Lkw-Fahrverboten wird laut dem Landeshauptmann nichts lösen.",
+          "text": "Im Streit zwischen Italien und Österreich über Tirols Lkw-Beschränkungen erwartet Landeshauptmann Arno Kompatscher, dass der EuGH Italien weitgehend recht gibt. Das wäre für ihn ein Pyrrhussieg, weil Tirol seine Maßnahmen dann nur anpassen würde. Er schlägt einheitliche Regeln für den Korridor München–Verona vor.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/trentino/notizie/2026/12/18/brennero-kompatscher-nella-vertenza-manca-coraggio-da-entrambe-le-parti_cbcec401-3009-47b7-810d-41bbbf24a19e.html",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Kleine Skigebiete erhalten mehr Förderung",
-          "satz": "Für Skigebiete der Kategorie B steigt der Fördersatz von 60 auf 80 Prozent.",
-          "text": "Die Landesregierung hat neue Kriterien für Zuschüsse an Skigebiete beschlossen. Für Gebiete der Kategorie B steigt der Fördersatz von 60 auf 80 Prozent, die förderfähigen Ausgaben sinken von 500.000 auf 300.000 Euro. Kleinstgebiete erhalten bis zu 15.000 Euro für die Betriebskosten einer Liftanlage.",
-          "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/skigebiete-neue-kriterien-fuer-die-landeszuschuesse",
+          "titel": "Land verschärft Kontrollen bei konventionierten Wohnungen",
+          "satz": "Wer zu viel Miete zahlt, bekommt sie zurück, ab drei Prozent Überschreitung drohen Strafverfahren.",
+          "text": "Die Landesregierung hat die Durchführungsverordnung für konventionierte Wohnungen genehmigt, die Ansässigen vorbehalten sind. Die Wohnbauaufsicht prüft künftig stichprobenartig und nach Meldungen, ob die Mieten den Landeshöchstwert einhalten. Meldungen laufen über ein Formular der Agentur oder über myCIVIS.",
+          "quelle": "Alto Adige",
+          "url": "https://www.altoadige.it/cronaca/alto-adige-stretta-sugli-alloggi-convenzionati-controlli-sugli-affitti-e-rimborsi-agli-inquilini-laof4649",
           "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Rai Südtirol und stol.it im Abendlauf nicht getestet. salto.bz ohne Meldung im 24-Stunden-Fenster; daher 4 Meldungen aus Südtirol News (UnserTirol24, Alto Adige, ANSA Trentino: Artikel nicht abrufbar)."
+      "hinweis": "salto.bz, Rai Südtirol und stol.it nicht abrufbar (Freigabe verlangt). Ersatz: Südtirol News, ANSA, Alto Adige."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Macuga gewinnt Chaos-Super-G, Hütter Zweite",
-          "satz": "Goggia wurde Dritte; nach 31 Läuferinnen wurde wegen Schnee, Wind und Nebel abgebrochen.",
-          "text": "Lauren Macuga (USA) gewann den Super-G der Damen in St. Moritz vor Cornelia Hütter (+0,35 s) und Sofia Goggia (+0,64 s). Wegen Schneefall, Wind und Nebel wurde das Rennen nach rund zweieinhalb Stunden und 31 Läuferinnen abgebrochen. Am Samstag folgt ein weiterer Super-G, am Sonntag ein Riesentorlauf.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166413/",
+          "titel": "Bayern beendet Krise mit 2:0 gegen Bremen",
+          "satz": "Luis Díaz und Upamecano trafen, Bayern bleibt in Schlagdistanz zu Tabellenführer Dortmund.",
+          "text": "Der FC Bayern hat am Freitagabend Werder Bremen 2:0 (1:0) besiegt und eine Serie von zwei Liga-Niederlagen beendet. Luis Díaz traf in der 13. Minute, Dayot Upamecano köpfte nach einer Ecke zum 2:0 (66.). Bei Bayern fiel Aleksandar Pavlovic verletzt aus.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/souveraen-gegen-bremen-bayern-sorgen-fuer-weihnachtsruhe",
           "datum": "2026-12-18"
         },
         {
-          "titel": "Herren-Super-G in Gröden abgesagt",
-          "satz": "Wegen zu warmer Temperaturen strichen Jury und Veranstalter das Rennen aus Sicherheitsgründen.",
-          "text": "Der für Freitagmittag geplante Super-G der Herren in Gröden fällt wegen warmer Temperaturen aus; Jury und Organisatoren nannten die Sicherheit der Athleten. Am Donnerstag hatte Dominik Paris die verkürzte Abfahrt vor Marco Odermatt gewonnen. Am Samstag steht eine weitere Abfahrt an, doch auch dann drohen Plusgrade.",
+          "titel": "Fanprotest gegen Anstoßzeiten in der Allianz Arena",
+          "satz": "Bayern- und Werder-Fans forderten mit Banner und Tausenden Zetteln fangerechte Anstoßzeiten.",
+          "text": "Vor dem Spiel gegen Bremen zeigte die Südkurve ein Banner für fangerechte Anstoßzeiten, auch die Werder-Fans beteiligten sich. Bayern hatte diese Saison noch kein Heimspiel am Samstag um 15.30 Uhr, gegen Bremen war es das dritte Freitagsspiel in Folge.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/wintersport/ski-alpin/2026/12/zu-warm-maenner-super-g-in-groeden-abgesagt",
-          "datum": "2026-12-18"
-        },
-        {
-          "titel": "Bayern ohne Pavlovic und Kimmich gegen Bremen",
-          "satz": "Laut Medien fehlt Pavlovic im Kader, Kapitän Kimmich ist rotgesperrt.",
-          "text": "Laut Bild und Sky steht Aleksandar Pavlovic nicht im Kader für das letzte Bundesligaspiel des Jahres gegen Werder Bremen am Freitagabend. Kapitän Joshua Kimmich fehlt wegen einer Rotsperre, im defensiven Mittelfeld wird es eng. Zudem fallen unter anderem Neuer, Musiala und Kane aus.",
-          "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/medien-auch-bayern-profi-pavlovic-faellt-aus",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-fans-gegen-werder-bremen-mit-grosser-protestaktion",
           "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Ersatz: ORF Sport; Sportschau und tennisnet ohne öffenbare Meldung im 24-Stunden-Fenster. Ergebnis Bayern–Bremen lag beim Lauf noch nicht vor."
+      "hinweis": "Sport1 nur über Suchergebnisse erreichbar; Sportschau und ORF Sport nicht abrufbar (Freigabe verlangt), tennisnet ohne Meldung im 24-Stunden-Fenster. Ski und Tennis ohne neue Meldung."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Haushalt 2027: Irpef-Rabatt für junge Neueingestellte",
-          "satz": "Bei unbefristet eingestellten Unter-30-Jährigen soll die Irpef nur auf 70 Prozent des Einkommens anfallen.",
-          "text": "Ein umformulierter Änderungsantrag zum Haushaltsgesetz 2027 (Ddl bilancio) sieht für unbefristete Neueinstellungen von Unter-30-Jährigen in 2026 und 2027 eine Irpef-Befreiung auf 30 Prozent des Einkommens vor. Die zuvor geplante Ersatzsteuer von 1 Prozent entfällt. Die Einkommensgrenze liegt bei 40.000 Euro; geltendes Recht ist das noch nicht.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/radiocor/nRC_17.12.2026_19.56_783",
+          "titel": "Gesetzlicher Zinssatz steigt 2027 auf 3,4 Prozent",
+          "satz": "Grundlage ist das MEF-Dekret vom 14.12.2026 (GU n. 291); 2026 galten noch 1,6 Prozent.",
+          "text": "Der saggio degli interessi legali steigt ab 1. Jänner 2027 von 1,6 auf 3,4 Prozent (art. 1284 c.c.). Beim ravvedimento operoso werden die Zinsen tagesgenau berechnet: bis 31.12.2026 mit 1,6, danach mit 3,4 Prozent. Davon hängen auch die Koeffizienten für usufrutto und Renten bei Register- und Erbschaftssteuer ab.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/rassegna-stampa/26105-tasso-dinteresse-legale-passa-al-34-dal-1-gennaio-2027.html",
           "datum": "2026-12-17"
+        },
+        {
+          "titel": "Entwürfe für 730, Redditi, CU und 770 online",
+          "satz": "Die Agenzia delle Entrate hat die modelli in bozza für die Erklärungen 2027 veröffentlicht, noch nicht endgültig.",
+          "text": "Die Entwürfe berücksichtigen die Senkung des zweiten Irpef-Satzes von 35 auf 33 Prozent und die 5-Prozent-Ersatzsteuer auf Lohnerhöhungen. Der Höchstbetrag für abzugsfähige Zusatzrenten steigt auf 5.300 Euro. Im Modell 770 kommt die Zeile SX51 hinzu.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4961-dichiarazioni-2027-online-le-bozze-di-730-redditi-cu-e-770.html",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Ires-Akonto 2026: Prognosemethode bleibt zulässig",
+          "satz": "Die risposta n. 242 vom 9.12.2026 betrifft die Neuregelung der Ratenbesteuerung von plusvalenze (L. 199/2025).",
+          "text": "Das Haushaltsgesetz 2026 schränkt die Verteilung von plusvalenze auf mehrere Jahre ein (art. 86, c. 4 TUIR) und verlangt für das acconto 2026 eine Neuberechnung der Steuer 2025. Laut Agenzia gilt das nur für die historische Methode, der metodo previsionale bleibt zulässig. Das Risiko einer Fehlschätzung trägt die Gesellschaft.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4918-acconti-ires-2026-sulle-plusvalenze-si-al-metodo-previsionale.html",
+          "datum": "2026-12-17"
+        },
+        {
+          "titel": "Betriebskäufer haftet für offenes Steuerberater-Honorar",
+          "satz": "Laut Cassazione (ordinanza n. 31295/2026) tritt der Erwerber in laufende Beratungsmandate des Verkäufers ein.",
+          "text": "Bei einer cessione d'azienda haftet der Käufer für Honorare aus einem fortlaufenden Mandat des Vorbesitzers (art. 2558, 2560 c.c.). Die Verjährung beginnt bei einem einheitlichen Dauermandat erst mit dessen Ende. Im entschiedenen Fall muss der Erwerber einer Bäckerei rund 16.660 Euro zahlen.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4962-compenso-del-commercialista-nella-cessione-dazienda.html",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Fehler), Il Sole IT im Abendlauf nicht getestet, IPSOA Login-Pflicht, Eutekne Bezahlschranke. Ersatz: Il Sole EN (Radiocor); 0 von 1 amtlich."
+      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Freigabe verlangt bzw. Fehler), Il Sole nicht testbar, IPSOA Login, Eutekne Bezahlschranke. Daher alle 4 von FiscoeTasse; 0 von 4 amtlich (Inhalte beruhen auf amtlichen Akten)."
     }
   }
 }

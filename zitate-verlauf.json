@@ -1,207 +1,212 @@
 [
- {
-  "datum": "2026-11-06",
-  "person": "Marie Curie",
-  "text": "Wir dürfen nicht hoffen, eine bessere Welt zu erbauen, ehe nicht die Individuen besser werden."
- },
- {
-  "datum": "2026-11-07",
-  "person": "Lucius Annaeus Seneca",
-  "text": "Nicht weil es schwer ist, wagen wir es nicht, sondern weil wir es nicht wagen, ist es schwer."
- },
- {
-  "datum": "2026-11-08",
-  "person": "John Milton",
-  "text": "Gebt mir die Freiheit, zu wissen, mich zu äußern und frei nach meinem Gewissen zu argumentieren – über alle anderen Freiheiten."
- },
- {
-  "datum": "2026-11-09",
-  "person": "Carl Sagan",
-  "text": "Der Kosmos ist alles, was ist, was je war und was je sein wird."
- },
- {
-  "datum": "2026-11-10",
-  "person": "Friedrich Schiller",
-  "text": "Der Mensch spielt nur, wo er in voller Bedeutung des Wortes Mensch ist, und er ist nur da ganz Mensch, wo er spielt."
- },
- {
-  "datum": "2026-11-11",
-  "person": "Maria Montessori",
-  "text": "Wenn Hilfe und Rettung kommen sollen, können sie nur von den Kindern kommen, denn die Kinder sind die Erbauer der Menschen."
- },
- {
-  "datum": "2026-11-12",
-  "person": "Elizabeth Cady Stanton",
-  "text": "Gesetze zu erlassen, die der Mensch nicht befolgen kann und nicht befolgen will, bringt alles Recht in Verruf."
- },
- {
-  "datum": "2026-11-13",
-  "person": "Robert Louis Stevenson",
-  "text": "Hoffnungsvoll zu reisen ist besser als anzukommen, und der wahre Erfolg liegt in der Arbeit."
- },
- {
-  "datum": "2026-11-14",
-  "person": "Astrid Lindgren",
-  "text": "Über den Frieden sprechen heißt ja über etwas sprechen, das es nicht gibt."
- },
- {
-  "datum": "2026-11-15",
-  "person": "Rachel Carson",
-  "text": "Je klarer wir unsere Aufmerksamkeit auf die Wunder und Wirklichkeiten des uns umgebenden Universums richten, desto weniger Geschmack finden wir an der Zerstörung der Menschheit."
- },
- {
-  "datum": "2026-11-16",
-  "person": "Hannah Arendt",
-  "text": "Das höchste, was man erreichen kann, ist zu wissen und auszuhalten, dass es so und nicht anders gewesen ist."
- },
- {
-  "datum": "2026-11-17",
-  "person": "Rita Levi-Montalcini",
-  "text": "Den Menschen ruinieren eher Unterwürfigkeit, Konformismus und Gefälligkeit als Aggressivität."
- },
- {
-  "datum": "2026-11-18",
-  "person": "Marcel Proust",
-  "text": "Das Glück ist heilsam für den Körper, doch erst der Kummer entwickelt die Kräfte des Geistes."
- },
- {
-  "datum": "2026-11-19",
-  "person": "Indira Gandhi",
-  "text": "Man muss lernen, inmitten der Geschäftigkeit still zu sein und in der Ruhe voller Leben."
- },
- {
-  "datum": "2026-11-20",
-  "person": "Edwin Hubble",
-  "text": "Ausgestattet mit seinen fünf Sinnen erkundet der Mensch das Universum um sich herum und nennt das Abenteuer Wissenschaft."
- },
- {
-  "datum": "2026-11-21",
-  "person": "Voltaire (François-Marie Arouet)",
-  "text": "Besser man riskiert, einen Schuldigen zu retten, als einen Unschuldigen zu verurteilen."
- },
- {
-  "datum": "2026-11-22",
-  "person": "John Fitzgerald Kennedy",
-  "text": "Miteinander werden wir unsere Erde retten oder miteinander in den Flammen ihres Brandes umkommen."
- },
- {
-  "datum": "2026-11-23",
-  "person": "Roald Dahl",
-  "text": "Es spielt keine Rolle, wer du bist oder wie du aussiehst, solange dich jemand liebt."
- },
- {
-  "datum": "2026-11-24",
-  "person": "Baruch de Spinoza",
-  "text": "Ich habe mich sorgfältig bemüht, die menschlichen Handlungen nicht zu verlachen, nicht zu beklagen und nicht zu verabscheuen, sondern zu verstehen."
- },
- {
-  "datum": "2026-11-25",
-  "person": "Andrew Carnegie",
-  "text": "Wer so reich stirbt, stirbt in Schande."
- },
- {
-  "datum": "2026-11-26",
-  "person": "Eugène Ionesco",
-  "text": "Das Universum erscheint mir unendlich seltsam und fremd."
- },
- {
-  "datum": "2026-11-27",
-  "person": "Mary Wollstonecraft",
-  "text": "Was der Welt fehlt, ist Gerechtigkeit, nicht Wohltätigkeit."
- },
- {
-  "datum": "2026-11-28",
-  "person": "Stefan Zweig",
-  "text": "Am Tage, da ich meinen Pass verlor, entdeckte ich mit achtundfünfzig Jahren, dass man mit seiner Heimat mehr verliert als einen Fleck umgrenzter Erde."
- },
- {
-  "datum": "2026-11-29",
-  "person": "Louisa May Alcott",
-  "text": "Es dauert lange, bis Menschen den Unterschied zwischen Talent und Genie lernen, besonders ehrgeizige junge Männer und Frauen."
- },
- {
-  "datum": "2026-11-30",
-  "person": "Jonathan Swift",
-  "text": "Genau genommen, leben sehr wenige Menschen in der Gegenwart. Die meisten bereiten sich vor, demnächst zu leben."
- },
- {
-  "datum": "2026-12-01",
-  "person": "Godfrey Harold Hardy",
-  "text": "Schönheit ist der erste Prüfstein: Für hässliche Mathematik gibt es auf der Welt keinen dauerhaften Platz."
- },
- {
-  "datum": "2026-12-02",
-  "person": "Marie von Ebner-Eschenbach",
-  "text": "Das Recht des Stärkeren ist das stärkste Unrecht."
- },
- {
-  "datum": "2026-12-03",
-  "person": "Joseph Conrad",
-  "text": "Ich habe die See zu lange gekannt, um an ihren Respekt für Anständigkeit zu glauben."
- },
- {
-  "datum": "2026-12-04",
-  "person": "Rainer Maria Rilke",
-  "text": "Leben Sie jetzt die Fragen. Vielleicht leben Sie dann allmählich, ohne es zu merken, eines fernen Tages in die Antwort hinein."
- },
- {
-  "datum": "2026-12-05",
-  "person": "Nelson Mandela",
-  "text": "Niemand kommt auf die Welt und hasst einen anderen Menschen wegen seiner Hautfarbe, seiner Herkunft oder seiner Religion."
- },
- {
-  "datum": "2026-12-06",
-  "person": "Simone Weil",
-  "text": "Die alltäglichste Wahrheit ist, wenn sie die ganze Seele durchflutet, wie eine Offenbarung."
- },
- {
-  "datum": "2026-12-07",
-  "person": "Marcus Tullius Cicero",
-  "text": "Die Geschichte ist die Lehrmeisterin des Lebens."
- },
- {
-  "datum": "2026-12-08",
-  "person": "James Thurber",
-  "text": "Es gibt keine Sicherheit in der Masse – und auch sonst nirgendwo."
- },
- {
-  "datum": "2026-12-09",
-  "person": "Grace Hopper",
-  "text": "Die gefährlichste Redewendung, die ein EDV-Leiter benutzen kann, lautet: „Das haben wir schon immer so gemacht.“"
- },
- {
-  "datum": "2026-12-10",
-  "person": "Eleanor Roosevelt",
-  "text": "Wo beginnen die universellen Menschenrechte letztlich? An kleinen Orten, nahe dem eigenen Zuhause – so nah und so klein, dass man sie auf keiner Weltkarte findet."
- },
- {
-  "datum": "2026-12-11",
-  "person": "Alexander Solschenizyn",
-  "text": "Ein Wort der Wahrheit wiegt die ganze Welt auf."
- },
- {
-  "datum": "2026-12-14",
-  "person": "Andrei Sacharow",
-  "text": "Jetzt und für immer will ich an meinem Glauben an die verborgene Kraft des menschlichen Geistes festhalten."
- },
- {
-  "datum": "2026-12-15",
-  "person": "Oscar Niemeyer",
-  "text": "Die Menschheit braucht Träume, um das Elend zu ertragen, und sei es nur für einen Augenblick."
- },
- {
-  "datum": "2026-12-16",
-  "person": "Jane Austen",
-  "text": "Wer – ob Herr oder Dame – keine Freude an einem guten Roman hat, muss unerträglich dumm sein."
- },
- {
-  "datum": "2026-12-17",
-  "person": "Wilbur Wright",
-  "text": "Man kann ohne Motoren fliegen, aber nicht ohne Wissen und Können."
- },
- {
-  "datum": "2026-12-18",
-  "person": "Willy Brandt",
-  "text": "Wir wollen mehr Demokratie wagen."
- }
+  {
+    "datum": "2026-11-06",
+    "person": "Marie Curie",
+    "text": "Wir dürfen nicht hoffen, eine bessere Welt zu erbauen, ehe nicht die Individuen besser werden."
+  },
+  {
+    "datum": "2026-11-07",
+    "person": "Lucius Annaeus Seneca",
+    "text": "Nicht weil es schwer ist, wagen wir es nicht, sondern weil wir es nicht wagen, ist es schwer."
+  },
+  {
+    "datum": "2026-11-08",
+    "person": "John Milton",
+    "text": "Gebt mir die Freiheit, zu wissen, mich zu äußern und frei nach meinem Gewissen zu argumentieren – über alle anderen Freiheiten."
+  },
+  {
+    "datum": "2026-11-09",
+    "person": "Carl Sagan",
+    "text": "Der Kosmos ist alles, was ist, was je war und was je sein wird."
+  },
+  {
+    "datum": "2026-11-10",
+    "person": "Friedrich Schiller",
+    "text": "Der Mensch spielt nur, wo er in voller Bedeutung des Wortes Mensch ist, und er ist nur da ganz Mensch, wo er spielt."
+  },
+  {
+    "datum": "2026-11-11",
+    "person": "Maria Montessori",
+    "text": "Wenn Hilfe und Rettung kommen sollen, können sie nur von den Kindern kommen, denn die Kinder sind die Erbauer der Menschen."
+  },
+  {
+    "datum": "2026-11-12",
+    "person": "Elizabeth Cady Stanton",
+    "text": "Gesetze zu erlassen, die der Mensch nicht befolgen kann und nicht befolgen will, bringt alles Recht in Verruf."
+  },
+  {
+    "datum": "2026-11-13",
+    "person": "Robert Louis Stevenson",
+    "text": "Hoffnungsvoll zu reisen ist besser als anzukommen, und der wahre Erfolg liegt in der Arbeit."
+  },
+  {
+    "datum": "2026-11-14",
+    "person": "Astrid Lindgren",
+    "text": "Über den Frieden sprechen heißt ja über etwas sprechen, das es nicht gibt."
+  },
+  {
+    "datum": "2026-11-15",
+    "person": "Rachel Carson",
+    "text": "Je klarer wir unsere Aufmerksamkeit auf die Wunder und Wirklichkeiten des uns umgebenden Universums richten, desto weniger Geschmack finden wir an der Zerstörung der Menschheit."
+  },
+  {
+    "datum": "2026-11-16",
+    "person": "Hannah Arendt",
+    "text": "Das höchste, was man erreichen kann, ist zu wissen und auszuhalten, dass es so und nicht anders gewesen ist."
+  },
+  {
+    "datum": "2026-11-17",
+    "person": "Rita Levi-Montalcini",
+    "text": "Den Menschen ruinieren eher Unterwürfigkeit, Konformismus und Gefälligkeit als Aggressivität."
+  },
+  {
+    "datum": "2026-11-18",
+    "person": "Marcel Proust",
+    "text": "Das Glück ist heilsam für den Körper, doch erst der Kummer entwickelt die Kräfte des Geistes."
+  },
+  {
+    "datum": "2026-11-19",
+    "person": "Indira Gandhi",
+    "text": "Man muss lernen, inmitten der Geschäftigkeit still zu sein und in der Ruhe voller Leben."
+  },
+  {
+    "datum": "2026-11-20",
+    "person": "Edwin Hubble",
+    "text": "Ausgestattet mit seinen fünf Sinnen erkundet der Mensch das Universum um sich herum und nennt das Abenteuer Wissenschaft."
+  },
+  {
+    "datum": "2026-11-21",
+    "person": "Voltaire (François-Marie Arouet)",
+    "text": "Besser man riskiert, einen Schuldigen zu retten, als einen Unschuldigen zu verurteilen."
+  },
+  {
+    "datum": "2026-11-22",
+    "person": "John Fitzgerald Kennedy",
+    "text": "Miteinander werden wir unsere Erde retten oder miteinander in den Flammen ihres Brandes umkommen."
+  },
+  {
+    "datum": "2026-11-23",
+    "person": "Roald Dahl",
+    "text": "Es spielt keine Rolle, wer du bist oder wie du aussiehst, solange dich jemand liebt."
+  },
+  {
+    "datum": "2026-11-24",
+    "person": "Baruch de Spinoza",
+    "text": "Ich habe mich sorgfältig bemüht, die menschlichen Handlungen nicht zu verlachen, nicht zu beklagen und nicht zu verabscheuen, sondern zu verstehen."
+  },
+  {
+    "datum": "2026-11-25",
+    "person": "Andrew Carnegie",
+    "text": "Wer so reich stirbt, stirbt in Schande."
+  },
+  {
+    "datum": "2026-11-26",
+    "person": "Eugène Ionesco",
+    "text": "Das Universum erscheint mir unendlich seltsam und fremd."
+  },
+  {
+    "datum": "2026-11-27",
+    "person": "Mary Wollstonecraft",
+    "text": "Was der Welt fehlt, ist Gerechtigkeit, nicht Wohltätigkeit."
+  },
+  {
+    "datum": "2026-11-28",
+    "person": "Stefan Zweig",
+    "text": "Am Tage, da ich meinen Pass verlor, entdeckte ich mit achtundfünfzig Jahren, dass man mit seiner Heimat mehr verliert als einen Fleck umgrenzter Erde."
+  },
+  {
+    "datum": "2026-11-29",
+    "person": "Louisa May Alcott",
+    "text": "Es dauert lange, bis Menschen den Unterschied zwischen Talent und Genie lernen, besonders ehrgeizige junge Männer und Frauen."
+  },
+  {
+    "datum": "2026-11-30",
+    "person": "Jonathan Swift",
+    "text": "Genau genommen, leben sehr wenige Menschen in der Gegenwart. Die meisten bereiten sich vor, demnächst zu leben."
+  },
+  {
+    "datum": "2026-12-01",
+    "person": "Godfrey Harold Hardy",
+    "text": "Schönheit ist der erste Prüfstein: Für hässliche Mathematik gibt es auf der Welt keinen dauerhaften Platz."
+  },
+  {
+    "datum": "2026-12-02",
+    "person": "Marie von Ebner-Eschenbach",
+    "text": "Das Recht des Stärkeren ist das stärkste Unrecht."
+  },
+  {
+    "datum": "2026-12-03",
+    "person": "Joseph Conrad",
+    "text": "Ich habe die See zu lange gekannt, um an ihren Respekt für Anständigkeit zu glauben."
+  },
+  {
+    "datum": "2026-12-04",
+    "person": "Rainer Maria Rilke",
+    "text": "Leben Sie jetzt die Fragen. Vielleicht leben Sie dann allmählich, ohne es zu merken, eines fernen Tages in die Antwort hinein."
+  },
+  {
+    "datum": "2026-12-05",
+    "person": "Nelson Mandela",
+    "text": "Niemand kommt auf die Welt und hasst einen anderen Menschen wegen seiner Hautfarbe, seiner Herkunft oder seiner Religion."
+  },
+  {
+    "datum": "2026-12-06",
+    "person": "Simone Weil",
+    "text": "Die alltäglichste Wahrheit ist, wenn sie die ganze Seele durchflutet, wie eine Offenbarung."
+  },
+  {
+    "datum": "2026-12-07",
+    "person": "Marcus Tullius Cicero",
+    "text": "Die Geschichte ist die Lehrmeisterin des Lebens."
+  },
+  {
+    "datum": "2026-12-08",
+    "person": "James Thurber",
+    "text": "Es gibt keine Sicherheit in der Masse – und auch sonst nirgendwo."
+  },
+  {
+    "datum": "2026-12-09",
+    "person": "Grace Hopper",
+    "text": "Die gefährlichste Redewendung, die ein EDV-Leiter benutzen kann, lautet: „Das haben wir schon immer so gemacht.“"
+  },
+  {
+    "datum": "2026-12-10",
+    "person": "Eleanor Roosevelt",
+    "text": "Wo beginnen die universellen Menschenrechte letztlich? An kleinen Orten, nahe dem eigenen Zuhause – so nah und so klein, dass man sie auf keiner Weltkarte findet."
+  },
+  {
+    "datum": "2026-12-11",
+    "person": "Alexander Solschenizyn",
+    "text": "Ein Wort der Wahrheit wiegt die ganze Welt auf."
+  },
+  {
+    "datum": "2026-12-14",
+    "person": "Andrei Sacharow",
+    "text": "Jetzt und für immer will ich an meinem Glauben an die verborgene Kraft des menschlichen Geistes festhalten."
+  },
+  {
+    "datum": "2026-12-15",
+    "person": "Oscar Niemeyer",
+    "text": "Die Menschheit braucht Träume, um das Elend zu ertragen, und sei es nur für einen Augenblick."
+  },
+  {
+    "datum": "2026-12-16",
+    "person": "Jane Austen",
+    "text": "Wer – ob Herr oder Dame – keine Freude an einem guten Roman hat, muss unerträglich dumm sein."
+  },
+  {
+    "datum": "2026-12-17",
+    "person": "Wilbur Wright",
+    "text": "Man kann ohne Motoren fliegen, aber nicht ohne Wissen und Können."
+  },
+  {
+    "datum": "2026-12-18",
+    "person": "Willy Brandt",
+    "text": "Wir wollen mehr Demokratie wagen."
+  },
+  {
+    "datum": "2026-12-19",
+    "person": "Italo Svevo",
+    "text": "Die Gesundheit analysiert sich nicht selbst und schaut sich nicht einmal im Spiegel an. Nur wir Kranken wissen etwas über uns selbst."
+  }
 ]
