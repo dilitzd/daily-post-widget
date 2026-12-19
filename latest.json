@@ -1,121 +1,85 @@
 {
- "issue": 74,
- "date": "Freitag, 18. Dezember 2026",
- "updated": "2026-12-18T05:51:05Z",
+ "issue": 75,
+ "date": "Samstag, 19. Dezember 2026",
+ "updated": "2026-12-19T05:50:58Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · TESTO UNICO",
-   "title": "Testo unico IVA dal 2027: aliquote invariate, ma la Tabella A cambia numerazione",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/testo-unico-iva-aliquote-invariate-ma-la-tabella-a-cambia-numerazione/"
+   "kicker": "CONTENZIOSO · DIRITTO UE",
+   "title": "Corte UE: la definizione delle liti pendenti è incompatibile con l'IVA",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/sanatoria-liti-pendenti-corte-ue-condanna-l-italia-l-iva-ridotta-AJDcDIpC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HAUSHALT · ITALIEN",
-   "title": "Cedolare secca: Einschreiben an den Mieter soll entfallen",
-   "url": "https://en.ilsole24ore.com/art/simpler-flat-rate-tax-scheme-for-landlords-final-rush-in-the-Chamber-of-Deputies-AJLseOoC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · FORSCHUNG",
-   "title": "Claude Conjectures: Claude-Agenten liefern Hunderte neue Biologie-Hypothesen",
-   "url": "https://www.anthropic.com/conjectures"
+   "kicker": "FÖRDERUNG · ITALIEN",
+   "title": "100 Millionen Euro für Mode-KMU, Anträge ab 28. Januar",
+   "url": "https://en.ilsole24ore.com/art/100-million-smes-applications-as-at-28-january-the-budget-bill-renews-the-credito-design-scheme-AJo2nMqC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "INTERESSI · USUFRUTTO",
-   "title": "Tasso legale al 3,4%: ravvedimenti più cari, coefficienti di usufrutto da aggiornare",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136614_col_tasso_di_interesse_legale_al_3_4_da_aggiornare_i_coefficienti.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · DIVIDENDI",
+   "title": "Dividendi esteri: la UE apre una procedura d'infrazione contro l'Italia",
+   "url": "https://www.eutekne.info/Sezioni/Art_1029741_procedura_d_infrazione_ue_contro_l_italia_sulla_tassazione_dei.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · IMPATRIATI",
-   "title": "Impatriati: la prevalenza del lavoro in Italia si verifica ogni anno",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/lavoratori-impatriati-la-prevalenza-dellattivita-in-italia-da-verificare-ogni-anno/"
+   "kicker": "RISCOSSIONE · COMPENSAZIONI",
+   "title": "Blocco delle compensazioni: il pagamento della prima rata lo sblocca",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/il-pagamento-rata-svincola-blocco-compensazioni-AJnJnIpC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "OPERAZIONI STRAORDINARIE · STP",
-   "title": "Conferimento dello studio in STP: la clientela deve restare nel perimetro",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/operazioni-straordinarie/conferimento-di-studio-professionale-il-perimetro-degli-elementi-che-lo-costituiscono/"
+   "kicker": "AGEVOLAZIONI · START UP E PMI INNOVATIVE",
+   "title": "Incentivi per start up e PMI innovative: requisiti verificati a livello di gruppo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1137975_recepite_le_osservazioni_comunitarie_sugli_incentivi_fiscali_per.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "BILANCIO · TRASPARENZA FISCALE",
-   "title": "Public Country-by-Country Reporting: prima scadenza il 31 dicembre 2026",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/fisco-internazionale/gli-adempimenti-relativi-alla-comunicazione-annuale-public-country-by-country-reporting/"
+   "kicker": "PENALE TRIBUTARIO · OMESSA DICHIARAZIONE",
+   "title": "Omessa dichiarazione: sapere di dovere imposte non prova il dolo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1137898_per_il_dolo_specifico_dell_omessa_dichiarazione_non_basta_la_consapevolezza.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "NORMATIVA · AGEVOLAZIONI",
-   "title": "Convertito il DL 193/2026 su autotrasporto, agricoltura e pesca",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136657_convertito_in_legge_il_decreto_con_misure_di_sostegno_per_autotrasporto.aspx"
+   "kicker": "IVA · FATTURAZIONE ELETTRONICA",
+   "title": "ViDA: IBAN in fattura, Peppol e addio agli elenchi Intrastat",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/anche-l-iban-sara-inserito-fatture-elettroniche-AJbxpSpC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · SOVRAINDEBITAMENTO",
-   "title": "Esdebitazione dell'incapiente: irrisolto il nodo del compenso OCC",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134976_irrisolto_il_nodo_del_compenso_dell_occ_nell_esdebitazione_dell.aspx"
+   "kicker": "CONTENZIOSO · PROCESSO TRIBUTARIO",
+   "title": "Consulta: in appello resta possibile produrre nuovi documenti",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/prcesso-tributario-consulta-ribadisce-possibilita-produrre-documenti-nell-appello-AJdvbLpC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · LICENZIAMENTO",
-   "title": "Assenze senza certificato: la clausola del CCNL non basta per la giusta causa",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136655_non_sempre_la_mancanza_del_certificato_medico_legittima_il_licenziamento.aspx"
+   "kicker": "LAVORO · INAIL",
+   "title": "Autoliquidazione INAIL: attenzione alla copertura dei soci",
+   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/adempimenti-annuali/inail-verso-lautoliquidazione-attenzione-ai-soci/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEITSMARKT · ITALIEN",
-   "title": "Esselunga: erster Haustarifvertrag seit 22 Jahren mit Prämie und Fünftagewoche",
-   "url": "https://en.ilsole24ore.com/art/esselunga-supplementary-christmas-pay-5-day-week-bonus-public-holiday-and-long-part-time-allowances-AJk3xqoC"
+   "kicker": "UNTERNEHMEN · ITALIEN",
+   "title": "Fincantieri erhält 1,2-Milliarden-Dollar-Auftrag der US Navy",
+   "url": "https://en.ilsole24ore.com/art/fincantieri-secures-new-contract-worth-12-billion-us-dollars-AJAKDBqC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "BANKEN · ITALIEN",
-   "title": "MPS erhöht Prämie für 16.500 Beschäftigte auf bis zu 2.500 Euro",
-   "url": "https://en.ilsole24ore.com/art/mps-1000-euros-plus-a-16500-bonus-for-bank-staff-2500-euros-to-be-paid-AJG629oC"
+   "kicker": "ENERGIE · ITALIEN",
+   "title": "Atomkraft: Bis zu 500 italienische Firmen bereit für die Lieferkette",
+   "url": "https://en.ilsole24ore.com/art/nuclear-power-in-italy-up-to-500-companies-ready-to-form-the-supply-chain-AJkx1HpC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "GELDPOLITIK · EU",
-   "title": "Pablo Hernández de Cos wird neuer EZB-Präsident",
-   "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-spanier-hernandez-de-cos-wird-neuer-ezb-praesident/100278445.html"
+   "kicker": "PREISE · DEUTSCHLAND",
+   "title": "Erzeugerpreise steigen im November um 8,5 Prozent",
+   "url": "https://www.wiwo.de/unternehmen/industrie/inflation-deutsche-erzeugerpreise-steigen-wieder-staerker/100278871.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INSOLVENZ · DEUTSCHLAND",
-   "title": "Berliner Digitalspedition Forto meldet Insolvenz an",
-   "url": "https://www.wiwo.de/unternehmen/logistik-unicorn-berliner-start-up-forto-meldet-insolvenz-an/100278236.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · AGENTEN",
-   "title": "Model Hardware Standard: Arm hilft, KI-Agenten an Geräte anzubinden",
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · MODELLE",
-   "title": "Google stellt Cybersecurity-Modell Titanium vor",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · DATENSCHUTZ",
-   "title": "Google zahlt eine Milliarde Dollar wegen KI in Schul-Suchmaschine",
-   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-us-schulen/100278440.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · FINANZEN",
-   "title": "Ausgabenplattform Ramp sammelt 3 Milliarden Dollar für KI-Werkzeuge",
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
-  },
-  {
-   "block": "Box",
-   "kicker": "CLAUDE-TIPP FÜR FORTGESCHRITTENE",
-   "title": "Lange Akten richtig anordnen: Dokumente oben, Auftrag unten, erst zitieren",
-   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+   "kicker": "GESUNDHEIT · DEUTSCHLAND",
+   "title": "Techniker Krankenkasse will mit der HEK fusionieren",
+   "url": "https://www.handelsblatt.com/unternehmen/dienstleister/techniker-krankenkassewill-mit-anderer-krankenkasse-fusionieren/100279079.html"
   }
  ]
 }
