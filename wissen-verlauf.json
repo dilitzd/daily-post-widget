@@ -1823,5 +1823,50 @@
     "datum": "2026-12-19",
     "typ": "bau",
     "wert": "Chilehaus"
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "artikel",
+    "wert": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241"
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "ort",
+    "wert": "Torres del Paine"
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Italien zählte Ende 2025 58.907.354 Einwohner, 36.110 weniger als im Vorjahr."
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Italiens Arbeitslosenquote lag im Oktober 2026 bei 6,5 Prozent, die Jugendarbeitslosigkeit bei 21,8."
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "fakt",
+    "wert": "Klima: Das antarktische Ozonloch erreichte 2026 27,44 Mio. km² – das drittgrößte seit 1979."
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "wiki",
+    "wert": "Kauf Louisianas"
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "bild",
+    "wert": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/1280px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg"
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "bildkat",
+    "wert": "Natur"
+  },
+  {
+    "datum": "2026-12-20",
+    "typ": "bau",
+    "wert": "Atomium"
   }
 ]
