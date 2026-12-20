@@ -1,85 +1,37 @@
 {
- "issue": 75,
- "date": "Samstag, 19. Dezember 2026",
- "updated": "2026-12-19T05:50:58Z",
+ "issue": 76,
+ "date": "Sonntag, 20. Dezember 2026",
+ "updated": "2026-12-20T05:51:00Z",
  "items": [
   {
-   "block": "Notizie fiscali",
-   "kicker": "CONTENZIOSO · DIRITTO UE",
-   "title": "Corte UE: la definizione delle liti pendenti è incompatibile con l'IVA",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/sanatoria-liti-pendenti-corte-ue-condanna-l-italia-l-iva-ridotta-AJDcDIpC"
+   "block": "Wirtschaftsnews",
+   "kicker": "HAUSHALT · ITALIEN",
+   "title": "Haushalt 2027: Bausanierungs-Amnestie wiedereröffnet, Streit um Wasserkraft",
+   "url": "https://en.ilsole24ore.com/art/budget-latest-news-austerity-measures-scrapped-artificial-intelligence-procurement-pa-AJm6X8pC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "FÖRDERUNG · ITALIEN",
-   "title": "100 Millionen Euro für Mode-KMU, Anträge ab 28. Januar",
-   "url": "https://en.ilsole24ore.com/art/100-million-smes-applications-as-at-28-january-the-budget-bill-renews-the-credito-design-scheme-AJo2nMqC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · DIVIDENDI",
-   "title": "Dividendi esteri: la UE apre una procedura d'infrazione contro l'Italia",
-   "url": "https://www.eutekne.info/Sezioni/Art_1029741_procedura_d_infrazione_ue_contro_l_italia_sulla_tassazione_dei.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · COMPENSAZIONI",
-   "title": "Blocco delle compensazioni: il pagamento della prima rata lo sblocca",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/il-pagamento-rata-svincola-blocco-compensazioni-AJnJnIpC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · START UP E PMI INNOVATIVE",
-   "title": "Incentivi per start up e PMI innovative: requisiti verificati a livello di gruppo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1137975_recepite_le_osservazioni_comunitarie_sugli_incentivi_fiscali_per.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "PENALE TRIBUTARIO · OMESSA DICHIARAZIONE",
-   "title": "Omessa dichiarazione: sapere di dovere imposte non prova il dolo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1137898_per_il_dolo_specifico_dell_omessa_dichiarazione_non_basta_la_consapevolezza.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · FATTURAZIONE ELETTRONICA",
-   "title": "ViDA: IBAN in fattura, Peppol e addio agli elenchi Intrastat",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/anche-l-iban-sara-inserito-fatture-elettroniche-AJbxpSpC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "CONTENZIOSO · PROCESSO TRIBUTARIO",
-   "title": "Consulta: in appello resta possibile produrre nuovi documenti",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/prcesso-tributario-consulta-ribadisce-possibilita-produrre-documenti-nell-appello-AJdvbLpC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · INAIL",
-   "title": "Autoliquidazione INAIL: attenzione alla copertura dei soci",
-   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/adempimenti-annuali/inail-verso-lautoliquidazione-attenzione-ai-soci/"
+   "kicker": "FRISTEN · ITALIEN",
+   "title": "Milleproroghe: Papier-Ausweis gilt bis Ende 2027, Bußgelder eingefroren",
+   "url": "https://en.ilsole24ore.com/art/milleproroghe-paper-identity-cards-until-31-December-2027-fines-suspended-and-public-administration-insurance-postponed-AJL7G6pC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · ITALIEN",
-   "title": "Fincantieri erhält 1,2-Milliarden-Dollar-Auftrag der US Navy",
-   "url": "https://en.ilsole24ore.com/art/fincantieri-secures-new-contract-worth-12-billion-us-dollars-AJAKDBqC"
+   "kicker": "HANDEL · LEBENSMITTEL ITALIEN",
+   "title": "US-Farm-Bill erklärt Parmesan, Gorgonzola und Co. zu Gattungsnamen",
+   "url": "https://en.ilsole24ore.com/art/trumps-latest-stunt-the-names-parmigiano-and-grana-padano-have-been-expropriated-AJKjnUrC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIE · ITALIEN",
-   "title": "Atomkraft: Bis zu 500 italienische Firmen bereit für die Lieferkette",
-   "url": "https://en.ilsole24ore.com/art/nuclear-power-in-italy-up-to-500-companies-ready-to-form-the-supply-chain-AJkx1HpC"
+   "kicker": "RÜSTUNG · DEUTSCHLAND",
+   "title": "KNDS hält nach Einstieg des Bundes am Börsengang fest",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-knds-plant-auch-nach-einstieg-des-bundes-seinen-boersengang/100279145.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "PREISE · DEUTSCHLAND",
-   "title": "Erzeugerpreise steigen im November um 8,5 Prozent",
-   "url": "https://www.wiwo.de/unternehmen/industrie/inflation-deutsche-erzeugerpreise-steigen-wieder-staerker/100278871.html"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "GESUNDHEIT · DEUTSCHLAND",
-   "title": "Techniker Krankenkasse will mit der HEK fusionieren",
-   "url": "https://www.handelsblatt.com/unternehmen/dienstleister/techniker-krankenkassewill-mit-anderer-krankenkasse-fusionieren/100279079.html"
+   "kicker": "KONJUNKTUR · DEUTSCHLAND",
+   "title": "Bundesbank hebt Wachstumsprognose 2027 auf 1,1 Prozent",
+   "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html"
   }
  ]
 }
