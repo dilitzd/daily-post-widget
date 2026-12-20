@@ -1,8 +1,78 @@
 {
-  "updated": "2026-12-13T22:56:10+01:00",
+  "updated": "2026-12-20T22:56:21+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
+      {
+        "datum": "2026-12-20",
+        "ort": "Alta Badia",
+        "land": "ITA",
+        "disziplin": "Riesenslalom",
+        "wettbewerb": "Weltcup",
+        "url": "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5f163850-804d-43db-9df7-9a9ea7732fd9.pdf",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Lucas Pinheiro Braathen",
+            "nation": "BRA",
+            "zeit": "1:48,28"
+          },
+          {
+            "rang": 2,
+            "name": "Loïc Meillard",
+            "nation": "SUI",
+            "rueckstand": "+0,17"
+          },
+          {
+            "rang": 3,
+            "name": "Stefan Brennsteiner",
+            "nation": "AUT",
+            "rueckstand": "+0,29"
+          },
+          {
+            "rang": 4,
+            "name": "Leo Anguenot",
+            "nation": "FRA",
+            "rueckstand": "+0,30"
+          },
+          {
+            "rang": 5,
+            "name": "Atle Lie McGrath",
+            "nation": "NOR",
+            "rueckstand": "+0,34"
+          },
+          {
+            "rang": 6,
+            "name": "Marco Schwarz",
+            "nation": "AUT",
+            "rueckstand": "+0,37"
+          },
+          {
+            "rang": 7,
+            "name": "Sam Maes",
+            "nation": "BEL",
+            "rueckstand": "+0,46"
+          },
+          {
+            "rang": 8,
+            "name": "Marco Odermatt",
+            "nation": "SUI",
+            "rueckstand": "+0,63"
+          },
+          {
+            "rang": 9,
+            "name": "River Radamus",
+            "nation": "USA",
+            "rueckstand": "+0,71"
+          },
+          {
+            "rang": 10,
+            "name": "Raphael Haaser",
+            "nation": "AUT",
+            "rueckstand": "+0,79"
+          }
+        ]
+      },
       {
         "datum": "2026-12-13",
         "ort": "Val d'Isère",
@@ -118,76 +188,6 @@
           }
         ],
         "url": "https://watson.ch/sport/liveticker/640395382-ski-alpin-der-riesenslalom-von-beaver-creek-mit-marco-odermatt-live"
-      },
-      {
-        "datum": "2026-12-05",
-        "ort": "Beaver Creek",
-        "land": "USA",
-        "disziplin": "Super-G",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Raphael Haaser",
-            "nation": "AUT",
-            "zeit": "1:09,76"
-          },
-          {
-            "rang": 2,
-            "name": "Marco Odermatt",
-            "nation": "SUI",
-            "rueckstand": "+0,17"
-          },
-          {
-            "rang": 3,
-            "name": "Vincent Kriechmayr",
-            "nation": "AUT",
-            "rueckstand": "+0,24"
-          },
-          {
-            "rang": 4,
-            "name": "Marco Schwarz",
-            "nation": "AUT",
-            "rueckstand": "+0,60"
-          },
-          {
-            "rang": 5,
-            "name": "Franjo von Allmen",
-            "nation": "SUI",
-            "rueckstand": "+0,78"
-          },
-          {
-            "rang": 6,
-            "name": "Ryan Cochran-Siegle",
-            "nation": "USA",
-            "rueckstand": "+0,85"
-          },
-          {
-            "rang": 7,
-            "name": "Fredrik Møller",
-            "nation": "NOR",
-            "rueckstand": "+1,02"
-          },
-          {
-            "rang": 8,
-            "name": "Cyprien Sarrazin",
-            "nation": "FRA",
-            "rueckstand": "+1,05"
-          },
-          {
-            "rang": 9,
-            "name": "Stefan Rogentin",
-            "nation": "SUI",
-            "rueckstand": "+1,13"
-          },
-          {
-            "rang": 10,
-            "name": "Guglielmo Bosca",
-            "nation": "ITA",
-            "rueckstand": "+1,14"
-          }
-        ],
-        "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131704"
       }
     ],
     "gesamt": [
@@ -195,23 +195,23 @@
         "rang": 1,
         "name": "Lucas Pinheiro Braathen",
         "nation": "BRA",
-        "punkte": 380
+        "punkte": 680
       },
       {
         "rang": 2,
         "name": "Marco Odermatt",
         "nation": "SUI",
-        "punkte": 372
+        "punkte": 524
       },
       {
         "rang": 3,
-        "name": "Raphael Haaser",
-        "nation": "AUT",
-        "punkte": 246
+        "name": "Loïc Meillard",
+        "nation": "SUI",
+        "punkte": 380
       }
     ],
-    "gesamt_stand": "2026-12-06",
-    "gesamt_url": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/weltcupstaende"
+    "gesamt_stand": "2026-12-20",
+    "gesamt_url": "https://www.kicker.de/wintersport-live/ski-alpin/weltcupstaende/to16785/ski-alpin-2026-2027/weltcupstaende/"
   },
   "damen": {
     "rennen": [
