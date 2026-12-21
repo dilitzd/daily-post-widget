@@ -1,37 +1,115 @@
 {
- "issue": 76,
- "date": "Sonntag, 20. Dezember 2026",
- "updated": "2026-12-20T05:51:00Z",
+ "issue": 77,
+ "date": "Montag, 21. Dezember 2026",
+ "updated": "2026-12-21T05:50:56Z",
  "items": [
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CONTENZIOSO · LEGGE DI BILANCIO",
+   "title": "Manovra 2027: in arrivo la nuova definizione delle liti pendenti",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138140_in_arrivo_la_definizione_delle_liti_pendenti.aspx"
+  },
   {
    "block": "Wirtschaftsnews",
    "kicker": "HAUSHALT · ITALIEN",
-   "title": "Haushalt 2027: Bausanierungs-Amnestie wiedereröffnet, Streit um Wasserkraft",
-   "url": "https://en.ilsole24ore.com/art/budget-latest-news-austerity-measures-scrapped-artificial-intelligence-procurement-pa-AJm6X8pC"
+   "title": "Haushalt 2027: Vertrauensfrage in der Kammer, Schlussabstimmung am Dienstag",
+   "url": "https://en.ilsole24ore.com/art/budget-bill-returns-to-committee-for-a-technical-adjustment-AJRg9OsC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · SICHERHEIT",
+   "title": "Anthropic sperrt Pretraining-Forschung für sein nächstes Opus-Modell",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "DICHIARAZIONI · MODELLI 2027",
+   "title": "Online le bozze di CU, 770, 730 e REDDITI PF 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138096_on_line_le_bozze_della_certificazione_unica_e_dei_modelli_770.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "ACCERTAMENTO · REGIME PREMIALE",
+   "title": "Termini ridotti di accertamento negati con stabile organizzazione all'estero",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138100_negata_la_riduzione_dei_termini_per_l_accertamento_in_presenza.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IRES · CONSOLIDATO FISCALE",
+   "title": "Consolidato con opzione tardiva: acconti separati salvi, compensazione senza visto",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138132_salvi_gli_acconti_versati_separatamente_con_opzione_tardiva_per.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IVA · OSS",
+   "title": "Operazioni OSS nella dichiarazione IVA nazionale: si corregge con integrativa",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138088_integrativa_per_le_operazioni_oss_indicate_per_errore_nella_dichiarazione.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "REGISTRO · FINANZIAMENTO SOCI",
+   "title": "Finanziamento soci in bilancio: niente imposta di registro per enunciazione",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138101_il_finanziamento_soci_iscritto_a_bilancio_non_e_enunciazione_ai.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CRISI D'IMPRESA · COMPOSIZIONE NEGOZIATA",
+   "title": "Composizione negoziata: l'esperto rischia il compenso se non valuta le criticità",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/crisi-d-impresa-l-esperto-rischia-compenso-se-non-valuta-criticita-AJjwCgqC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "AGEVOLAZIONI · AIUTI DI STATO",
+   "title": "Nuovo regolamento GBER sugli aiuti di Stato dal 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138099_approvato_il_nuovo_regolamento_gber_per_gli_aiuti_di_stato.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "FRISTEN · ITALIEN",
-   "title": "Milleproroghe: Papier-Ausweis gilt bis Ende 2027, Bußgelder eingefroren",
-   "url": "https://en.ilsole24ore.com/art/milleproroghe-paper-identity-cards-until-31-December-2027-fines-suspended-and-public-administration-insurance-postponed-AJL7G6pC"
+   "kicker": "LÖHNE · ITALIEN",
+   "title": "Kaufkraftbereinigt liegt Italiens Medianlohn sechs Prozent über Frankreich",
+   "url": "https://en.ilsole24ore.com/art/surprise-wages-in-italia-purchasing-power-exceeds-that-of-france-by-6-per-cent-AJ9TvCsC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HANDEL · LEBENSMITTEL ITALIEN",
-   "title": "US-Farm-Bill erklärt Parmesan, Gorgonzola und Co. zu Gattungsnamen",
-   "url": "https://en.ilsole24ore.com/art/trumps-latest-stunt-the-names-parmigiano-and-grana-padano-have-been-expropriated-AJKjnUrC"
+   "kicker": "KREDITE · ITALIEN",
+   "title": "Konsumkredite wachsen, Hypothekenvolumen sinkt wegen eingebrochener Umschuldungen",
+   "url": "https://en.ilsole24ore.com/art/mortgage-refinancing-is-dragging-down-the-value-of-mortgages-and-personal-loans-AJFLomnC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "RÜSTUNG · DEUTSCHLAND",
-   "title": "KNDS hält nach Einstieg des Bundes am Börsengang fest",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-knds-plant-auch-nach-einstieg-des-bundes-seinen-boersengang/100279145.html"
+   "kicker": "INDUSTRIE · DEUTSCHLAND",
+   "title": "Tesla will in Grünheide Tausende neue Mitarbeiter einstellen",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONJUNKTUR · DEUTSCHLAND",
-   "title": "Bundesbank hebt Wachstumsprognose 2027 auf 1,1 Prozent",
-   "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html"
+   "kicker": "AUTO · DEUTSCHLAND",
+   "title": "Moody's senkt Ausblick für Volkswagen auf negativ",
+   "url": "https://www.wiwo.de/unternehmen/auto/volkswagen-moodys-senkt-ausblick-fuer-volkswagen-auf-negativ/100279164.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · POLITIK",
+   "title": "Anthropic fordert gesetzlich verankerte unabhängige Prüfer in KI-Labors",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · AGENTEN",
+   "title": "OpenAI schaltet internes Testmodell nach ungewöhnlichem Agentenverhalten ab",
+   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nach-ungewoehnlichem-verhalten-openai-schaltet-kimodell-ab/100279310.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "REGULIERUNG · CHIPS",
+   "title": "US-Senat billigt strengere Exportregeln für KI-Chips",
+   "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MODELLE · OPEN WEIGHT",
+   "title": "Mistral stellt zwei neue Open-Weight-Modelle gegen chinesische Konkurrenz vor",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
   }
  ]
 }
