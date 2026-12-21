@@ -1868,5 +1868,50 @@
     "datum": "2026-12-20",
     "typ": "bau",
     "wert": "Atomium"
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "artikel",
+    "wert": "https://nationalgeographic.de/reise-und-abenteuer/2026/12/die-gefaehrlichste-abfahrt-der-welt-mit-skiern-auf-den-mount-everest/"
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "ort",
+    "wert": "Kappadokien"
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "fakt",
+    "wert": "Bevölkerung: In Südtirol stiegen die neu erteilten Aufenthaltsgenehmigungen 2025 um 25,0 Prozent gegenüber 2024."
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Italiens Wohnungspreise lagen im dritten Quartal 2026 um 4,0 Prozent über dem Vorjahresquartal."
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "fakt",
+    "wert": "Klima: Österreich erlebte 2026 den dreizehntwärmsten Herbst seit 260 Jahren, mit 27 Prozent Niederschlagsdefizit."
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "wiki",
+    "wert": "Kreuzworträtsel"
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "bild",
+    "wert": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/1280px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg"
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "bildkat",
+    "wert": "Tiere"
+  },
+  {
+    "datum": "2026-12-21",
+    "typ": "bau",
+    "wert": "Prambanan"
   }
 ]

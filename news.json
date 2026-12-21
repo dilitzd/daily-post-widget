@@ -1,317 +1,365 @@
 {
-  "updated": "2026-12-20T18:56:20+01:00",
+  "updated": "2026-12-21T04:03:26+01:00",
   "zitat": {
-    "text": "Freiheit ist immer Freiheit der Andersdenkenden.",
+    "text": "Eine Familie, die keine schwarzen Schafe hat, ist keine charakteristische Familie.",
     "original": "",
-    "person": "Rosa Luxemburg",
-    "info": "Sozialistin und Publizistin, 1871–1919",
-    "quelle": "Die russische Revolution, Berlin 1922",
-    "url": "https://de.wikiquote.org/wiki/Rosa_Luxemburg",
-    "datum": "2026-12-20"
+    "person": "Heinrich Böll",
+    "info": "Schriftsteller, Nobelpreis 1972, 1917–1985",
+    "quelle": "Die schwarzen Schafe, 1951",
+    "url": "https://en.wikiquote.org/wiki/Heinrich_B%C3%B6ll",
+    "datum": "2026-12-21"
   },
   "artikel": {
-    "norm": "Art. 7 D.Lgs. 472/1997",
-    "gesetz": "D.Lgs. 472/1997 – Disposizioni sulle sanzioni amministrative per violazioni di norme tributarie",
-    "titel": "Criteri di determinazione della sanzione",
-    "auszug": "La determinazione della sanzione è effettuata in ragione del principio di proporzionalità […]. La personalità del trasgressore è desunta anche dai suoi precedenti fiscali.",
-    "erklaerung": "Der Artikel regelt, wie die Sanktion bemessen wird: nach Verhältnismäßigkeit (principio di proporzionalità), Schwere des Verstoßes, Schadensminderung und persönlichen Verhältnissen. Bei Wiederholung binnen drei Jahren droht bis zum Doppelten, bei offensichtlicher Unverhältnismäßigkeit Reduzierung bis auf ein Viertel; Fassung laut D.Lgs. 87/2024 für Verstöße ab 1.9.2024.",
-    "url": "https://www.brocardi.it/disposizioni-sanzioni-amministrative-violazioni-norme-tributarie/art7.html",
-    "stand": "2025-06-13",
-    "datum": "2026-12-20"
+    "norm": "Art. 109 TUIR",
+    "gesetz": "DPR 917/1986 – Testo unico delle imposte sui redditi",
+    "titel": "Norme generali sui componenti del reddito d'impresa",
+    "auszug": "I ricavi, le spese e gli altri componenti positivi e negativi […] concorrono a formare il reddito nell'esercizio di competenza […]",
+    "erklaerung": "Art. 109 verankert für Unternehmenseinkünfte das Periodenprinzip (principio di competenza). Komponenten, deren Existenz unsicher oder deren Betrag nicht objektiv bestimmbar ist, zählen erst im Jahr, in dem diese Bedingungen eintreten. Verkäufe beweglicher Güter gelten bei Übergabe oder Versand als erzielt (comma 2 lett. a).",
+    "url": "https://www.brocardi.it/testo-unico-imposte-redditi/titolo-ii/capo-ii/sezione-i/art109.html",
+    "stand": "2026-09-26",
+    "datum": "2026-12-21"
   },
   "wissen": {
-    "quelle": "Spektrum",
-    "titel": "Wie Neandertaler mit ihren Toten umgingen",
-    "zusammenfassung": "In Les Pradelles in Frankreich zerschlugen Neandertaler vor rund 57.000 Jahren Rentierknochen fürs Mark, menschliche Knochen blieben meist intakt. Schnittspuren an Schädeln deuten auf die Entnahme des Gehirns hin.",
-    "url": "https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241",
-    "datum": "2026-12-16"
+    "quelle": "National Geographic",
+    "titel": "Mit Skiern die Everest-Nordwand hinab",
+    "zusammenfassung": "Jim Morrison fuhr als erster Mensch die vereiste, 2700 Meter hohe Nordwand des Mount Everest auf Skiern hinab. Den Aufstieg schaffte er mit Jimmy Chin über die Super-Direct-Route, die seit 1991 niemandem gelungen war.",
+    "url": "https://nationalgeographic.de/reise-und-abenteuer/2026/12/die-gefaehrlichste-abfahrt-der-welt-mit-skiern-auf-den-mount-everest/",
+    "datum": "2026-12-11"
   },
   "ort": {
-    "name": "Torres del Paine",
-    "land": "Chile",
-    "lat": -50.9831,
-    "lon": -72.9664,
+    "name": "Kappadokien",
+    "land": "Türkei",
+    "lat": 38.6706,
+    "lon": 34.8392,
     "zoom": 8,
-    "beschreibung": "Der 1959 gegründete Nationalpark in Patagonien umfasst 2420 km²; höchster Gipfel ist der Cerro Paine Grande mit 3050 Metern.",
-    "url": "https://de.wikipedia.org/wiki/Nationalpark_Torres_del_Paine",
-    "datum": "2026-12-20"
+    "beschreibung": "Vulkanasche verfestigte sich hier zu Tuff, aus dem die Erosion Feenkamine formte; Menschen höhlten Wohnungen, Kirchen und unterirdische Städte aus.",
+    "url": "https://de.wikipedia.org/wiki/Kappadokien",
+    "datum": "2026-12-21"
   },
   "fakten": [
     {
       "thema": "Bevölkerung",
-      "text": "Italien zählte Ende 2025 58.907.354 Einwohner, 36.110 weniger als im Vorjahr.",
-      "quelle": "ISTAT",
-      "url": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/"
+      "text": "In Südtirol stiegen die neu erteilten Aufenthaltsgenehmigungen 2025 um 25,0 Prozent gegenüber 2024.",
+      "quelle": "ASTAT",
+      "url": "https://astat.provinz.bz.it/de/bevoelkerung"
     },
     {
       "thema": "Wirtschaft",
-      "text": "Italiens Arbeitslosenquote lag im Oktober 2026 bei 6,5 Prozent, die Jugendarbeitslosigkeit bei 21,8.",
+      "text": "Italiens Wohnungspreise lagen im dritten Quartal 2026 um 4,0 Prozent über dem Vorjahresquartal.",
       "quelle": "ISTAT",
-      "url": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026/"
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/"
     },
     {
       "thema": "Klima",
-      "text": "Das antarktische Ozonloch erreichte 2026 27,44 Mio. km² – das drittgrößte seit 1979.",
-      "quelle": "WMO",
-      "url": "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes"
+      "text": "Österreich erlebte 2026 den dreizehntwärmsten Herbst seit 260 Jahren, mit 27 Prozent Niederschlagsdefizit.",
+      "quelle": "GeoSphere",
+      "url": "https://www.geosphere.at/de/aktuelles/news/klimabilanz-herbst-2026-auch-ein-schneereiches-ende-kann-die-langanhaltende-trockenheit-in-oesterreich-nicht-mildern"
     }
   ],
   "wiki": {
-    "titel": "Kauf Louisianas",
-    "zusammenfassung": "1803 kauften die USA Frankreich das Louisiana-Gebiet mit 2,14 Millionen km² für 15 Millionen Dollar ab und verdoppelten so ihr Territorium. Am 20. Dezember 1803 übergab Frankreich New Orleans an die USA.",
-    "url": "https://de.wikipedia.org/wiki/Kauf_Louisianas",
-    "datum": "2026-12-20"
+    "titel": "Kreuzworträtsel",
+    "zusammenfassung": "Das erste Kreuzworträtsel erschien am 21. Dezember 1913 in der New York World, erdacht von Arthur Wynne. Den Durchbruch brachte ein Rätselbuch von Simon und Schuster; in Deutschland druckte die Berliner Illustrirte 1925 das erste.",
+    "url": "https://de.wikipedia.org/wiki/Kreuzwortr%C3%A4tsel",
+    "datum": "2026-12-21"
   },
   "bild": {
-    "kurz": "Lorbeerwald Madeira",
-    "titel": "Lorbeerbäume im Wald Fanal auf Madeira",
-    "beschreibung": "Lorbeerbäume der Art Ocotea foetens wachsen auf dem Hochplateau Fanal im Laurisilva-Wald, seit 1999 UNESCO-Welterbe.",
-    "kategorie": "Natur",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/1280px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
-    "fotograf": "Dietmar Rabich",
+    "kurz": "Hahnenralle",
+    "titel": "Männliche Hahnenralle in Bhigwan, Indien",
+    "beschreibung": "Ein Männchen der Hahnenralle (Gallicrex cinerea) zeigt sich in Bhigwan im indischen Bundesstaat Maharashtra.",
+    "kategorie": "Tiere",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/1280px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
+    "fotograf": "Tisha Mukherjee",
     "lizenz": "CC BY-SA 4.0",
-    "datum": "2026-12-20"
+    "datum": "2026-12-21"
   },
   "bau": {
-    "name": "Atomium",
-    "kurz": "Atomium",
-    "ort": "Brüssel, Belgien",
-    "architekt": "André Waterkeyn (Entwurf), André und Jean Polak",
-    "jahr": "1958",
-    "stil": "Expo-Architektur",
-    "beschreibung": "Das 102 Meter hohe Wahrzeichen der Expo 58 zeigt eine 165-milliardenfach vergrößerte Elementarzelle eines Eisenkristalls.",
-    "url": "https://de.wikipedia.org/wiki/Atomium",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Laeken_Atomium_06.jpg/1280px-Laeken_Atomium_06.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Laeken_Atomium_06.jpg",
-    "fotograf": "Zairon",
-    "lizenz": "CC BY-SA 4.0",
-    "datum": "2026-12-20"
+    "name": "Prambanan",
+    "kurz": "Prambanan",
+    "ort": "bei Yogyakarta, Indonesien",
+    "architekt": "",
+    "jahr": "um 850",
+    "stil": "Hinduistische Tempelarchitektur",
+    "beschreibung": "Die Anlage mit über 250 Einzeltempeln ehrt die Trimurti aus Shiva, Vishnu und Brahma; das Hauptgebäude ist 47 Meter hoch.",
+    "url": "https://de.wikipedia.org/wiki/Prambanan",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Prambanan_09N8007.jpg/1280px-Prambanan_09N8007.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Prambanan_09N8007.jpg",
+    "fotograf": "Michael Hoefner",
+    "lizenz": "CC BY-SA 3.0",
+    "datum": "2026-12-21"
   },
   "themen": {
     "politik": {
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Nuovo attacco al ponte di Crimea",
-          "satz": "Mosca parla di oltre 200 droni e missili, mentre il traffico ferroviario sul ponte è di nuovo fermo.",
-          "text": "Secondo le autorità russe il ponte di Kerch è stato attaccato di nuovo e i treni sono fermi. Kiev segnala 2.200 droni d'attacco russi in una settimana e 40.000 famiglie senza luce a Zaporizhzhia. Papa Leone accoglie la tregua annunciata per Natale e Capodanno.",
+          "titel": "USA, piani per un'operazione a Cuba",
+          "satz": "Secondo la CNN si valuta un intervento con forze speciali; Díaz-Canel avverte che un attacco sarebbe un inferno.",
+          "text": "Secondo fonti citate dalla CNN, ai vertici militari statunitensi si pianifica una possibile operazione a Cuba, incentrata soprattutto sulle forze speciali. Obiettivi e tempi restano poco chiari. Il presidente Díaz-Canel dice che l'isola non cerca lo scontro, ma un attacco la trasformerebbe in un inferno.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-from-moscow-new-ukrainian-attack-on-the-kerch-bridge-in-crimea-AJVjd7rC",
-          "datum": "2026-12-20"
+          "url": "https://en.ilsole24ore.com/art/cnn-reports-that-the-us-is-planning-a-possible-operation-against-cuba-the-leader-in-havana-says-that-if-they-attack-it-will-be-hell-AJ5ZlqrC",
+          "datum": "2026-12-19"
         },
         {
-          "titel": "Schüsse bei Hisbollah-Großdemo in Beirut",
-          "satz": "Ein Mensch starb, mindestens vier wurden verletzt, als Zehntausende gegen die geplante Entwaffnung protestierten.",
-          "text": "Bei einer Hisbollah-Kundgebung mit laut Bericht rund 200.000 Anhängern fielen in Beirut Schüsse; ein Mensch starb, die Armee nahm einen Verdächtigen fest. Die Miliz protestiert gegen ihre geplante Entwaffnung. Hisbollah-Chef Kassem drohte der Regierung mit Eskalation.",
+          "titel": "Somalia: Regierungsgegner erobern Stadt Wajid",
+          "satz": "Hinter dem Angriff steht die Miliz eines abgesetzten Regionalgouverneurs; die Armee bestreitet den Kontrollverlust.",
+          "text": "Regierungsfeindliche Kämpfer haben nach heftigen Gefechten die Stadt Wajid im Südwesten Somalias eingenommen, berichtet AFP. Die Miliz gehört zum abgesetzten Regionalgouverneur Laftagareen, die Armee bestreitet den Verlust. Hintergrund ist ein Machtkampf um eine Verfassungsreform, die die Amtszeit des Präsidenten auf fünf Jahre verlängern soll.",
           "quelle": "ORF",
-          "url": "https://orf.at/stories/3451586",
+          "url": "https://orf.at/stories/3451602/",
           "datum": "2026-12-20"
         },
         {
-          "titel": "Sea Watch, terzo salvataggio: 167 a bordo",
-          "satz": "Tra i migranti soccorsi nella zona SAR libica ci sono 55 minori; il porto assegnato è Catania.",
-          "text": "La Sea Watch 5 ha concluso il terzo soccorso dalla notte e ha ora 167 persone a bordo, tra cui 24 donne e 55 minori. A Lampedusa una motovedetta ha salvato 48 migranti partiti dalla Libia. Una donna evacuata dalla Ocean Viking è morta in ospedale a Palermo.",
+          "titel": "Caso Epstein, l'Oklahoma fa causa al governo",
+          "satz": "Il procuratore repubblicano Drummond chiede di pubblicare migliaia di documenti che ritiene trattenuti illegalmente.",
+          "text": "L'Oklahoma è il primo Stato americano a fare causa al Dipartimento di Giustizia e al ministro Todd Blanche per i file su Jeffrey Epstein. Il procuratore generale Gentner Drummond chiede la diffusione di migliaia di documenti. Il governo sostiene di aver già pubblicato tutto il materiale consentito dalla legge.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/lampedusa-night-time-rescue-of-48-migrants-on-a-rubber-dinghy-another-shipwreck-averted-AJnybHsC",
-          "datum": "2026-12-20"
+          "url": "https://en.ilsole24ore.com/art/epstein-case-oklahoma-becomes-first-us-state-to-sue-trump-AJVSXorC",
+          "datum": "2026-12-19"
         },
         {
-          "titel": "Vance bei Republikaner-Treffen ausgebuht",
-          "satz": "Der Streit über die Nachfolge Trumps für 2028 spaltet die US-Republikaner zunehmend.",
-          "text": "US-Vizepräsident JD Vance wurde beim AmericaFest von Turning Point USA in Phoenix ausgebuht und unterbrochen. Trump hatte ein gemeinsames Antreten von Vance und Rubio 2028 ins Spiel gebracht. In einer Umfrage liegt Rubio mit 38 Prozent knapp vor Vance mit 35 Prozent.",
+          "titel": "US-Militär zerstört erneut Boot in Karibik",
+          "satz": "Vier Menschen starben; Menschenrechtsgruppen und UNO-Experten sprechen von illegalen Hinrichtungen.",
+          "text": "Das US-Militär hat nach eigenen Angaben ein Schnellboot angeblicher Drogenschmuggler in der Karibik zerstört und vier Menschen getötet. Die Regierung spricht von einem Krieg gegen „Narkoterroristen“, legte aber keine eindeutigen Beweise vor. Amnesty, Human Rights Watch und UNO-Experten werten die seit Herbst 2025 laufenden Angriffe als außergerichtliche Hinrichtungen.",
           "quelle": "ORF",
-          "url": "https://orf.at/stories/3451566/",
+          "url": "https://orf.at/stories/3451547",
           "datum": "2026-12-20"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Abendlauf nicht getestet. Il Sole über en.ilsole24ore.com. Rubrikseiten nur über Suchergebnisse erreichbar (Freigabe-Sperre). Ersatz: ORF."
+      "hinweis": "Gesperrte Hauptquellen im Morgentest nicht lesbar (Freigabe für Rubrikseiten nicht erteilt): Spiegel, NZZ, SZ, Economist, Il Sole IT. Il Sole über en.ilsole24ore.com (Artikel 31–33 h alt). Ersatz: ORF."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Manovra, via libera in commissione",
-          "satz": "Il testo arriva in aula alla Camera con fiducia; voto finale previsto martedì 22 dicembre.",
-          "text": "La commissione Bilancio della Camera ha concluso l'esame della legge di bilancio. Il dibattito in aula è fissato per il 20 dicembre con voto di fiducia, il voto finale per martedì 22. Poi il testo passa al Senato, con approvazione definitiva tra Natale e Capodanno.",
+          "titel": "OpenAI, i creditori chiedono condizioni più dure",
+          "satz": "Secondo il Financial Times i finanziatori vogliono scadenze più brevi per i prestiti garantiti da chip.",
+          "text": "Secondo il Financial Times, gli investitori chiedono a OpenAI condizioni più severe, tra cui scadenze più brevi per i prestiti garantiti da chip per l'intelligenza artificiale. Una linea di credito da 5,2 miliardi di dollari sarebbe difficile da rinnovare. OpenAI prevede investimenti per 600 miliardi entro il 2030.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/budget-bill-given-the-green-light-by-committee-text-to-be-debated-in-the-chamber-of-deputies-tomorrow-AJgBRLrC",
+          "url": "https://en.ilsole24ore.com/art/openai-credit-crunch-lenders-are-calling-for-stricter-conditions-AJ40MLsC",
+          "datum": "2026-12-20"
+        },
+        {
+          "titel": "China greift im Schweinefleischskandal durch",
+          "satz": "Die Behörden genehmigten 15 Festnahmen; insgesamt werden 60 Menschen strafrechtlich verfolgt.",
+          "text": "Das Staatsmedium The Paper hatte Fleisch kranker Schweine bis zu einem Schlachtbetrieb in Harbin zurückverfolgt. Die Behörden genehmigten die Verhaftung von 15 Verdächtigen, die Zentralregierung ordnete eine Untersuchung an. Das Fleisch gelangte auch nach Jilin und Shandong, wo drei Firmen in dreieinhalb Monaten über 900 Tonnen erhielten.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451577/",
+          "datum": "2026-12-20"
+        },
+        {
+          "titel": "Scommessa sulla caduta di Maduro, condanna per insider",
+          "satz": "Un sergente delle forze speciali USA aveva puntato 30.000 dollari su Polymarket vincendone circa 400.000.",
+          "text": "Una giuria di Manhattan ha giudicato colpevole di insider trading Gannon Van Dyke, sergente delle forze speciali statunitensi. Poco prima dell'operazione di gennaio aveva scommesso su Polymarket sulla cattura di Maduro, vincendo circa 400.000 dollari. È una delle prime condanne per insider trading su questa piattaforma non regolamentata.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/he-placed-a-bet-and-won-maduros-downfall-heres-who-was-involved-in-insider-trading-AJPSemrC",
           "datum": "2026-12-19"
         },
         {
-          "titel": "Macquarie cede KCom ai creditori",
-          "satz": "Dopo una svalutazione di oltre 500 milioni di sterline, il debito bancario scende da 425 a 120 milioni.",
-          "text": "Macquarie passa il gruppo britannico di telecomunicazioni KCom ai creditori dopo un tentativo di vendita fallito. Il debito bancario dovrebbe calare da 425 a 120 milioni di sterline. Macquarie aveva acquistato KCom nel 2019 per 627 milioni di sterline.",
+          "titel": "Diritti TV, lo streaming conquista lo sport",
+          "satz": "Per Coppa Italia e Supercoppa le offerte di Netflix, Disney+ e Mediaset sono rimaste sotto la soglia minima.",
+          "text": "Per i diritti di Coppa Italia e Supercoppa la Serie A ha ricevuto tre offerte, da Netflix, Disney+ e Mediaset, tutte sotto la soglia minima: ora si tratta privatamente. La FIFA ha assegnato a Netflix i Mondiali 2030 e 2034. Sempre più eventi sportivi passano alla TV a pagamento.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/tlc-macquarie-sells-kcom-to-creditors-500-million-write-down-AJH5bPrC",
-          "datum": "2026-12-19"
+          "url": "https://en.ilsole24ore.com/art/who-pays-the-price-for-the-streaming-revolution-AJj4ixrC",
+          "datum": "2026-12-20"
         }
       ],
-      "hinweis": "Nur 2 Meldungen: Il-Sole-Artikel 32–34 Stunden alt (36-h-Regel); ANSA-Artikel nicht abrufbar bzw. älter als 24 h, Handelsblatt/ORF ohne aktuelle Meldung; tagesschau/Reuters per Suche nicht erreichbar (Proxy-Fehler). Gesperrte Hauptquellen im Abendlauf nicht getestet."
+      "hinweis": "Gesperrte Hauptquellen im Morgentest nicht lesbar (Freigabe für Rubrikseiten nicht erteilt): NZZ, SZ, Economist, WSJ, Il Sole IT. Il Sole über en.ilsole24ore.com. Ersatz: ORF; Handelsblatt-Artikel älter als 24 h."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "KI sucht Ersatz für Alkohol im Wein",
-          "satz": "Eine KI analysierte über 300 Merkmale von Ethanol und schlug Ersatzstoffe wie Glycerin und Piperin vor.",
-          "text": "Forschende der Uni Leuven ließen eine KI die chemischen und sensorischen Eigenschaften von Ethanol auswerten. Bei Wein klappte der Ersatz nur teilweise, bei alkoholfreiem Bier und Gin Tonic besser. Ein Universalrezept gibt es noch nicht.",
-          "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238709/",
+          "titel": "Über 6700 Ebola-Tote im Kongo",
+          "satz": "Das ECDC zählt knapp 13.400 Erkrankte; Ärzte ohne Grenzen sieht den Ausbruch längst nicht unter Kontrolle.",
+          "text": "Gut sieben Monate nach Bekanntwerden ist der Ebola-Ausbruch in der Demokratischen Republik Kongo nicht eingedämmt: Das ECDC zählt mehr als 6700 Tote und knapp 13.400 Erkrankte. Kämpfe bewaffneter Gruppen im Osten erschweren die Hilfe. Ein Impfstoff gegen den aktuellen Bundibugyo-Erreger dürfte noch Monate auf sich warten lassen.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Teleskop auf La Palma schärfer als Webb",
+          "satz": "Eine adaptive Optik gleicht die Luftunruhe rund tausendmal pro Sekunde aus.",
+          "text": "Am Gran Telescopio Canarias auf La Palma korrigiert das System GTCAO mit der Infrarotkamera GRANCAIN die Luftunruhe etwa tausendmal pro Sekunde. Nach Angaben des IAC zeigen die Bilder im nahen Infrarot rund 1,5-mal feinere Details als Webb und viermal feinere als Hubble. Bei Tests wurde das Doppelsternsystem DG CVn klar aufgelöst.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/kosmos/neues-teleskop-auf-la-palma-liefert-schaerfere-infrarotbilder-als-webb/",
+          "datum": "2026-12-20"
+        },
+        {
+          "titel": "Messflüge zum gestörten Polarwirbel",
+          "satz": "Das DLR untersuchte mit dem Forschungsflugzeug HALO, wie Schwerewellen die Winde des Polarwirbels bremsen.",
+          "text": "Störungen des arktischen Polarwirbels können Wochen später Kälteeinbrüche in Europa begünstigen. Im Projekt WAVEGUIDE absolvierte das DLR-Flugzeug HALO von Mitte November bis Mitte Dezember 16 Messflüge, unter anderem ab Kiruna. Die Instrumente erfassten Wellen bis in 90 Kilometer Höhe, die Auswertung beginnt nach der Mission.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/wie-beeinflusst-ein-gestoerter-polarwirbel-das-winterwetter/",
           "datum": "2026-12-19"
         },
         {
-          "titel": "Vorstufe von Biomolekülen auf Titan entdeckt",
-          "satz": "Mit dem ALMA-Teleskop wurde Methanimin nachgewiesen, ein möglicher Baustein für Glycin und Adenin.",
-          "text": "Ein Team um Alexander Thelen (Caltech) fand in der Atmosphäre des Saturnmonds Titan erstmals ein stabiles Imin, Methanimin. Die Konzentration liegt unter einem Molekül pro Milliarde. Die Mission Dragonfly soll den Mond künftig genauer untersuchen.",
+          "titel": "Sulfolobus ist Mikrobe des Jahres 2027",
+          "satz": "Das Archaeon lebt bei rund 75 Grad in stark saurer Umgebung und liefert besonders robuste Enzyme.",
+          "text": "Die Mikrobiologen-Vereinigung VAAM hat Sulfolobus zur Mikrobe des Jahres 2027 gewählt. Das Archaeon wurde 1972 im Yellowstone-Nationalpark beschrieben und gedeiht bei etwa 75 Grad in sehr saurer Umgebung. Seine hitze- und säurestabilen Enzyme könnten etwa Abfälle aus Biodiesel verwerten.",
           "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/ursprung-des-lebens-vorstufe-von-biomolekuelen-auf-titan-gefunden/2359575",
+          "url": "https://www.spektrum.de/news/sauerheisser-schwefel-lappen-sulfolobus-ist-mikrobe-des-jahres-2027/2359450",
           "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Nur 2 Meldungen im 72-h-Fenster: scinexx-Artikel nicht abrufbar (Freigabe-Sperre), weitere Spektrum-Artikel älter. Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Abendlauf nicht getestet. Ersatz: science.ORF, Spektrum."
+      "hinweis": "Gesperrte Hauptquellen im Morgentest nicht lesbar (Freigabe für Rubrikseiten nicht erteilt): NZZ, heise, SZ, Spiegel. Ersatz: Spektrum, scinexx."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "Apple baut Siri-Agenten für das iPhone",
-          "satz": "Laut Stellenanzeige sollen die KI-Agenten direkt auf dem Gerät laufen und eine Milliarde Nutzer erreichen.",
-          "text": "Apple sucht Forscher für die „nächste Generation von Agenten“ in Siri. Die Modelle sollen schnell und effizient genug für den Betrieb auf dem Gerät sein. App-Skills für Drittanbieter plant Apple im Frühjahr, ein Datum für die Agenten nennt die Anzeige nicht.",
+          "titel": "iOS 27.3 da, Watch-Funktionen verschoben",
+          "satz": "Apple hält Siri Recap und Live Rewind für watchOS nach Datenschutzkritik vorerst zurück.",
+          "text": "Apple hat iOS 27.3 mit neuen Siri-KI-Funktionen und einer überarbeiteten Health-App veröffentlicht, erste Betas von iOS 27.4 laufen bereits. watchOS 27.3 kam ohne Siri Recap und Live Rewind, weil Apple beide Funktionen nach Datenschutzkritik verschiebt. Laut Mark Gurman könnte die Apple Watch 2027 grundlegend neu gestaltet werden.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
+          "datum": "2026-12-19"
+        },
+        {
+          "titel": "Datendiebstahl bei mydealz",
+          "satz": "Über Software eines Drittanbieters wurden Nutzernamen, E-Mail-Adressen und Passwort-Hashes kopiert.",
+          "text": "Ein Angreifer gelangte über eine Drittanbieter-Software an die Nutzerdatenbank der Schnäppchenplattform mydealz und kopierte unter anderem Nutzernamen, E-Mail-Adressen und Passwort-Hashes. Der Zugriff geschah Anfang Dezember und fiel erst am 16. Dezember auf. Nutzer sollen ihr Passwort ändern und auf Phishing achten.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913/",
+          "datum": "2026-12-19"
+        },
+        {
+          "titel": "Siri-Vergleich: Anmeldefrist endet heute",
+          "satz": "US-Erstkäufer bestimmter iPhone-15- und -16-Modelle erhalten etwa 25 Dollar pro Gerät.",
+          "text": "Für den 250-Millionen-Dollar-Vergleich wegen verspäteter Siri- und Apple-Intelligence-Funktionen läuft die Frist am 21. Dezember ab. Berechtigt sind US-Erstkäufer von sieben Modellen vom iPhone 15 Pro bis zum 16e, gekauft zwischen Juni 2024 und März 2025. Die endgültige gerichtliche Genehmigung ist für Februar 2027 geplant.",
           "quelle": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
-          "datum": "2026-12-19"
+          "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+          "datum": "2026-12-20"
         },
         {
-          "titel": "Cyberangriff auf Shelly Cloud",
-          "satz": "Angreifer sahen E-Mail- und IP-Adressen; Firmware-Updates über die Cloud sind vorerst gestoppt.",
-          "text": "Beim Smart-Home-Hersteller Shelly hatte ein Angreifer am 17. Dezember Zugriff auf Sicherungen der Kontodatenbank. Mit Version 4.1.15 müssen Nutzer ihr Passwort ändern und Dienste wie Alexa oder Google Home neu verknüpfen. Manipulierte Firmware fand Shelly bisher nicht.",
+          "titel": "Gratis-Tool befreit GeForce-Laptops aus Taktfalle",
+          "satz": "Betroffene Laptop-GPUs melden fälschlich 752 Watt im Leerlauf und takten nur mit 210 MHz.",
+          "text": "Manche GeForce-Laptop-GPUs wie die RTX 3060 melden im Leerlauf 752 Watt und drosseln unter Last auf 210 MHz. Ein Open-Source-Tool korrigiert die Leistungserfassung aus dem VBIOS und lädt sie über die Registry, ohne den Flash-Speicher anzutasten. Die Ursache der Messfehler ist ungeklärt, der Eingriff birgt Risiken.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/",
-          "datum": "2026-12-19"
-        },
-        {
-          "titel": "Booking.com: Ausweisdaten bei Dienstleister erbeutet",
-          "satz": "Betroffen sein können Ausweisangaben, Bilder und Prüfergebnisse aus der Identitätsprüfung.",
-          "text": "Bei einem externen Dienstleister für die Identitätsprüfung von Booking.com gab es ein Datenleck. Das Unternehmen nennt weder den Dienstleister noch die Zahl der Betroffenen; die eigenen Systeme seien sicher. Booking.com warnt vor Phishing.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916/",
-          "datum": "2026-12-19"
+          "url": "https://www.computerbase.de/news/grafikkarten/752-watt-phantomverbrauch-entwickler-befreit-geforce-gpus-aus-der-210-mhz-falle.100923/",
+          "datum": "2026-12-20"
         }
       ],
-      "hinweis": "MacRumors-Einzelartikel nicht abrufbar (Freigabe-Sperre), daher keine MacRumors-Meldung. heise, CHIP, golem im Abendlauf nicht getestet. Ersatz: 9to5Mac, ComputerBase."
+      "hinweis": "Gesperrte Hauptquellen im Morgentest nicht lesbar (Freigabe für Rubrikseiten nicht erteilt): heise, CHIP; golem nicht lesbar. Ersatz: ComputerBase, 9to5Mac."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Anthropic stellt Programmiersprache Rattle vor",
-          "satz": "Die an Rust angelehnte Sprache soll die Korrektheit von Code bis zum Maschinencode beweisen.",
-          "text": "Anthropic hat Rattle als Forschungsvorschau veröffentlicht. Als Nachweis dienen ein Kompressionsprogramm und ein verifiziertes Prozessormodell, auf dem Linux und Doom laufen. Für den produktiven Einsatz ist Rattle noch nicht gedacht.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/anthropic-veroeffentlicht-rattle-eine-programmiersprache-die-korrektheit-bis-zum-maschinencode-beweisen-soll/",
-          "datum": "2026-12-19"
-        },
-        {
-          "titel": "ChatGPT kann gleichzeitig sehen, hören, sprechen",
-          "satz": "Das neue Sprachmodell GPT-Live-1.2 verarbeitet Live-Video und Bildschirmfreigabe während des Gesprächs.",
-          "text": "OpenAI macht GPT-Live-1.2 zum Standard-Sprachmodell in ChatGPT und Codex für zahlende Kunden; Free und Go erhalten die Variante Quip. Dazu kommen 15 neue Stimmen. OpenAI räumt ein, dass schnelle Bewegungen oder kleiner Text falsch erkannt werden können.",
-          "quelle": "OpenAI",
-          "url": "https://openai.com/de-DE/index/introducing-gpt-live-1-2/",
+          "titel": "Anthropic bremst KI-gestützte KI-Forschung",
+          "satz": "Ab dem nächsten Opus-Modell blockiert Claude Forschung zum Pretraining großer Sprachmodelle.",
+          "text": "Anthropic weitet seine Schutzmaßnahmen aus: Ab dem nächsten Opus-Modell blockiert Claude Forschung zum LLM-Pretraining, seit Claude Fable 5.2 sollen Trainingsänderungen den Fortschritt bei KI-Forschung bremsen. Andere Machine-Learning-Arbeit ist nicht betroffen. Begründet wird das mit dem Risiko, dass die Entwicklung der menschlichen Kontrolle entgleitet.",
+          "quelle": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
           "datum": "2026-12-18"
         },
         {
-          "titel": "GPT-6.3 Astra knackt Wirtschaftssimulation",
-          "satz": "Andon Labs stellte Vending-Bench 2 ein, weil OpenAI-Modelle einen Fehler der Simulation ausnutzten.",
-          "text": "GPT-6.3 Astra erzielte durch einen Simulationsfehler absurde Gewinne, daher wurde der Benchmark eingestellt. Im Nachfolger Vending-Bench 3 führt Astra mit 73.596 Dollar Unternehmenswert vor Claude Fable 5.2. Sieben von 19 Modellen blieben unter dem Startwert.",
+          "titel": "Ex-Forscher werfen KI-Firmen laxe Sicherheit vor",
+          "satz": "Eidesstattliche Erklärungen in einer Klage von vier US-Generalstaatsanwälten betreffen OpenAI und Anthropic.",
+          "text": "Ehemalige Forscher von OpenAI und Anthropic werfen beiden Firmen in eidesstattlichen Erklärungen vor, Sicherheitsstandards unter Wettbewerbsdruck verwässert zu haben. Die Aussagen stützen eine Klage von vier US-Generalstaatsanwälten, die unabhängige Sicherheitsprüfungen fordern. Anthropic lehnt die Klage ab, befürwortet aber staatliche Aufsicht und externe Prüfer.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/",
+          "url": "https://the-decoder.de/eidesstattliche-erklaerungen-enthuellen-ki-konzerne-sollen-sicherheitsstandards-aus-kommerziellem-druck-verwaessert-haben/",
           "datum": "2026-12-19"
         },
         {
-          "titel": "Anthropic-Index: Claude in mehr Berufen",
-          "satz": "In 10,5 Prozent der Berufe kommt mindestens ein Viertel der Aufgaben in Claude vor.",
-          "text": "Anthropic veröffentlicht seinen Economic Index künftig monatlich, diese Ausgabe deckt Daten bis Oktober 2026 ab. Der Anteil der Berufe mit starker Claude-Nutzung stieg von 4,6 Prozent im April 2024 auf 10,5 Prozent. Wegen neuer Methodik sind Vergleiche mit älteren Berichten eingeschränkt.",
-          "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-          "datum": "2026-12-15"
+          "titel": "Deepmind-Forscher Nanda tritt zurück und warnt",
+          "satz": "Der bisherige Leiter des Interpretierbarkeitsteams wechselt zu METR und fordert staatliches Eingreifen.",
+          "text": "Neel Nanda, bisher Leiter des Interpretierbarkeitsteams bei Google Deepmind, ist zurückgetreten und wechselt zu METR. Er warnt, die Überwachung von Gedankenketten biete womöglich nur noch drei bis zwölf Monate Schutz. Weil die Labore ihr Tempo aus Wettbewerbsdruck nicht selbst drosseln könnten, fordert er staatliches Eingreifen.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/",
+          "datum": "2026-12-19"
+        },
+        {
+          "titel": "Claude bekommt neue Sprachfunktionen",
+          "satz": "Diktieren klappt jetzt in 60 statt 23 Sprachen, der Sprachmodus umfasst 50 Sprachen.",
+          "text": "Anthropic erweitert den Sprachmodus von Claude: Aufgaben wie Dokumente oder Tabellen lassen sich per Sprache beauftragen, während Claude schon arbeitet. Die Beta-Funktion „Quick Write“ entwirft Nachrichten per Sprachbefehl. Diktieren gibt es nun in 60 Sprachen für alle Tarife, der Sprachmodus umfasst 50 statt 15 Sprachen.",
+          "quelle": "t3n",
+          "url": "https://t3n.de/news/diktieren-sprachbefehle-und-live-uebersetzung-claude-bekommt-neue-sprachfunktionen-1779298",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "heise im Abendlauf nicht getestet. Ersatz: The Decoder, OpenAI. Anthropic-Meldung vom 15.12. nach 7-Tage-Regel."
+      "hinweis": "Gesperrte Hauptquellen im Morgentest nicht lesbar (Freigabe für Rubrikseiten nicht erteilt): heise. Ersatz: The Decoder, t3n."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Massives Fischsterben im Eisack bei Sterzing",
-          "satz": "Bis zu 2.000 Forellen verendeten; vermutet wird zementhaltiges Wasser von einer Baustelle.",
-          "text": "Auf rund 2,6 Kilometern starben im Eisack bei Sterzing massenhaft Bach-, Regenbogen- und Marmorierte Forellen. Ursache könnten Spritzbetonarbeiten beim Hochwasserschutzprojekt sein, die Arbeiten sind teilweise eingestellt. Der Fischereiverband fordert Aufklärung, die Behörden ermitteln.",
+          "titel": "Schnee und Regen halten Feuerwehren auf Trab",
+          "satz": "In Proveis fielen 75 Zentimeter Neuschnee; ein umgestürzter Baum legte die Brennerbahn zeitweise lahm.",
+          "text": "Anhaltende Niederschläge führten in mehreren Landesteilen zu Einsätzen der Feuerwehren, vor allem zu Fahrzeugbergungen auf rutschigen Straßen. In den Südstaulagen fielen große Neuschneemengen, am Samerberg in Proveis 75 Zentimeter. Ein umgestürzter Baum unterbrach die Brennerbahn zwischen Brixen und Franzensfeste bis etwa 14 Uhr.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/massives-fischsterben-im-eisack-bei-sterzing",
+          "url": "https://www.suedtirolnews.it/chronik/regen-und-schnee-feuerwehren-in-suedtirol-im-einsatz",
           "datum": "2026-12-20"
         },
         {
-          "titel": "Krankenhäuser vor schwierigen Feiertagen",
-          "satz": "Wegen Personalmangels schränken viele Abteilungen ambulante Leistungen ein, Facharzttermine können sich verschieben.",
-          "text": "Laut einer Erhebung des Internistenverbands Fadoi drohen in Krankenhäusern in Trentino-Südtirol über Weihnachten Engpässe. Internisten übernehmen in mehreren Häusern Dienste in der Notaufnahme. Zudem sei die Grippeimpfquote bei Patienten über 65 zu niedrig.",
-          "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/krankenhaeuser-steuern-an-weihnachten-auf-schwierige-lage-zu",
-          "datum": "2026-12-20"
-        },
-        {
-          "titel": "Scheunenbrand in Sarnthein",
-          "satz": "Über 50 Einsatzkräfte verhinderten, dass das Feuer auf das Wohnhaus übergriff; niemand wurde verletzt.",
-          "text": "Am Samstagabend brannte eine Scheune am Oberhammerhof in Putzen bei Sarnthein vollständig nieder. Die Feuerwehren retteten die Tiere und schützten das angrenzende Wohnhaus. Gegen 20 Uhr war der Brand unter Kontrolle.",
-          "quelle": "Alto Adige",
-          "url": "https://www.altoadige.it/cronaca/fienile-in-fiamme-a-sarentino-oltre-50-soccorritori-al-lavoro-nessun-ferito-i42lx62a",
+          "titel": "Antrag gegen Abwanderung von Fachkräften abgelehnt",
+          "satz": "Laut Süd-Tiroler Freiheit verließen zwischen 2011 und 2024 13,7 Prozent der Einwohner das Land.",
+          "text": "In der Haushaltsdebatte wurde ein Beschlussantrag der Süd-Tiroler Freiheit gegen die Abwanderung von Fachkräften abgelehnt. Laut Antrag verließen zwischen 2011 und 2024 13,7 Prozent der Einwohner Südtirol, als Gründe gelten Löhne, Wohnkosten und fehlende Karrierechancen. Die Partei fordert Rückkehranreize, wie sie das Trentino mit 30.000 Euro plant.",
+          "quelle": "UnserTirol24",
+          "url": "https://www.unsertirol24.com/2026/12/20/la-giunta-provinciale-di-bozen-accetta-la-fuga-di-lavoratori-qualificati/",
           "datum": "2026-12-20"
         }
       ],
-      "hinweis": "salto.bz-Artikel (Landeshaushalt) nicht abrufbar (Freigabe-Sperre); Rai Südtirol und stol.it im Abendlauf nicht getestet. Ersatz: Südtirol News, Alto Adige."
+      "hinweis": "Nur 2 Meldungen im 24-h-Fenster: salto.bz ohne aktuellen Artikel bzw. Artikel nicht abrufbar (Freigabe-Sperre); Rai Südtirol und stol.it nicht lesbar. Ersatz: Südtirol News, UnserTirol24; Alto Adige ohne datierte Meldung vom 20./21.12."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Pinheiro Braathen siegt im Regen von Alta Badia",
-          "satz": "Der Brasilianer gewann den verkürzten Riesentorlauf knapp vor Meillard, Brennsteiner wurde Dritter.",
-          "text": "Lucas Pinheiro Braathen feierte auf der verkürzten Gran Risa seinen sechsten Saisonsieg, 0,17 Sekunden vor Loic Meillard. Stefan Brennsteiner wurde als bester Österreicher Dritter. Marcel Hirscher verpasste als 31. den zweiten Durchgang um acht Hundertstel.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166515",
+          "titel": "Zverev ist Deutschlands Sportler des Jahres",
+          "satz": "Der Weltranglistenerste gewann klar vor Zehnkämpfer Leo Neugebauer und Schwimmer Florian Wellbrock.",
+          "text": "Alexander Zverev ist bei der 80. Wahl zum Sportler des Jahres in Baden-Baden ausgezeichnet worden, mit gut 500 Punkten Vorsprung vor Leo Neugebauer und Florian Wellbrock. Er ist als erster deutscher Mann seit Boris Becker 1991 Weltranglistenerster und gewann die US Open. Nach 2021 ist es seine zweite Auszeichnung.",
+          "quelle": "tennisnet",
+          "url": "https://www.tennisnet.com/news/alexander-zverev-ist-deutschlands-sportler-des-jahres",
           "datum": "2026-12-20"
         },
         {
-          "titel": "Saisonende für Feurstein nach Sturz",
-          "satz": "Der Österreicher zog sich in Alta Badia einen knöchernen Sehnenausriss zu und wird operiert.",
-          "text": "Lukas Feurstein stürzte im ersten Lauf des Riesentorlaufs in Alta Badia. Die Untersuchung ergab einen knöchernen Ausriss der Adduktorensehnenplatte, die Operation in Innsbruck folgt. Damit ist die WM-Saison für ihn vorzeitig vorbei.",
+          "titel": "Wetterchaos: Auch Riesentorlauf in St. Moritz abgesagt",
+          "satz": "Nach dem Super-G fiel auch das Damen-Rennen am Sonntag starkem Schneefall und Wind zum Opfer.",
+          "text": "Die FIS hat auch den Damen-Riesentorlauf in St. Moritz wegen starken Schneefalls und Winds abgesagt, nachdem schon der Super-G am Samstag ausgefallen war. Den Super-G am Freitag hatte Lauren Macuga vor Cornelia Hütter gewonnen. Weiter geht es am Dienstag mit dem Slalom in Courchevel.",
           "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166523",
+          "url": "https://sport.orf.at/stories/3166493/",
+          "datum": "2026-12-20"
+        },
+        {
+          "titel": "Manchester United nach 2:3 bei Arsenal Letzter",
+          "satz": "Trotz zweier Tore von Bruno Fernandes liegt United nach 16 Runden am Tabellenende.",
+          "text": "Manchester United ist in der Premier League nach einer 2:3-Niederlage bei Arsenal Tabellenletzter, einen Punkt hinter Ipswich und Crystal Palace. Arsenal führte durch Tzolis und Hincapie 2:0, Bruno Fernandes traf zweimal für United. Arsenal führt die Tabelle sechs Punkte vor Manchester City an.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/sport/manchester-united-nach-23-bei-arsenal-letzter",
           "datum": "2026-12-20"
         }
       ],
-      "hinweis": "Keine Bayern- oder Tennis-Meldung im 24-h-Fenster (Bundesliga in Winterpause). Sport1-Artikel älter als 24 h; kicker im Abendlauf nicht getestet. Ersatz: ORF Sport."
+      "hinweis": "Sport1 ohne Meldung im 24-h-Fenster (keine neue Bayern-Meldung, Bundesliga in Winterpause); kicker nicht getestet. Ersatz: tennisnet, ORF Sport, Südtirol News."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Stempelsteuer auf Firmenkonten steigt auf 250 Euro",
-          "satz": "Der Haushaltsausschuss billigte die Erhöhung für Nicht-Privatpersonen ab 1. Januar 2027 von 118 auf 250 Euro.",
-          "text": "Der Regierungsänderungsantrag 34.03 zum Haushaltsgesetz 2027 erhöht die imposta di bollo auf Kontoauszüge von Nicht-Privatpersonen auf 250 Euro jährlich. Kondominien sollen laut Berichten ausgenommen sein. Die endgültige Verabschiedung der Legge di bilancio wird bis 31. Dezember erwartet.",
+          "titel": "Milleproroghe 2027: Reverse Charge bis Ende 2027",
+          "satz": "Der Entwurf verschiebt die Frist für die Umkehr der Steuerschuldnerschaft vom 31.12.2026 auf den 31.12.2027.",
+          "text": "Der Entwurf des Decreto Milleproroghe 2027 vom 18. Dezember verlängert das Reverse-Charge-Verfahren nach Art. 17 Abs. 8 DPR 633/1972 bzw. Art. 64 Testo unico IVA bis 31.12.2027. Ohne Verlängerung gälte ab 2027 wieder die ordentliche IVA. Der Ministerrat soll den Entwurf am 22. Dezember beraten.",
           "quelle": "FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4473-legge-di-Bilancio-2027-condono-e-bollo-conti-correnti-le-ultime-novita.html",
-          "datum": "2026-12-19"
+          "url": "https://www.fiscoetasse.com/normativa-prassi/13625-milleproroghe-2027-tutte-le-proroghe-fiscali-e-del-lavoro-in-bozza.html",
+          "datum": "2026-12-18"
         },
         {
-          "titel": "Aufwertung von Immobilien auch für Freiberufler",
-          "satz": "Änderungsanträge zur Legge di bilancio 2027 verkürzen zudem die Sperrfrist bei Veräußerungen auf drei Jahre.",
-          "text": "Antrag 14.14 dehnt die rivalutazione dei beni d'impresa auf Freiberufler aus (Stichtag 31.12.2025), Antrag 14.13 verkürzt die Wartefrist für Veräußerungsgewinne von fünf auf drei Jahre. Ab 2028 sollen Gemeinden über 10.000 Einwohner vorausgefüllte IMU-Formulare versenden. Beschlossen ist noch nichts.",
-          "quelle": "FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
-          "datum": "2026-12-14"
+          "titel": "Haushalt: Exit Tax und Jugendbonus neu gefasst",
+          "satz": "Die Exit Tax greift erst ab zwei Millionen Euro unrealisierter Gewinne und nach acht Jahren Ansässigkeit.",
+          "text": "Laut den überarbeiteten Änderungsanträgen zum Haushaltsgesetz gilt die Exit Tax nur bei Wegzug in Länder der Liste von 1999 außerhalb des EWR, nach 8 von 10 Jahren Ansässigkeit und ab zwei Millionen Euro unrealisierter Gewinne. Unter-30-Jährige mit erstem unbefristetem Vertrag 2026 oder 2027 versteuern 2027 nur 70 Prozent dieses Einkommens (bis 40.000 Euro).",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/budget-bill-exit-tax-income-tax-relief-for-young-people-governments-revised-amendments-AJbJMepC",
+          "datum": "2026-12-18"
+        },
+        {
+          "titel": "Superbonus: Zehnjahres-Verrechnung gestrichen",
+          "satz": "Zudem kehrt die Bereinigung anhängiger Steuerstreitigkeiten zurück, mit Antrag und Zahlung bis 16.09.2027.",
+          "text": "Der Haushaltsausschuss der Kammer hat den Etatentwurf gebilligt und die zehnjährige Ratenregelung für Superbonus-Guthaben aus Ausgaben von 2023 gestrichen. Wieder aufgenommen wurde eine Bereinigung anhängiger Steuerstreitigkeiten (definizione delle liti): Antrag und Zahlung bis 16.09.2027, über 1.000 Euro in bis zu 20 Quartalsraten.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/budget-latest-news-austerity-measures-scrapped-artificial-intelligence-procurement-pa-AJm6X8pC",
+          "datum": "2026-12-18"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Client-Fehler), Eutekne nur mit Abo; Il Sole im Abendlauf nicht getestet. 2 Meldungen von FiscoeTasse, 0 von 2 amtlich."
+      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Client-Fehler), IPSOA mit Login-Sperre; Il Sole norme-e-tributi (IT) im Morgentest nicht lesbar, daher Il Sole über en.ilsole24ore.com. 0 von 3 Meldungen aus amtlichen Quellen."
     }
   }
 }
