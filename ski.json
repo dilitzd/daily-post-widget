@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-20T22:56:21+01:00",
+  "updated": "2026-12-21T22:56:15+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
+      {
+        "datum": "2026-12-21",
+        "ort": "Alta Badia",
+        "land": "ITA",
+        "disziplin": "Slalom",
+        "wettbewerb": "Weltcup",
+        "url": "https://www.hersfelder-zeitung.de/sport/sport-mix/slalom-in-alta-badia-meillarc-gewinnt-schnee-drama-strasser-enttaeuscht-zr-94647854.html",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Loïc Meillard",
+            "nation": "SUI",
+            "zeit": "1:42,65"
+          },
+          {
+            "rang": 2,
+            "name": "Clément Noël",
+            "nation": "FRA",
+            "rueckstand": "+0,48"
+          },
+          {
+            "rang": 3,
+            "name": "Eduard Hallberg",
+            "nation": "FIN",
+            "rueckstand": "+0,56"
+          }
+        ]
+      },
       {
         "datum": "2026-12-20",
         "ort": "Alta Badia",
@@ -142,52 +170,6 @@
             "rueckstand": "+1,87"
           }
         ]
-      },
-      {
-        "datum": "2026-12-06",
-        "ort": "Beaver Creek",
-        "land": "USA",
-        "disziplin": "Riesenslalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Marco Odermatt",
-            "nation": "SUI",
-            "zeit": "2:26,55"
-          },
-          {
-            "rang": 2,
-            "name": "Lucas Pinheiro Braathen",
-            "nation": "BRA",
-            "rueckstand": "+0,64"
-          },
-          {
-            "rang": 3,
-            "name": "Loïc Meillard",
-            "nation": "SUI",
-            "rueckstand": "+0,82"
-          },
-          {
-            "rang": 4,
-            "name": "Raphael Haaser",
-            "nation": "AUT",
-            "rueckstand": "+1,20"
-          },
-          {
-            "rang": 5,
-            "name": "Thibaut Favrot",
-            "nation": "FRA",
-            "rueckstand": "+1,40"
-          },
-          {
-            "rang": 6,
-            "name": "Anton Grammel",
-            "nation": "GER",
-            "rueckstand": "+1,82"
-          }
-        ],
-        "url": "https://watson.ch/sport/liveticker/640395382-ski-alpin-der-riesenslalom-von-beaver-creek-mit-marco-odermatt-live"
       }
     ],
     "gesamt": [
@@ -195,7 +177,7 @@
         "rang": 1,
         "name": "Lucas Pinheiro Braathen",
         "nation": "BRA",
-        "punkte": 680
+        "punkte": 716
       },
       {
         "rang": 2,
@@ -207,11 +189,11 @@
         "rang": 3,
         "name": "Loïc Meillard",
         "nation": "SUI",
-        "punkte": 380
+        "punkte": 480
       }
     ],
-    "gesamt_stand": "2026-12-20",
-    "gesamt_url": "https://www.kicker.de/wintersport-live/ski-alpin/weltcupstaende/to16785/ski-alpin-2026-2027/weltcupstaende/"
+    "gesamt_stand": "2026-12-21",
+    "gesamt_url": "https://www.laola1.at/de/red/wintersport/ski-alpin/weltcup-herren/weltcupstand-aktuell--braathen-mit-plus-trotz-slalom-patzer/"
   },
   "damen": {
     "rennen": [
