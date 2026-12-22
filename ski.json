@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:56:15+01:00",
+  "updated": "2026-12-22T22:55:03+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
@@ -198,6 +198,76 @@
   "damen": {
     "rennen": [
       {
+        "datum": "2026-12-22",
+        "ort": "Courchevel",
+        "land": "FRA",
+        "disziplin": "Slalom",
+        "wettbewerb": "Weltcup",
+        "url": "https://www.ski-nordique.net/coupe-du-monde-courchevel-2026-resultats-et-suivi-live-slalom-dames/",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Lara Colturi",
+            "nation": "ALB",
+            "zeit": "1:36,12"
+          },
+          {
+            "rang": 2,
+            "name": "Camille Rast",
+            "nation": "SUI",
+            "rueckstand": "+1,07"
+          },
+          {
+            "rang": 3,
+            "name": "Katharina Truppe",
+            "nation": "AUT",
+            "rueckstand": "+1,15"
+          },
+          {
+            "rang": 4,
+            "name": "Emma Aicher",
+            "nation": "GER",
+            "rueckstand": "+1,18"
+          },
+          {
+            "rang": 5,
+            "name": "Anna Swenn Larsson",
+            "nation": "SWE",
+            "rueckstand": "+1,28"
+          },
+          {
+            "rang": 6,
+            "name": "Zrinka Ljutić",
+            "nation": "CRO",
+            "rueckstand": "+1,43"
+          },
+          {
+            "rang": 7,
+            "name": "Marion Chevrier",
+            "nation": "FRA",
+            "rueckstand": "+1,45"
+          },
+          {
+            "rang": 8,
+            "name": "Lena Dürr",
+            "nation": "GER",
+            "rueckstand": "+1,54"
+          },
+          {
+            "rang": 9,
+            "name": "Dzenifera Germane",
+            "nation": "LAT",
+            "rueckstand": "+1,67"
+          },
+          {
+            "rang": 9,
+            "name": "Paula Moltzan",
+            "nation": "USA",
+            "rueckstand": "+1,67"
+          }
+        ]
+      },
+      {
         "datum": "2026-12-13",
         "ort": "Beaver Creek",
         "land": "USA",
@@ -300,51 +370,6 @@
           }
         ],
         "url": "https://www.queenatletica.com/camille-rast-trionfa-nello-slalom-di-killington-classifica-e-highlights/"
-      },
-      {
-        "datum": "2026-11-28",
-        "ort": "Killington",
-        "land": "USA",
-        "disziplin": "Riesenslalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Alice Robinson",
-            "nation": "NZL",
-            "zeit": "2:03,02"
-          },
-          {
-            "rang": 2,
-            "name": "Mikaela Shiffrin",
-            "nation": "USA",
-            "rueckstand": "+0,11"
-          },
-          {
-            "rang": 3,
-            "name": "Paula Moltzan",
-            "nation": "USA",
-            "rueckstand": "+0,54"
-          },
-          {
-            "rang": 4,
-            "name": "Zrinka Ljutić",
-            "nation": "CRO",
-            "rueckstand": "+0,67"
-          },
-          {
-            "rang": 5,
-            "name": "Camille Rast",
-            "nation": "SUI",
-            "rueckstand": "+0,91"
-          },
-          {
-            "rang": 6,
-            "name": "Jana Fritz",
-            "nation": "GER"
-          }
-        ],
-        "url": "https://skiracing.com/alice-robinson-edges-shiffrin-by-0-11-in-killington-giant-slalom/"
       }
     ],
     "gesamt": [
