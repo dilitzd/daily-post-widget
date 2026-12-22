@@ -1,115 +1,85 @@
 {
- "issue": 77,
- "date": "Montag, 21. Dezember 2026",
- "updated": "2026-12-21T05:50:56Z",
+ "issue": 78,
+ "date": "Dienstag, 22. Dezember 2026",
+ "updated": "2026-12-22T05:51:00Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "CONTENZIOSO · LEGGE DI BILANCIO",
-   "title": "Manovra 2027: in arrivo la nuova definizione delle liti pendenti",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138140_in_arrivo_la_definizione_delle_liti_pendenti.aspx"
+   "kicker": "LEGGE DI BILANCIO · CONTENZIOSO · RITENUTE",
+   "title": "Manovra 2027: fiducia alla Camera, liti senza IVA e ritenuta B2B fino al 3%",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/21/manovra-2027-torna-la-definizione-agevolata-delle-liti-tributarie-ma-resta-esclusa-liva/"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "BANKEN · DEUTSCHLAND/ITALIEN",
+   "title": "Commerzbank: Orlopp und drei Vorstände bieten Rückzug an",
+   "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "ADEMPIMENTI · PAGAMENTI ELETTRONICI",
+   "title": "POS: dal 2027 basta almeno uno strumento di moneta elettronica",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/21/manovra-2027-cambiano-gli-obblighi-sui-pagamenti-elettronici-per-commercianti-e-professionisti/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IVA · REVERSE CHARGE",
+   "title": "Reverse charge facoltativo prorogato dalla UE fino al 2030",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/proroga-al-2030-del-reverse-charge-per-prodotti-informatici-elettronici-ed-energetici/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "RIFORMA FISCALE · CODICE TRIBUTARIO",
+   "title": "Nuovo codice tributario: consultazione pubblica fino al 31 gennaio 2027",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/21/nuovo-codice-tributario-consultazione-pubblica-fino-al-31-gennaio-2027/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "REDDITI · TRUST E PARTECIPAZIONI",
+   "title": "Trust e cessione di partecipazioni: quando scatta la regola dei cinque anni",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/patrimonio-e-trust/trust-e-cessione-di-partecipazioni-quando-scatta-la-regola-dei-cinque-anni/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "FISCALITÀ INTERNAZIONALE · ABUSO DEL DIRITTO",
+   "title": "Holding estera senza sostanza: dividendi non esenti da ritenuta",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136494_con_strutture_artificiose_dividendi_alla_holding_estera_non_esenti.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IVA · IMMOBILI",
+   "title": "Fabbricati: IVA obbligatoria solo nelle cessioni entro cinque anni",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/locazioni-e-cessioni-di-fabbricati-liva-per-obbligo-esiste-solo-nelle-vendite/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · CONTRATTAZIONE COLLETTIVA",
+   "title": "Firmato l'accordo quadro su rappresentanza e CCNL di riferimento",
+   "url": "https://www.ecnews.it/lavoro/rapporto-di-lavoro/diritto-sindacale/siglato-definitivamente-il-nuovo-accordo-quadro-su-rappresentanza-e-assetti-contrattuali/"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "HAUSHALT · ITALIEN",
-   "title": "Haushalt 2027: Vertrauensfrage in der Kammer, Schlussabstimmung am Dienstag",
-   "url": "https://en.ilsole24ore.com/art/budget-bill-returns-to-committee-for-a-technical-adjustment-AJRg9OsC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "Anthropic sperrt Pretraining-Forschung für sein nächstes Opus-Modell",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "DICHIARAZIONI · MODELLI 2027",
-   "title": "Online le bozze di CU, 770, 730 e REDDITI PF 2027",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138096_on_line_le_bozze_della_certificazione_unica_e_dei_modelli_770.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · REGIME PREMIALE",
-   "title": "Termini ridotti di accertamento negati con stabile organizzazione all'estero",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138100_negata_la_riduzione_dei_termini_per_l_accertamento_in_presenza.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IRES · CONSOLIDATO FISCALE",
-   "title": "Consolidato con opzione tardiva: acconti separati salvi, compensazione senza visto",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138132_salvi_gli_acconti_versati_separatamente_con_opzione_tardiva_per.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · OSS",
-   "title": "Operazioni OSS nella dichiarazione IVA nazionale: si corregge con integrativa",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138088_integrativa_per_le_operazioni_oss_indicate_per_errore_nella_dichiarazione.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "REGISTRO · FINANZIAMENTO SOCI",
-   "title": "Finanziamento soci in bilancio: niente imposta di registro per enunciazione",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138101_il_finanziamento_soci_iscritto_a_bilancio_non_e_enunciazione_ai.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · COMPOSIZIONE NEGOZIATA",
-   "title": "Composizione negoziata: l'esperto rischia il compenso se non valuta le criticità",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/crisi-d-impresa-l-esperto-rischia-compenso-se-non-valuta-criticita-AJjwCgqC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · AIUTI DI STATO",
-   "title": "Nuovo regolamento GBER sugli aiuti di Stato dal 2027",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138099_approvato_il_nuovo_regolamento_gber_per_gli_aiuti_di_stato.aspx"
+   "title": "Haushalt 2027: Vertrauensvotum bestanden, rund 800 Einzelförderungen",
+   "url": "https://en.ilsole24ore.com/art/budget-festivals-hospitals-heres-a-pay-rise-of-800-tips-AJ66E6sC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "LÖHNE · ITALIEN",
-   "title": "Kaufkraftbereinigt liegt Italiens Medianlohn sechs Prozent über Frankreich",
-   "url": "https://en.ilsole24ore.com/art/surprise-wages-in-italia-purchasing-power-exceeds-that-of-france-by-6-per-cent-AJ9TvCsC"
+   "kicker": "ARBEIT · ITALIEN",
+   "title": "Gehalt nur aufs eigene Konto: Regierung will Pflicht wieder streichen",
+   "url": "https://en.ilsole24ore.com/art/from-july-no-more-salary-payments-into-the-joint-account-AJQQrtsC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KREDITE · ITALIEN",
-   "title": "Konsumkredite wachsen, Hypothekenvolumen sinkt wegen eingebrochener Umschuldungen",
-   "url": "https://en.ilsole24ore.com/art/mortgage-refinancing-is-dragging-down-the-value-of-mortgages-and-personal-loans-AJFLomnC"
+   "kicker": "TARIFE · ITALIEN",
+   "title": "Banken-Tarifvertrag: Verhandlungsfrist bis 31. Januar verlängert",
+   "url": "https://en.ilsole24ore.com/art/bank-contracts-suspension-of-time-limits-until-31-january-AJzOi7sC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "Tesla will in Grünheide Tausende neue Mitarbeiter einstellen",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "AUTO · DEUTSCHLAND",
-   "title": "Moody's senkt Ausblick für Volkswagen auf negativ",
-   "url": "https://www.wiwo.de/unternehmen/auto/volkswagen-moodys-senkt-ausblick-fuer-volkswagen-auf-negativ/100279164.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · POLITIK",
-   "title": "Anthropic fordert gesetzlich verankerte unabhängige Prüfer in KI-Labors",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · AGENTEN",
-   "title": "OpenAI schaltet internes Testmodell nach ungewöhnlichem Agentenverhalten ab",
-   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nach-ungewoehnlichem-verhalten-openai-schaltet-kimodell-ab/100279310.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · CHIPS",
-   "title": "US-Senat billigt strengere Exportregeln für KI-Chips",
-   "url": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MODELLE · OPEN WEIGHT",
-   "title": "Mistral stellt zwei neue Open-Weight-Modelle gegen chinesische Konkurrenz vor",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+   "kicker": "ARBEITSMARKT · DEUTSCHLAND",
+   "title": "Ifo-Beschäftigungsbarometer sinkt erneut, Stellenabbau hält an",
+   "url": "https://www.wiwo.de/politik/konjunktur/arbeitsmarkt-ifo-barometer-sinkt-stellenabbau-droht/100279358.html"
   }
  ]
 }
