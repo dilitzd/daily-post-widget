@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:02:38+01:00",
+  "updated": "2026-12-22T18:43:59+01:00",
   "zitat": {
     "text": "Wozu leben wir, wenn nicht, um einander das Leben weniger schwer zu machen?",
     "original": "What do we live for, if it is not to make life less difficult to each other?",
@@ -125,7 +125,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Morgen-Test nicht prüfbar (Freigabe ausstehend). Il Sole über en.ilsole24ore.com (Artikel per Suche). Ersatz: ORF."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
@@ -163,7 +163,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Morgen-Test nicht prüfbar (Freigabe ausstehend). Il Sole über en.ilsole24ore.com. Ersatz: Handelsblatt (freier Vorspann), ANSA."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
@@ -201,7 +201,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Morgen-Test nicht prüfbar (Freigabe ausstehend). Ersatz: science.ORF, Spektrum, scinexx (Artikel per Suche)."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "technik": {
       "titel": "Technik",
@@ -239,7 +239,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "heise und CHIP im Morgen-Test nicht prüfbar (Freigabe ausstehend). Ersatz: 9to5Mac, ComputerBase."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
@@ -277,7 +277,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "heise im Morgen-Test nicht prüfbar (Freigabe ausstehend). Anthropic-Meldung über Suche geöffnet. Ergänzend: The Decoder, MIT Technology Review."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "suedtirol": {
       "titel": "Südtirol",
@@ -315,7 +315,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "salto.bz nicht abrufbar (Freigabe ausstehend); Rai Südtirol und stol.it im Morgen-Test nicht prüfbar. Ersatz: UnserTirol24, Alto Adige, Südtirol News."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "sport": {
       "titel": "Sport",
@@ -353,7 +353,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "kicker im Morgen-Test nicht prüfbar (Freigabe ausstehend). Sport1 über Suche. Ersatz: ORF Sport, tennisnet."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     },
     "steuern": {
       "titel": "Steuern",
@@ -391,7 +391,7 @@
           "datum": "2026-12-21"
         }
       ],
-      "hinweis": "Agenzia delle Entrate, FiscoOggi und MEF nicht abrufbar (Freigabe ausstehend bzw. Seitenfehler), Il Sole Norme e tributi im Morgen-Test nicht prüfbar. Ersatz: ItaliaOggi, Eutekne (freier Anfang), FiscoeTasse; 0 von 4 aus amtlichen Quellen."
+      "hinweis": "Abendlauf 22.12.: keine Haupt- oder Ersatzquelle abrufbar (Abruf-Freigabe im unbeaufsichtigten Lauf nicht erteilt); Meldungen aus dem Morgenlauf übernommen."
     }
   }
 }
