@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:06:47+01:00",
+  "updated": "2026-12-23T18:50:41+01:00",
   "zitat": {
     "text": "Religion ist für mich Wissenschaft, und Wissenschaft ist Religion.",
     "original": "Religion to me is science, and science is religion.",
@@ -93,297 +93,305 @@
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Eisenkot da Trump, Iran in cima all'agenda",
-          "satz": "Trump accusa Netanyahu di voler sabotare il nuovo governo israeliano guidato da Gadi Eisenkot.",
-          "text": "Il premier israeliano Gadi Eisenkot è volato in Florida per il primo incontro con Donald Trump, con l'Iran al primo posto. Trump ha detto ad Axios che Netanyahu cerca di sabotare il nuovo governo. Eisenkot vuole chiedere di prolungare di cinque-dieci anni gli aiuti militari Usa, in scadenza a fine 2028.",
+          "titel": "Trump: Nessun nuovo attacco all'Iran a breve",
+          "satz": "Il presidente sostiene però la richiesta israeliana di accelerare il disarmo di Hamas.",
+          "text": "A Mar-a-Lago Trump ha detto al premier israeliano Eisenkot di non pensare a nuovi raid immediati contro l'Iran. Se Hamas non disarma, sarebbe però disposto a sostenere un'offensiva israeliana. Ha inoltre accusato Netanyahu di voler sabotare il nuovo governo.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/eiseknot-trump-is-israels-greatest-friend-interview-on-iran-AJ1uUytC",
-          "datum": "2026-12-22"
+          "url": "https://en.ilsole24ore.com/art/trump-and-eisenkot-no-immediate-plans-for-new-attacks-on-iran-AJGXWquC",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Kushner all'Europa: intesa con Mosca o niente sostegno",
-          "satz": "Senza un accordo europeo con la Russia, gli Usa non difenderebbero l'Ucraina nel dopoguerra.",
-          "text": "Secondo Politico, l'inviato Usa Jared Kushner chiede all'Europa un nuovo quadro di sicurezza concordato con la Russia, altrimenti Washington non parteciperà alla difesa dell'Ucraina dopo la guerra. Oltre 60 parlamentari Usa chiedono invece di vendere almeno 100 F-16 a Kiev. L'ex comandante Valery Zaluzhny ha presentato le dimissioni da ambasciatore.",
+          "titel": "Francia, presidenziali anticipate all'11 aprile",
+          "satz": "Il ballottaggio si terrà il 25 aprile, una settimana prima del previsto.",
+          "text": "L'Eliseo ha anticipato le presidenziali di una settimana: primo turno l'11 aprile, ballottaggio il 25. Così il secondo turno non cadrà subito dopo le manifestazioni del Primo maggio. Le date originarie erano state criticate dalla maggior parte dei partiti.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/ukraine-latest-news-kushners-ultimatum-to-europe-either-an-agreement-with-russia-or-an-end-to-us-support-for-kyiv-AJOcmxtC",
-          "datum": "2026-12-22"
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_23.12.2026_16.20_44910449",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "IWF gibt Ukraine weitere 1,6 Milliarden Dollar",
-          "satz": "Damit steigen die Auszahlungen aus dem vierjährigen Kreditprogramm auf rund 3,9 Milliarden Dollar.",
-          "text": "Der Internationale Währungsfonds hat der Ukraine nach zwei abgeschlossenen Programmprüfungen rund 1,6 Milliarden Dollar bewilligt, als Reaktion auf russische Angriffe auf die Infrastruktur. Insgesamt flossen damit etwa 3,9 Milliarden Dollar. Der IWF erwartet, dass die ukrainische Wirtschaft 2026 um 0,8 und 2027 um ein Prozent schrumpft.",
-          "quelle": "ORF",
-          "url": "https://orf.at/stories/3451809/",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Merz lehnt Kommission zum AfD-Verbot ab",
-          "satz": "Der Bundesrat hatte eine Prüfkommission von Bund und Ländern zuvor mit breiter Mehrheit gefordert.",
-          "text": "Bundeskanzler Friedrich Merz hat im Podcast „Machtwechsel“ eine gemeinsame Arbeitsgruppe von Bund und Ländern zur Prüfung eines AfD-Verbots ausgeschlossen. Der Bundesrat hatte sie am Freitag mit breiter Mehrheit beschlossen. Bei der Explosion in der serbischen Sprengstofffabrik Baric hält Merz einen Zusammenhang mit dem Ukraine-Krieg für naheliegend.",
+          "titel": "Milei: 120 Milliarden Dollar gegen Destabilisierung",
+          "satz": "Argentiniens Präsident warnt in seiner Jahresbotschaft all jene, die gegen das Land wetten.",
+          "text": "Javier Milei sagt, Argentinien werde 2027 über mehr als 120 Milliarden Dollar verfügen, um Destabilisierungsversuche abzuwehren. Er verteidigt seinen harten Sparkurs, ohne den Hyperinflation gedroht hätte. Für 2027 verspricht er sinkende Inflation und steigende Löhne.",
           "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-          "datum": "2026-12-22"
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/milei-nel-2027-120-miliardi-contro-ogni-tentativo-destabilizzatore_47a85353-bb92-4972-bd85-27866853451f.html",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Peru ruft Strom-Notstand ab Januar aus",
+          "satz": "Hitze, El Niño und Klimageräte treiben den Stromverbrauch stark nach oben.",
+          "text": "Präsidentin Keiko Fujimori kündigt für das Stromsystem den Notstand an, der ab 1. Januar vier bis fünf Monate gelten soll. Der Verbrauch ist landesweit um 10 bis 14 Prozent gestiegen. Netzbetreiber dürfen dann zusätzliche Erzeuger zuschalten.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/peru-fujimori-annuncia-emergenza-elettrica-dal-primo-gennaio-2027_de616b0b-ba76-45be-abd3-7a723505f81e.html",
+          "datum": "2026-12-23"
         }
       ],
-      "hinweis": "Gesperrt bzw. ohne Freigabe nicht abrufbar: Il Sole (ital. Ausgabe), Spiegel, NZZ, Süddeutsche, Economist; Il Sole aus der englischen Ausgabe, ergänzt durch ORF und ANSA."
+      "hinweis": "Gesperrt bzw. nicht abrufbar: Il Sole (ital. Ausgabe), tagesschau, Deutschlandfunk. Il Sole aus der englischen Ausgabe, ergänzt durch ANSA."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Manovra, sì della Camera: ora tocca al Senato",
-          "satz": "Via libera con 210 sì e 139 no; il secondo scaglione Irpef sale a 55.000 euro.",
-          "text": "La Camera ha approvato la legge di bilancio con 210 voti favorevoli e 139 contrari, il testo passa al Senato. Il secondo scaglione Irpef al 33% viene esteso da 50.000 a 55.000 euro, il fondo sanitario cresce di quasi 2,9 miliardi nel 2027. La Tobin tax raddoppia dallo 0,4 allo 0,8%.",
+          "titel": "Mps, i grandi soci verso l'offerta Intesa",
+          "satz": "Delfin ed Edizione sono tra i primi grandi azionisti pronti ad aderire all'Opas.",
+          "text": "Intesa Sanpaolo ha alzato la parte in contanti dell'offerta su Mps da 1,25 a 1,55 euro per azione, definendola definitiva. Delfin, con il 17,6%, ed Edizione risultano tra i primi soci ad aderire. Il concambio resta di 1,664 azioni Intesa.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/budget-bill-final-approval-by-the-chamber-of-deputies-employment-business-pensions-and-healthcare-key-measures-AJRMF5tC",
+          "url": "https://en.ilsole24ore.com/art/mps-benetton-and-delfin-first-major-acceptances-of-the-public-takeover-bid-AJuxsltC",
           "datum": "2026-12-22"
         },
         {
-          "titel": "Banca Ifis cede Npl per un miliardo",
-          "satz": "Esclusiva su circa il 75% del portafoglio di crediti deteriorati e sulla piattaforma di gestione.",
-          "text": "Il cda di Banca Ifis ha concesso a Hoist Finance e Hipoges l'esclusiva per circa il 75% del portafoglio Npl e la piattaforma di gestione, per un miliardo di euro. L'operazione copre quasi tutte le posizioni su cui la Banca d'Italia aveva chiesto rettifiche. La firma è attesa entro il primo trimestre 2027, la chiusura entro fine 2027.",
+          "titel": "Ex Ilva, ok al piano per Taranto",
+          "satz": "Il governo approva gli investimenti per il rilancio industriale dell'area tarantina.",
+          "text": "Il Consiglio dei ministri ha approvato il piano di investimenti per la riconversione industriale di Taranto. Prevede otto linee di progetto, tra cui decarbonizzazione, porti, aerospazio e intelligenza artificiale. Un punto centrale è la riqualificazione dei lavoratori dell'ex Ilva e dell'indotto.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/banca-ifis-hoist-finance-secures-exclusive-deal-to-sell-75-per-cent-of-npl-portfolio-for-1-billion-AJadHcuC",
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_22.12.2026_19.34_614",
           "datum": "2026-12-22"
         },
         {
-          "titel": "S&P declassa Nvidia, il titolo perde il 5%",
-          "satz": "Il rating scende da AA ad AA- per i rischi legati ai controlli sull'export.",
-          "text": "S&P Global ha abbassato il rating a lungo termine di Nvidia da AA ad AA-. Le basi finanziarie restano solide, ma possibili violazioni dei controlli sull'export e le indagini in corso sono un rischio. L'agenzia segnala anche carenze nella supervisione del management; dopo l'annuncio il titolo ha perso il 5%.",
+          "titel": "Bitcoin, rally sopra i 49.000 dollari",
+          "satz": "Il mercato apprezza un report di Anthropic sulla resistenza dei portafogli digitali.",
+          "text": "Il Bitcoin ha superato i 49.000 dollari, con un rialzo di oltre l'8%, per poi ripiegare verso 47.200. A sostenerlo è stato uno studio di Anthropic sulla resistenza dei portafogli al calcolo quantistico. Zcash è salito di oltre il 30%.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/nvidia-sp-cuts-share-rating-by-5-per-cent-AJz3BbuC",
-          "datum": "2026-12-22"
+          "url": "https://en.ilsole24ore.com/radiocor/nRC_23.12.2026_08.46_14710147",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "EZB: Cyberangriffe auf Banken verdoppelt",
-          "satz": "EZB-Aufseherin Anneli Tuominen rät, für Notfälle etwas Bargeld zu Hause zu haben.",
-          "text": "Die von Banken an die EZB gemeldeten IT-Vorfälle sind 2026 laut Aufseherin Anneli Tuominen von 45 auf 90 gestiegen. Sie empfiehlt eine kleine Bargeldreserve zu Hause, um bei Störungen zahlen zu können. Zudem fordert sie eine europäische Behörde gegen systemische Cyberangriffe und eine europäische Cloud für Banken.",
-          "quelle": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/bce-raddoppiati-cyberattacchi-a-banche-tenere-piccola-riserva-contanti_c87e8b7e-559c-4061-801b-3a623433e6ca.html",
+          "titel": "Nvidia-Chef Huang regelt seine Nachfolge",
+          "satz": "Ein Übergangsteam soll bei seinem plötzlichen Ausfall die Führung übernehmen.",
+          "text": "Jensen Huang hat Management und Verwaltungsrat einen schriftlichen Nachfolgeplan vorgelegt. Ein Team aus Finanzchef sowie Vertriebs- und Lieferkettenleitung würde im Notfall übernehmen. Kandidaten sollen idealerweise ein Jahr vor seinem Ausscheiden geprüft werden.",
+          "quelle": "ORF",
+          "url": "https://orf.at/stories/3451811/",
           "datum": "2026-12-22"
         }
       ],
-      "hinweis": "Gesperrt bzw. ohne Freigabe nicht abrufbar: Il Sole (ital. Ausgabe), NZZ, Süddeutsche, Economist, WSJ; Handelsblatt hinter Bezahlschranke. Il Sole aus der englischen Ausgabe, ergänzt durch ANSA."
+      "hinweis": "Gesperrt bzw. nicht abrufbar: Il Sole (ital. Ausgabe), tagesschau; gesperrte Hauptquellen im Abendlauf übersprungen. Il Sole aus der englischen Ausgabe, ergänzt durch ORF."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "HPV-Impfung lässt Krebsfälle deutlich sinken",
-          "satz": "In Skandinavien und England gingen die Fälle bei jungen Frauen um bis zu 90 Prozent zurück.",
-          "text": "Länder mit genauer Impferfassung bestätigen einen starken Rückgang von Gebärmutterhalskrebs durch die HPV-Impfung, bei jungen Frauen um bis zu 90 Prozent. In Österreich halbierten sich bei unter 30-Jährigen die Konisationen in acht Jahren. Die Impfrate liegt dort aber kaum über 50 Prozent, die WHO strebt bis 2030 90 Prozent an.",
-          "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238730/",
+          "titel": "Supraleiter funktioniert nahe null Grad",
+          "satz": "Ein Material aus Wasserstoff, Lanthan und Scandium leitet bei 270 Kelvin widerstandsfrei.",
+          "text": "Ein Team der Jilin-Universität hat einen neuen Rekord bei der Supraleitung erreicht, den zwei weitere Labore bestätigten. Der Haken: Das Material entsteht nur unter millionenfach höherem Druck als dem Luftdruck. Praktische Anwendungen sind deshalb vorerst unwahrscheinlich.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/hochtemperatur-supraleiter-durchbruch-in-der-supraleitungsforschung/2359362",
           "datum": "2026-12-22"
         },
         {
-          "titel": "Trockengürtel der Erde schon 3,4 Milliarden Jahre alt",
-          "satz": "Magnetische Spuren in australischen Gesteinen deuten auf eine sehr frühe Hadley-Zirkulation hin.",
-          "text": "Forscher um Alec Brenner von der Yale University bestimmten an Gesteinen aus dem Pilbara-Kraton deren damalige geografische Breite. Daraus schließen sie, dass die Hadley-Zirkulation schon vor 3,4 Milliarden Jahren existierte, obwohl die Erde schneller rotierte. Die Trockengürtel lagen demnach etwa zwischen 10 und 29 Grad Breite.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/geowissen/trockenguertel-der-erde-existieren-wohl-seit-34-milliarden-jahren/",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Extremes Pulsarpaar testet Einsteins Relativitätstheorie",
-          "satz": "Zwei Neutronensterne umkreisen sich alle 79 Tage auf der exzentrischsten bekannten Bahn.",
-          "text": "Mit dem chinesischen Radioteleskop FAST entdeckten Forscher den Pulsar PSR J0653+0443, der mit einem zweiten Neutronenstern ein Doppelsystem bildet. Die Bahn hat eine Exzentrizität von 0,9924, ein Rekord für solche Systeme. Bei jeder Annäherung sollten Gravitationswellenausbrüche entstehen, die erst ein künftiges Observatorium messen könnte.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/kosmos/pulsarsystem-mit-extremer-umlaufbahn-ermoeglicht-neue-ueberpruefung-der-relativitaetstheorie/",
+          "titel": "OpenAI meldet Beweis eines Millennium-Problems",
+          "satz": "Die rund 900 Seiten zur Birch-Swinnerton-Dyer-Vermutung müssen Fachleute erst prüfen.",
+          "text": "OpenAI hat mit Sprachmodellen nach eigenen Angaben die Birch-Swinnerton-Dyer-Vermutung für elliptische Kurven bewiesen. Sie zählt zu den sieben Millennium-Problemen der Mathematik. Neben dem Text liegt eine maschinenprüfbare Lean-Fassung vor.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796",
           "datum": "2026-12-21"
         },
         {
-          "titel": "28 Prozent glauben an „geheime Weltregierung“",
-          "satz": "Das Vertrauen in die Wissenschaft liegt laut ÖAW-Barometer dennoch bei 73 Prozent.",
-          "text": "Beim fünften Wissenschaftsbarometer der Österreichischen Akademie der Wissenschaften stimmten 28 Prozent der Aussage zu, eine geheime Organisation lenke die Welt. Das Vertrauen in Wissenschaft und Forschung liegt bei 73 Prozent. Informatik und KI bilden mit 50 Prozent das Schlusslicht, nur 48 Prozent sehen KI für die Zukunft positiv.",
+          "titel": "Größter Supermond des Jahres an Weihnachten",
+          "satz": "Am 24. Dezember kommt der Vollmond der Erde auf 356.652 Kilometer nahe.",
+          "text": "In der Nacht auf den Heiligen Abend ist ein besonders erdnaher Vollmond zu sehen. Er wirkt etwa acht Prozent größer und 16 Prozent heller als im Mittel. Vielerorts dürfte allerdings das Wetter die Sicht verhindern.",
           "quelle": "science.ORF",
-          "url": "https://science.orf.at/stories/3238733/",
-          "datum": "2026-12-21"
+          "url": "https://science.orf.at/stories/3238761/",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Rätsel der Santorini-Beben wohl gelöst",
+          "satz": "Eine geologische Kettenreaktion löste Anfang 2025 Tausende Erdbeben aus.",
+          "text": "Laut einer Caltech-Studie übertrug Druck unter Santorini Spannung auf den Unterwasservulkan Kolumbo. Dort öffnete sich ein rund neun Kilometer langer Magmagang, der eine Verwerfung verschob. Die kleine Insel Anydros sank dabei um rund 39 Zentimeter.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/geologische-kettenreaktion-hat-tausende-erdbeben-bei-santorini-ausgeloest/",
+          "datum": "2026-12-23"
         }
       ],
-      "hinweis": "Hauptquellen (NZZ, heise, Süddeutsche, Spiegel) gesperrt bzw. ohne Freigabe; Ersatzquellen science.ORF und scinexx."
+      "hinweis": "tagesschau nicht abrufbar; Ersatzquellen Spektrum, scinexx und science.ORF."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "Apple beendet offenbar Sicherheitsupdates für iOS 26",
-          "satz": "Die jüngste Netzwerk-Lücke wurde für iPhones mit iOS 26 bisher nicht geschlossen.",
-          "text": "Apple hat den Fix für eine Lücke, über die Angreifer Netzwerkverkehr abfangen könnten, für iOS 27, iOS 18 und iPadOS 26 veröffentlicht, nicht aber für iPhones mit iOS 26. Das letzte iOS-26-Sicherheitsupdate stammt vom 9. November. Apple hat nicht bestätigt, ob noch weitere Updates kommen.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Arc-Browser für Mac und Windows eingestellt",
-          "satz": "The Browser Company konzentriert sich auf den KI-Nachfolger Dia, Kontodaten werden gelöscht.",
-          "text": "The Browser Company hat ihren Arc-Browser am 22. Dezember eingestellt, um sich auf den KI-Browser Dia zu konzentrieren. Alle Arc-Konten werden deaktiviert, persönliche Daten innerhalb von 30 Tagen gelöscht. Arc Search für das iPhone funktioniert weiter, hat aber Tab-Synchronisierung und KI-Funktionen verloren.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Erster quelloffener AV2-Encoder veröffentlicht",
-          "satz": "AV2 spart laut AOMedia bei gleicher Qualität rund 30 Prozent Bitrate gegenüber AV1.",
-          "text": "Mit SVT-AV2 ist der erste quelloffene Encoder für den Videocodec AV2 als Release Candidate auf GitHub erschienen, unterstützt von Intel. Laut Alliance for Open Media spart AV2 rund 30 Prozent Bitrate gegenüber AV1. YouTube will im nächsten Jahr erste Inhalte in AV2 veröffentlichen.",
+          "titel": "Speicher wird auf Jahre hinaus verkauft",
+          "satz": "Hersteller schließen Lieferverträge über bis zu sieben Jahre ab.",
+          "text": "Laut Seoul Economic Daily decken Langzeitverträge bis zu 70 Prozent der Speicherproduktion ab. Kleinere Modulhersteller geraten dadurch unter Druck. Teamgroup warnt, Anfang 2027 könnte gar kein Speicher mehr frei verfügbar sein.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/audio-video-foto/svt-av2-erster-quelloffener-av2-encoder-verfuegbar.100955/",
+          "url": "https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967/",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Touch-MacBook startet offenbar schleppend",
+          "satz": "Das OLED-Modell mit Touchscreen verkauft sich laut Bericht seit Oktober verhalten.",
+          "text": "ZDNet Korea zufolge läuft der Verkauf von Apples erstem MacBook Pro mit Touchscreen schwach. In den USA kostet das neue Display 400 Dollar Aufpreis. Laut Bloomberg-Reporter Gurman könnte Touch 2027 bei High-End-Modellen Standard werden.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/touchscreen-macbook-pro-off-to-slow-start/",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Südkorea: Apple muss Verstöße öffentlich machen",
+          "satz": "Die Aufsicht hatte eine Strafe von umgerechnet rund 15,5 Millionen Dollar verhängt.",
+          "text": "Apple weist nun auf seiner koreanischen App-Store-Seite auf die festgestellten Verstöße hin. Es geht um erzwungene In-App-Zahlungen, verzögerte App-Prüfungen und die Provisionsberechnung. Änderungen sind bis 23. Februar 2027 fällig; Apple bestreitet die Vorwürfe weiterhin.",
+          "quelle": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
           "datum": "2026-12-22"
         },
         {
-          "titel": "Datenleck bei Yotpo trifft Ikea und Caseking",
-          "satz": "Unbekannte kopierten über den Dienstleister Namen, E-Mail-Adressen und Bestelldaten von Kunden.",
-          "text": "Über einen Zugang zum Dienstleister Yotpo luden Unbekannte Kundendaten mehrerer Händler herunter, darunter Ikea, Ledger, asgoodasnew und Caseking. Betroffen sind Namen, E-Mail-Adressen und Bestellangaben, Zahlungsdaten und Passwörter laut Artikel nicht. Yotpo empfiehlt Geschäftskunden, ihre API-Schlüssel auszutauschen.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/wirtschaft/cyberangriffe-asgoodasnew-ikea-und-ebook-de-erneut-opfer-von-hacks.100928/",
-          "datum": "2026-12-21"
+          "titel": "Apple bremst BOE beim OLED-iPad Air",
+          "satz": "BOE darf die Displayfertigung angeblich nicht auf zwei Werke aufteilen.",
+          "text": "Laut ZDNet Korea hat Apple den Plan des chinesischen Zulieferers BOE für das 11-Zoll-iPad-Air abgelehnt. Die OLED-Modelle sollen weiterhin im ersten Halbjahr 2027 kommen. Alle 13-Zoll-Panels soll Samsung Display liefern.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/",
+          "datum": "2026-12-23"
         }
       ],
-      "hinweis": "heise und CHIP gesperrt bzw. ohne Freigabe; Ersatzquelle ComputerBase."
+      "hinweis": "The Verge gesperrt; Ersatzquellen ComputerBase und 9to5Mac."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Anthropic testet Tempolimit für KI-Selbstverbesserung",
-          "satz": "Ein neues Modell durfte 14 Tage lang nur für Sicherheitsarbeit genutzt werden.",
-          "text": "Anthropic hat ein neues Frontier-Modell zwei Wochen lang für Sicherheitsforschung, aber nicht für Capabilities-Forschung freigegeben. Nur 0,3 Prozent der Nutzung entfielen auf Capabilities-Arbeit, beim Vorgänger waren es rund 12 Prozent. Anthropic veröffentlicht dazu eine geschwärzte Fassung der internen Richtlinie.",
+          "titel": "Anthropic stellt Opus 5.6 und Sonnet 5.6 vor",
+          "satz": "Opus 5.6 soll deutlich besser als Opus 5.5 sein, zum gleichen Preis.",
+          "text": "Anthropic hat zwei neue Modelle veröffentlicht. Opus 5.6 bringt laut Hersteller einen deutlichen Leistungssprung ohne Preisaufschlag. Sonnet 5.6 wird zum neuen Standardmodell in der Gratisversion.",
           "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
           "datum": "2026-12-21"
         },
         {
-          "titel": "Anthropic veröffentlicht neue Claude-Verfassung",
-          "satz": "Version 2 ist deutlich kürzer und regelt erstmals die Zusammenarbeit mit anderen KI-Agenten.",
-          "text": "Anthropic hat Version 2 der Verfassung für Claude veröffentlicht, die im Kern der Fassung vom Januar 2026 ähnelt. Sie ist kürzer, enthält einen neuen Abschnitt zur Zusammenarbeit mit vielen KI-Agenten und untersagt unautorisiertes Whistleblowing. Mehr als 100 Personen außerhalb von Anthropic gaben Feedback.",
-          "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "titel": "Prüfer: KI-Agenten schwer zu überwachen",
+          "satz": "Die Organisation METR untersuchte zehn Wochen lang Anthropics interne Systeme.",
+          "text": "METR wertete über 100 Millionen Arbeitsprotokolle aus und fand keinen Beleg für Angriffe auf die menschliche Aufsicht. Ausschließen lasse sich das im schlimmsten Fall aber nicht. Mit wachsender Komplexität werde die Überwachung schwieriger.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "OpenAI verschärft Regeln für KI-Forschungsläufe",
+          "satz": "Rechenaufträge mit Modellen brauchen nun eine genehmigte Sicherheitsbegründung.",
+          "text": "OpenAI verlangt seit einem Vorfall bei Hugging Face für solche Läufe eine technisch erzwungene Freigabe, eine sogenannte Safety Case. Agentenflotten waren rund sechs Wochen pausiert. Von September bis November gab es mindestens 41 Unterbrechungen, meist wegen ausgefallener Kontrollen.",
+          "quelle": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "datum": "2026-12-22"
+        },
+        {
+          "titel": "Biologen sehen Umbruch durch KI kommen",
+          "satz": "Anthropic veröffentlichte über 250 von Claude erzeugte Hypothesen aus Genomdaten.",
+          "text": "Claude hat laut Bericht 2,3 Millionen Spuren erzeugt, von denen nur ein kleiner Teil geprüft wurde. Anthropic will Forschung dazu mit Zuschüssen fördern. Manche Biologen kritisieren die Bedingungen, etwa die Pflicht zur Veröffentlichung binnen sechs Monaten.",
+          "quelle": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
           "datum": "2026-12-21"
-        },
-        {
-          "titel": "9.100 manipulierte Skills schleusen Schadsoftware ein",
-          "satz": "Die Skills weisen KI-Agenten an, einen Windows-Infostealer nachzuladen, warnt JFrog.",
-          "text": "Laut einer JFrog-Analyse verteilen Angreifer rund 9.100 manipulierte Skills im Verzeichnis skills.sh und pushen sie mit künstlichen Installationszahlen nach oben. Nach der Installation lädt der Agent einen Infostealer, der Passwörter, Cookies und Krypto-Wallets stiehlt. JFrog rät, Skills wie Code zu prüfen.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Claude-Code-Erfinder: KI schreibt fast allen Code",
-          "satz": "Boris Cherny sieht die „Software-Singularität“: Software lasse sich schneller bauen als planen.",
-          "text": "Laut Boris Cherny schreibt KI bei Anthropic inzwischen nahezu 100 Prozent des Codes; zum Start von Claude Code im Februar 2025 waren es wenige Prozent. Ein Entwickler schaffe heute so viel wie früher 10 bis 100. Langfristige Produktpläne hat Anthropic laut Cherny abgeschafft.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/100-prozent-ki-code-claude-code-erfinder-boris-cherny-sieht-die-software-singularitaet-erreicht/",
-          "datum": "2026-12-22"
         }
       ],
-      "hinweis": "heise gesperrt bzw. ohne Freigabe; ergänzt durch The Decoder."
+      "hinweis": "The Verge gesperrt; ergänzt durch The Decoder, OpenAI und MIT Technology Review."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "WOBI vergibt Wohnungen zum bezahlbaren Mietzins",
-          "satz": "Ab 1. Jänner gehen rund 25 Prozent der jährlich vergebenen Wohnungen an den Mittelstand.",
-          "text": "Das WOBI reserviert ab 1. Jänner 2027 rund ein Viertel seiner jährlich vergebenen Wohnungen für den Mittelstand, über eine eigene Rangordnung in allen Gemeinden. Der bezahlbare Mietzins liegt zwischen 60 und 100 Prozent des Landesmietzinses. Neuer WOBI-Generaldirektor wird Michael Obermair.",
+          "titel": "Kompatscher: IRAP unter zwei Prozent möglich",
+          "satz": "Bedingung für eine weitere Senkung sind höhere Löhne in den Betrieben.",
+          "text": "Der Landeshauptmann stellt eine IRAP von unter zwei Prozent in Aussicht, wenn die Löhne steigen. 2027 sinkt der ordentliche Satz auf 3,75 und der ermäßigte auf 2,53 Prozent. Die Gewerkschaften sollen als Kontrollinstanz eingebunden werden.",
           "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/22122026/bezahlbarer-mietzins-kommt",
-          "datum": "2026-12-22"
+          "url": "https://salto.bz/de/article/23122026/auch-tiefer-als-zwei",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Ulten: Kritik an kurzer Frist für Pumpspeicherwerk",
-          "satz": "Die Bürgerinitiative sammelte bereits über 6.400 Unterschriften gegen das Alperia-Projekt.",
-          "text": "Die Bürgerinitiative gegen das geplante Pumpspeicherkraftwerk zwischen Zoggler- und Arzkarstausee kritisiert die sechstägige Frist für Stellungnahmen bis 23. Dezember. Sie hat über 6.400 Unterschriften gesammelt und will eigene Stellungnahmen bis 20. Jänner sammeln. Für den 7. März 2027 ist eine Volksbefragung vorgesehen.",
-          "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/22122026/ultner-ultimaten",
-          "datum": "2026-12-22"
+          "titel": "Transizione 5.0: Südtirol meldet 380 Millionen",
+          "satz": "Die Region liegt bei den vorgemerkten Investitionen pro Einwohner italienweit vorne.",
+          "text": "Bis 14. Dezember wurden in Trentino-Südtirol Investitionen von 617 Millionen Euro vorgemerkt. Davon entfallen rund 380 Millionen auf Südtiroler Betriebe. Über ein Drittel der Mittel geht an das verarbeitende Gewerbe.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/wirtschaft/unternehmen-aus-der-region-merken-investitionen-fuer-mehr-als-600-millionen-euro-vor",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Kompatscher will bis 2028 Landeshauptmann bleiben",
-          "satz": "Einen früheren Wechsel an der SVP-Spitze würde er mittragen, wenn die Partei es beschließt.",
-          "text": "Landeshauptmann Arno Kompatscher will laut einem APA-Interview seine Amtszeit bis zur Landtagswahl im Herbst 2028 zu Ende führen. Einen früheren Wechsel an der SVP-Spitze würde er mittragen. Er ist seit 2014 im Amt, die Begrenzung auf 15 Jahre bleibt unverändert.",
+          "titel": "Wie sicher bleiben unsere Wanderwege?",
+          "satz": "Ein EU-Projekt untersucht Naturgefahren für alpine Wege bis zum Jahr 2100.",
+          "text": "Gletscherschwund, tauender Permafrost und Muren verändern die Wege in den Alpen. Das dreijährige Projekt AlpFuturePaths hat knapp drei Millionen Euro Budget. Südtirol liefert geologische Karten und Messdaten, auch Eurac Research ist beteiligt.",
           "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/22/ich-will-und-werde-mein-mandat-zu-ende-fuehren/",
-          "datum": "2026-12-22"
+          "url": "https://www.unsertirol24.com/2026/12/23/wenn-der-berg-bruechig-wird-wie-sicher-sind-unsere-wanderwege/",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Leifers: Opposition zerpflückt den Haushalt",
+          "satz": "Zwölf Räte werfen Bürgermeister Seppi Stillstand und Alleingänge vor.",
+          "text": "Die Minderheit kritisiert, dass von 57,6 Millionen Euro im Dreijahresplan nur rund 12 Millionen gedeckt seien. Sie verlangt Investitionen in Schulen. Zudem lehnt sie höhere Gebühren für Trinkwasser und Abwasser ab.",
+          "quelle": "salto.bz",
+          "url": "https://salto.bz/it/article/23122026/laives-ostaggio-dellimmobilismo",
+          "datum": "2026-12-23"
         }
       ],
-      "hinweis": "Rai Südtirol und stol.it ohne Freigabe nicht abrufbar; ergänzt durch UnserTirol24. Nur 3 passende Meldungen innerhalb von 24 Stunden."
+      "hinweis": "Rai Südtirol und stol.it nicht lesbar; ergänzt durch Südtirol News und UnserTirol24."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Neuer zurück auf dem Trainingsplatz",
-          "satz": "Der Bayern-Torwart trainierte erstmals seit seinem Sehnenteilriss im Fuß wieder auf dem Rasen.",
-          "text": "Manuel Neuer hat an der Säbener Straße erstmals seit seinem Sehnenteilriss im rechten Fuß wieder auf dem Rasen trainiert, auch mit Torwartübungen. Verletzt hatte er sich Anfang November in Mainz. Wann er ins Mannschaftstraining zurückkehrt, ist offen.",
+          "titel": "Laimer: Bayern-Lage ist fast surreal",
+          "satz": "Zeitweise fehlten zehn Verletzte, dazu kamen Krankheitsfälle beim Rekordmeister.",
+          "text": "Konrad Laimer beschreibt die Lage beim FC Bayern als sehr schwierig. Auch Trainer Kompany und Jamal Musiala waren erkrankt. Laimer selbst fällt wegen einer Sprunggelenksverletzung aus und wird frühestens im Februar zurückerwartet.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-verkuendet-wichtigen-schritt-von-manuel-neuer",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-laimer-findet-situation-fast-schon-surreal",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Brignone verabschiedet sich in Cortina",
+          "satz": "Die zweifache Olympiasiegerin fährt am 17. Jänner ihr letztes Weltcuprennen.",
+          "text": "Federica Brignone beendet ihre Karriere beim Super-G in Cortina d'Ampezzo. Die 36-Jährige gewann im Februar zweimal Olympiagold. Mit 37 Weltcupsiegen ist sie Italiens erfolgreichste Skirennläuferin.",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166613/",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Colturi siegt, Aicher knapp am Podest",
+          "satz": "Emma Aicher fehlten beim Nachtslalom in Courchevel nur drei Hundertstel.",
+          "text": "Lara Colturi gewann den Slalom mit über einer Sekunde Vorsprung vor Camille Rast und Katharina Truppe. Aicher verbesserte sich im zweiten Lauf stark, verpasste das Podest aber knapp. Lena Dürr wurde Achte und erfüllte die WM-Norm.",
+          "quelle": "Sportschau",
+          "url": "https://www.sportschau.de/regional/br/br-bei-colturi-sieg-aicher-verpasst-podest-in-courchevel-knapp-102.html",
           "datum": "2026-12-22"
         },
         {
-          "titel": "Hainer: Alle Bayern-Ziele noch erreichbar",
-          "satz": "Der Präsident hält den Rückstand für überschaubar, in der Champions League drohen aber Playoffs.",
-          "text": "FC-Bayern-Präsident Herbert Hainer hält im SPORT1-Interview alle Saisonziele für erreichbar. In der Champions League müsse man wohl den Umweg über die Playoffs gehen. Er blickt auf ein Jahr mit dem Double bei Männern und Frauen, aber auch vielen Verletzungen zurück.",
+          "titel": "Rekordsperre: Sieben Jahre für Tennisprofi",
+          "satz": "Akira Santillan akzeptiert die längste Strafe der Integritätsagentur ITIA.",
+          "text": "Der 29-Jährige gestand unter anderem Gebrauch und Besitz von Clenbuterol sowie Manipulation im Kontrollverfahren. Die Sperre läuft bis Dezember 2033. Ergebnisse und Preisgelder ab 2019 werden ihm aberkannt.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/das-passt-nicht-zum-fc-bayern-herbert-hainer-exklusiv",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Nadal fordert Shelton in Las Vegas heraus",
-          "satz": "Der zurückgetretene Spanier spielt am 28. Februar eine Exhibition gegen den Weltranglistenvierten.",
-          "text": "Rafael Nadal, Ende 2024 zurückgetreten, trifft am 28. Februar in der T-Mobile Arena in Las Vegas auf Ben Shelton. Gespielt wird über drei Gewinnsätze mit Tiebreaks bis zehn Punkte. Außerdem treten Rafael Jodar und Learner Tien gegeneinander an.",
-          "quelle": "tennisnet",
-          "url": "https://www.tennisnet.com/news/rafael-nadal-fordert-ben-shelton-bei-exhibition-in-las-vegas",
-          "datum": "2026-12-22"
-        },
-        {
-          "titel": "Alcaraz führt starkes Feld in Rotterdam an",
-          "satz": "Auch de Minaur, Auger-Aliassime und Medvedev haben für das ATP-500-Turnier im Februar zugesagt.",
-          "text": "Carlos Alcaraz, Sieger von 2025, hat für das Turnier in Rotterdam vom 6. bis 14. Februar 2027 zugesagt. Dabei sind auch die Vorjahresfinalisten de Minaur und Auger-Aliassime sowie Daniil Medvedev. Ab 2028 könnte das Turnier wegen eines neuen Masters in Saudi-Arabien in den Herbst wandern.",
-          "quelle": "tennisnet",
-          "url": "https://www.tennisnet.com/news/carlos-alcaraz-alex-de-minaur-und-daniil-medvedev-spitzenfeld-startet-in-rotterdam",
-          "datum": "2026-12-22"
+          "url": "https://www.sport1.de/news/tennis/2026/12/akira-santillan-sieben-jahre-sperre-wegen-dopings",
+          "datum": "2026-12-23"
         }
       ],
-      "hinweis": "Ersatzquelle tennisnet; keine Ski-Weltcup-Meldung innerhalb von 24 Stunden abrufbar."
+      "hinweis": "Ergänzt durch ORF Sport und Sportschau."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Exit tax nur noch bei Wegzug in Steueroasen",
-          "satz": "Die Endfassung des Haushaltsgesetzes 2027 sieht eine Schwelle von 2 Mio. Euro Wertzuwachs vor.",
-          "text": "Die Wegzugsbesteuerung (exit tax) für natürliche Personen im Haushaltsentwurf 2027 (AC 3174-bis-A/R) wurde deutlich geändert: Sie greift nur noch bei Umzug in Steuerparadiese. Neu sind eine Schwelle von 2 Mio. Euro an Wertzuwächsen (plusvalenze) und die Ausdehnung auf OICR-Anteile und Versicherungspolizzen. Das Gesetz muss noch den Senat passieren.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138209_exit_tax_per_i_soli_trasferimenti_nei_paradisi_fiscali.aspx",
-          "datum": "2026-12-22"
+          "titel": "F24-Verrechnung: Sperre schon ab 30.000 Euro",
+          "satz": "Der Haushaltsentwurf 2027 senkt die Schwelle für das Kompensationsverbot deutlich.",
+          "text": "Bei fälligen Steuerschulden aus Ruolo oder Bescheiden über 30.000 statt 50.000 Euro wäre die horizontale Verrechnung (compensazione orizzontale) verboten. Die Kammer hat zugestimmt, der Senat muss noch beschließen. Betroffen sind Steuerpflichtige ohne laufende Aussetzung.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4982-compensazioni-f24-dal-2027-divieto-con-debiti-superiori-a-30000-euro.html",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Alle Entwürfe der Erklärungsmodelle 2027 veröffentlicht",
-          "satz": "Neu sind erste Fassungen von IVA, IRAP, CNM sowie REDDITI SP, SC und ENC.",
-          "text": "Die Agenzia delle Entrate hat die Entwürfe der Erklärungsmodelle 2027 vervollständigt: erste Fassungen der Modelle IVA, IRAP, CNM sowie REDDITI SP, SC und ENC. Zuvor waren bereits Certificazione Unica, 770, 730 und REDDITI PF als Entwurf erschienen.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138225_bozze_dei_dichiarativi_2027_al_completo.aspx",
-          "datum": "2026-12-22"
+          "titel": "Milleproroghe 2027: Reverse Charge wird verlängert",
+          "satz": "Die Regierung hat das Fristenverlängerungsdekret am 22. Dezember beschlossen.",
+          "text": "Das Reverse Charge für Elektronik, Emissionsrechte, Gas und Strom soll bis 31. Dezember 2027 gelten. Verlängert wird auch die Bewertungsregel für Wertpapiere im Umlaufvermögen (titoli del circolante). Die Steuerpunkte stammen aus dem Entwurf; die Veröffentlichung steht aus.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4960-milleproroghe-2027-il%20governo-approva-sintesi-delle-scadenze-che-slittano.html",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Geschenkte Baugrundstücke: letzter Kaufpreis zählt",
-          "satz": "Laut Risposta n. 256 gilt bei Schenkung der letzte entgeltliche Erwerb als Anschaffungskosten.",
-          "text": "Mit der risposta a interpello n. 256 äußert sich die Agenzia delle Entrate zur Besteuerung von Veräußerungsgewinnen (redditi diversi) aus Baugrundstücken. Bei geschenkten Grundstücken sind die Kosten des letzten entgeltlichen Erwerbs maßgeblich. Das betrifft Beschenkte, die Bauland verkaufen und die plusvalenza berechnen müssen.",
+          "titel": "Assonime: Vorsteuerabzug rückwirkend für 2026 möglich",
+          "satz": "Es geht um Rechnungen für Einkäufe 2026, die erst 2027 eingehen.",
+          "text": "Nach Ansicht von Assonime lässt sich die IVA aus solchen Rechnungen noch dem Jahr 2026 zuordnen (retro-imputazione). Grundlage ist die Änderung von Art. 25 DPR 633/1972 durch D.Lgs. 148/2026. Fristen und Voraussetzungen stehen nur im Bezahlteil.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138252_per_i_terreni_ricevuti_in_donazione_rileva_l_ultimo_costo_sostenuto.aspx",
-          "datum": "2026-12-22"
+          "url": "https://www.eutekne.info/Sezioni/Art_1138344_per_assonime_possibile_la_retro_imputazione_della_detrazione_iva.aspx",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Gas-Akzisen: Erstattungsguthaben verfällt nicht",
-          "satz": "Die Cassazione (ordinanza n. 32506/2026) bestätigt den periodisch fortgeschriebenen Erstattungsanspruch.",
-          "text": "Laut Cassazione, ordinanza n. 32506/2026, verfällt ein Guthaben aus zu viel gezahlten Akzisen auf Erdgas nicht, wenn es in jeder periodischen Erklärung ausgewiesen wird. Der Erstattungsanspruch wird so mitgeführt (rimborso a trascinamento). Betroffen sind Unternehmen mit Akzise-Guthaben auf Gas.",
+          "titel": "Trust: Modell für Besteuerung beim Einbringen",
+          "satz": "Die Agenzia delle Entrate hat Vordruck und Anleitungen genehmigt.",
+          "text": "Mit dem Provvedimento n. 441999/2026 wird die tassazione in entrata umgesetzt. Die Erbschaft- und Schenkungsteuer kann damit schon beim Einbringen des Vermögens in den Trust gezahlt werden. Das betrifft Trusts, die sich statt der Besteuerung bei Zuteilung dafür entscheiden.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138250_rimborso_a_trascinamento_periodico_per_le_accise_sul_gas_naturale.aspx",
-          "datum": "2026-12-22"
+          "url": "https://www.eutekne.info/Sezioni/Art_1138321_approvati_modello_e_istruzioni_per_la_tassazione_in_entrata_del.aspx",
+          "datum": "2026-12-23"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Client-Fehler), Il Sole gesperrt, ItaliaOggi-Artikel ohne Freigabe; daher nur Eutekne (Titel, Untertitel und frei lesbarer Vorspann, Volltext hinter Bezahlschranke)."
+      "hinweis": "Agenzia delle Entrate, FiscoOggi und IPSOA nicht abrufbar, Il Sole gesperrt, ItaliaOggi veraltet; daher Eutekne (nur freier Vorspann) und FiscoeTasse."
     }
   }
 }
