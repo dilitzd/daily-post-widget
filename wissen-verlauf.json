@@ -1958,5 +1958,50 @@
     "datum": "2026-12-22",
     "typ": "bau",
     "wert": "Schloss Tirol"
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "artikel",
+    "wert": "https://www.spektrum.de/news/ursprung-des-lebens-vorstufe-von-biomolekuelen-auf-titan-gefunden/2359575"
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "ort",
+    "wert": "Lalibela"
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "fakt",
+    "wert": "Bevölkerung: Deutschland zählte am 30. September 2026 rund 83,2 Millionen Einwohner, 218.000 weniger als Jahresbeginn."
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Italiens Einzelhandelsumsatz sank im Oktober 2026 real um 1,6 Prozent zum Vorjahresmonat."
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "fakt",
+    "wert": "Klima: Die CO₂-Konzentration erreichte 2025 global 426,8 ppm, vorindustriell waren es rund 278 ppm."
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "wiki",
+    "wert": "Transistor"
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "bild",
+    "wert": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/1280px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg"
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "bildkat",
+    "wert": "Natur"
+  },
+  {
+    "datum": "2026-12-23",
+    "typ": "bau",
+    "wert": "Sagrada Família"
   }
 ]
