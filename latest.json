@@ -1,85 +1,121 @@
 {
- "issue": 78,
- "date": "Dienstag, 22. Dezember 2026",
- "updated": "2026-12-22T05:51:00Z",
+ "issue": 79,
+ "date": "Mittwoch, 23. Dezember 2026",
+ "updated": "2026-12-23T05:50:50Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · CONTENZIOSO · RITENUTE",
-   "title": "Manovra 2027: fiducia alla Camera, liti senza IVA e ritenuta B2B fino al 3%",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/21/manovra-2027-torna-la-definizione-agevolata-delle-liti-tributarie-ma-resta-esclusa-liva/"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "BANKEN · DEUTSCHLAND/ITALIEN",
-   "title": "Commerzbank: Orlopp und drei Vorstände bieten Rückzug an",
-   "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "ADEMPIMENTI · PAGAMENTI ELETTRONICI",
-   "title": "POS: dal 2027 basta almeno uno strumento di moneta elettronica",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/21/manovra-2027-cambiano-gli-obblighi-sui-pagamenti-elettronici-per-commercianti-e-professionisti/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · REVERSE CHARGE",
-   "title": "Reverse charge facoltativo prorogato dalla UE fino al 2030",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/proroga-al-2030-del-reverse-charge-per-prodotti-informatici-elettronici-ed-energetici/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "RIFORMA FISCALE · CODICE TRIBUTARIO",
-   "title": "Nuovo codice tributario: consultazione pubblica fino al 31 gennaio 2027",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/21/nuovo-codice-tributario-consultazione-pubblica-fino-al-31-gennaio-2027/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "REDDITI · TRUST E PARTECIPAZIONI",
-   "title": "Trust e cessione di partecipazioni: quando scatta la regola dei cinque anni",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/patrimonio-e-trust/trust-e-cessione-di-partecipazioni-quando-scatta-la-regola-dei-cinque-anni/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · ABUSO DEL DIRITTO",
-   "title": "Holding estera senza sostanza: dividendi non esenti da ritenuta",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136494_con_strutture_artificiose_dividendi_alla_holding_estera_non_esenti.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · IMMOBILI",
-   "title": "Fabbricati: IVA obbligatoria solo nelle cessioni entro cinque anni",
-   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/locazioni-e-cessioni-di-fabbricati-liva-per-obbligo-esiste-solo-nelle-vendite/"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · CONTRATTAZIONE COLLETTIVA",
-   "title": "Firmato l'accordo quadro su rappresentanza e CCNL di riferimento",
-   "url": "https://www.ecnews.it/lavoro/rapporto-di-lavoro/diritto-sindacale/siglato-definitivamente-il-nuovo-accordo-quadro-su-rappresentanza-e-assetti-contrattuali/"
+   "kicker": "LEGGE DI BILANCIO · CONTENZIOSO · FORFETTARI",
+   "title": "Manovra 2027: sì della Camera, liti pendenti e forfettario a 100.000 euro",
+   "url": "https://en.ilsole24ore.com/art/budget-bill-final-approval-by-the-chamber-of-deputies-employment-business-pensions-and-healthcare-key-measures-AJRMF5tC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "HAUSHALT · ITALIEN",
-   "title": "Haushalt 2027: Vertrauensvotum bestanden, rund 800 Einzelförderungen",
-   "url": "https://en.ilsole24ore.com/art/budget-festivals-hospitals-heres-a-pay-rise-of-800-tips-AJ66E6sC"
+   "title": "Haushalt 2027 passiert die Kammer, Senat entscheidet nach Weihnachten",
+   "url": "https://en.ilsole24ore.com/art/budget-bill-final-approval-by-the-chamber-of-deputies-employment-business-pensions-and-healthcare-key-measures-AJRMF5tC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · MODELLE",
+   "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "RISCOSSIONE · COMPENSAZIONE",
+   "title": "Ruoli scaduti oltre 1.500 euro: compensabili i crediti agevolativi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138255_il_credito_per_il_gasolio_puo_essere_compensato_con_ruoli_sino.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IVA · TAX FREE SHOPPING",
+   "title": "Tax free: rimborso IVA possibile anche con visto doganale tardivo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138249_possibile_il_rimborso_iva_per_cessioni_tax_free_anche_con_visto.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "AGEVOLAZIONI · TRANSIZIONE 4.0",
+   "title": "Crediti 4.0 revocati per irregolarità sul lavoro: recuperabili dopo il riversamento",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/transizione-40-recuperabili-il-riversamento-crediti-revocati-anche-irregolarita-lavoro-AJV3IVtC"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "DICHIARAZIONI · MODELLI 2027",
+   "title": "Dichiarativi 2027 al completo: online IVA, IRAP e REDDITI SC, SP, ENC",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138225_bozze_dei_dichiarativi_2027_al_completo.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "REVISIONE · PRINCIPI ISA",
+   "title": "Nuovi ISA 240 e 570: frodi e continuità aziendale",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/vigilanza-e-revisione/frodi-e-continuita-aziendale-nei-nuovi-isa-240-e-isa-570/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "REDDITO D'IMPRESA · CONTABILITÀ SEMPLIFICATA",
+   "title": "Fatture a cavallo d'anno: ricavi per cassa, IVA all'effettuazione",
+   "url": "https://www.ecnews.it/fiscale/in-pratica/guida-agli-adempimenti/fatture-a-cavallo-danno-come-imputare-ricavi-e-iva-in-contabilita-semplificata/"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "AGEVOLAZIONI · TRANSIZIONE 5.0",
+   "title": "Transizione 5.0: il GSE incrocia i dati su tre livelli",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/transizione-50-gse-incrocio-dati-tre-livelli-AJSdoItC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEIT · ITALIEN",
-   "title": "Gehalt nur aufs eigene Konto: Regierung will Pflicht wieder streichen",
-   "url": "https://en.ilsole24ore.com/art/from-july-no-more-salary-payments-into-the-joint-account-AJQQrtsC"
+   "kicker": "FRISTEN · ITALIEN",
+   "title": "Milleproroghe beschlossen: mehr Zeit für ZES-Steuergutschrift und Kurzarbeit",
+   "url": "https://en.ilsole24ore.com/art/milleproroghe-decree-fines-frozen-criminal-immunity-for-doctors-extended-to-2027-green-light-given-today-by-the-council-of-ministers-AJIrtCuC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "TARIFE · ITALIEN",
-   "title": "Banken-Tarifvertrag: Verhandlungsfrist bis 31. Januar verlängert",
-   "url": "https://en.ilsole24ore.com/art/bank-contracts-suspension-of-time-limits-until-31-january-AJzOi7sC"
+   "kicker": "STAATSFINANZEN · ITALIEN",
+   "title": "Richtergehälter: Meloni will höhere Nachzahlungen nicht unterschreiben",
+   "url": "https://en.ilsole24ore.com/art/judges-call-for-an-end-to-pay-rises-AJ5ZWntC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEITSMARKT · DEUTSCHLAND",
-   "title": "Ifo-Beschäftigungsbarometer sinkt erneut, Stellenabbau hält an",
-   "url": "https://www.wiwo.de/politik/konjunktur/arbeitsmarkt-ifo-barometer-sinkt-stellenabbau-droht/100279358.html"
+   "kicker": "SANIERUNG · DEUTSCHLAND",
+   "title": "Baywa: Gläubiger stimmen Sanierung mit 1,5 Milliarden Verzicht zu",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "AUTO · EU",
+   "title": "E-Autos erreichen 24 Prozent Marktanteil in der EU",
+   "url": "https://www.wiwo.de/unternehmen/auto/neuzulassungen-e-autos-in-der-eu-gefragt-byd-und-tesla-legen-stark-zu/100279637.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · SICHERHEIT",
+   "title": "„Tempolimit“ für KI-Selbstverbesserung: Anthropic legt Pilotergebnisse vor",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · GOVERNANCE",
+   "title": "S&P stuft Nvidia wegen Mängeln in der Unternehmensführung herab",
+   "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/bonitaet-sp-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung/100279826.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · UNTERNEHMENSSOFTWARE",
+   "title": "SAP will KI-Planungsspezialisten Pigment übernehmen",
+   "url": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · CYBER",
+   "title": "OpenAI lockert Schranken für Sicherheitsforscher mit GPT-6.2 Cyber",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+  },
+  {
+   "block": "Box",
+   "kicker": "USECASE DER WOCHE · AUDITING",
+   "title": "Kleine und mittlere US-Prüfungskanzleien: KI für Planung, Tie-out und Journal-Entry-Analysen",
+   "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/"
   }
  ]
 }
