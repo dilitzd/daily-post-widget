@@ -1,121 +1,85 @@
 {
- "issue": 79,
- "date": "Mittwoch, 23. Dezember 2026",
- "updated": "2026-12-23T05:50:50Z",
+ "issue": 80,
+ "date": "Donnerstag, 24. Dezember 2026",
+ "updated": "2026-12-24T05:50:56Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · CONTENZIOSO · FORFETTARI",
-   "title": "Manovra 2027: sì della Camera, liti pendenti e forfettario a 100.000 euro",
-   "url": "https://en.ilsole24ore.com/art/budget-bill-final-approval-by-the-chamber-of-deputies-employment-business-pensions-and-healthcare-key-measures-AJRMF5tC"
+   "kicker": "PROROGHE · BILANCIO · LAVORO",
+   "title": "Milleproroghe 2027: titoli del circolante, contratti a termine e Fondo PMI",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/23/milleproroghe-2027-le-principali-misure-per-imprese-e-professionisti/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HAUSHALT · ITALIEN",
-   "title": "Haushalt 2027 passiert die Kammer, Senat entscheidet nach Weihnachten",
-   "url": "https://en.ilsole24ore.com/art/budget-bill-final-approval-by-the-chamber-of-deputies-employment-business-pensions-and-healthcare-key-measures-AJRMF5tC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · MODELLE",
-   "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   "kicker": "INDUSTRIE · ITALIEN",
+   "title": "Stellantis: Italiens Werke unter Druck, Branche enttäuscht vom Haushalt",
+   "url": "https://en.ilsole24ore.com/art/concerns-are-mounting-amongst-stellantis-factories-as-pressure-mounts-ahead-of-the-january-car-industry-talks-AJDJuGvC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · COMPENSAZIONE",
-   "title": "Ruoli scaduti oltre 1.500 euro: compensabili i crediti agevolativi",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138255_il_credito_per_il_gasolio_puo_essere_compensato_con_ruoli_sino.aspx"
+   "kicker": "LAVORO · CONTRIBUTI",
+   "title": "INPS: dilazioni al 4,90% e sanzioni civili all'8,40%",
+   "url": "https://www.ecnews.it/lavoro/imposte-contributi-e-premi/contributi-e-premi/linps-aggiorna-interessi-di-dilazione-e-differimento-e-sanzioni-civili-3/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · TAX FREE SHOPPING",
-   "title": "Tax free: rimborso IVA possibile anche con visto doganale tardivo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138249_possibile_il_rimborso_iva_per_cessioni_tax_free_anche_con_visto.aspx"
+   "kicker": "CRISI D'IMPRESA · TRANSAZIONE FISCALE",
+   "title": "Concordato di gruppo: transazione fiscale unitaria, ma test per ogni società",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/crisi-impresa/concordato-preventivo-e-transazione-fiscale-di-gruppo/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · TRANSIZIONE 4.0",
-   "title": "Crediti 4.0 revocati per irregolarità sul lavoro: recuperabili dopo il riversamento",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/transizione-40-recuperabili-il-riversamento-crediti-revocati-anche-irregolarita-lavoro-AJV3IVtC"
+   "kicker": "SUCCESSIONI E DONAZIONI · PASSAGGIO GENERAZIONALE",
+   "title": "Esenzione per il passaggio d'impresa: serve un'attività d'impresa effettiva",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/23/patto-di-famiglia-niente-esenzione-se-la-societa-dona-lunica-azienda-in-affitto/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DICHIARAZIONI · MODELLI 2027",
-   "title": "Dichiarativi 2027 al completo: online IVA, IRAP e REDDITI SC, SP, ENC",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138225_bozze_dei_dichiarativi_2027_al_completo.aspx"
+   "kicker": "REDDITI DI LAVORO · FRINGE BENEFIT",
+   "title": "In Gazzetta le tabelle ACI 2027 per le auto aziendali",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138389_in_gazzetta_ufficiale_le_tabelle_aci_2027_per_la_determinazione.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REVISIONE · PRINCIPI ISA",
-   "title": "Nuovi ISA 240 e 570: frodi e continuità aziendale",
-   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/vigilanza-e-revisione/frodi-e-continuita-aziendale-nei-nuovi-isa-240-e-isa-570/"
+   "kicker": "IVA · INTRASTAT",
+   "title": "INTRASTAT: addio graduale al Sistema telematico doganale nel 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138381_graduale_dismissione_del_sistema_telematico_doganale_per_l_invio.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REDDITO D'IMPRESA · CONTABILITÀ SEMPLIFICATA",
-   "title": "Fatture a cavallo d'anno: ricavi per cassa, IVA all'effettuazione",
-   "url": "https://www.ecnews.it/fiscale/in-pratica/guida-agli-adempimenti/fatture-a-cavallo-danno-come-imputare-ricavi-e-iva-in-contabilita-semplificata/"
+   "kicker": "IVA · IMMOBILI",
+   "title": "Cessione del preliminare: IVA al 22%, anche su caparre rimborsate",
+   "url": "https://www.ecnews.it/fiscale/fisco-e-patrimonio/iva/la-cessione-del-preliminare-immobiliare-ai-fini-iva/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · TRANSIZIONE 5.0",
-   "title": "Transizione 5.0: il GSE incrocia i dati su tre livelli",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/transizione-50-gse-incrocio-dati-tre-livelli-AJSdoItC"
+   "kicker": "CRISI D'IMPRESA · COMPOSIZIONE NEGOZIATA",
+   "title": "Cinque anni di composizione negoziata: 5.221 istanze, 816 esiti positivi",
+   "url": "https://www.ecnews.it/fiscale/societa-e-bilancio/crisi-impresa/cinque-anni-di-composizione-negoziata-lanalisi-di-unioncamere-conferma-la-crescita-dellistituto/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "FRISTEN · ITALIEN",
-   "title": "Milleproroghe beschlossen: mehr Zeit für ZES-Steuergutschrift und Kurzarbeit",
-   "url": "https://en.ilsole24ore.com/art/milleproroghe-decree-fines-frozen-criminal-immunity-for-doctors-extended-to-2027-green-light-given-today-by-the-council-of-ministers-AJIrtCuC"
+   "kicker": "UNTERNEHMEN · ITALIEN",
+   "title": "Luxusyachtbauer The Italian Sea Group für 220 Millionen verkauft",
+   "url": "https://en.ilsole24ore.com/art/the-italian-sea-groups-assets-and-staff-have-been-transferred-to-sri-global-AJNKROvC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STAATSFINANZEN · ITALIEN",
-   "title": "Richtergehälter: Meloni will höhere Nachzahlungen nicht unterschreiben",
-   "url": "https://en.ilsole24ore.com/art/judges-call-for-an-end-to-pay-rises-AJ5ZWntC"
+   "kicker": "SOZIALPOLITIK · ITALIEN",
+   "title": "Gesetz für pflegende Angehörige: 400 Euro monatlich für Hauptpflegende",
+   "url": "https://en.ilsole24ore.com/art/family-carers-italia-has-a-law-on-primary-care-and-330-million-7-million-citizens-AJPMdTtC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "SANIERUNG · DEUTSCHLAND",
-   "title": "Baywa: Gläubiger stimmen Sanierung mit 1,5 Milliarden Verzicht zu",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/agrar-baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung/100279811.html"
+   "kicker": "IMMOBILIEN · DEUTSCHLAND",
+   "title": "Wohnimmobilienpreise in Deutschland sinken erstmals seit zwei Jahren",
+   "url": "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "AUTO · EU",
-   "title": "E-Autos erreichen 24 Prozent Marktanteil in der EU",
-   "url": "https://www.wiwo.de/unternehmen/auto/neuzulassungen-e-autos-in-der-eu-gefragt-byd-und-tesla-legen-stark-zu/100279637.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "„Tempolimit“ für KI-Selbstverbesserung: Anthropic legt Pilotergebnisse vor",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · GOVERNANCE",
-   "title": "S&P stuft Nvidia wegen Mängeln in der Unternehmensführung herab",
-   "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/bonitaet-sp-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung/100279826.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · UNTERNEHMENSSOFTWARE",
-   "title": "SAP will KI-Planungsspezialisten Pigment übernehmen",
-   "url": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · CYBER",
-   "title": "OpenAI lockert Schranken für Sicherheitsforscher mit GPT-6.2 Cyber",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-  },
-  {
-   "block": "Box",
-   "kicker": "USECASE DER WOCHE · AUDITING",
-   "title": "Kleine und mittlere US-Prüfungskanzleien: KI für Planung, Tie-out und Journal-Entry-Analysen",
-   "url": "https://www.journalofaccountancy.com/issues/2026/nov/how-cpas-are-putting-ai-to-work-in-audits/"
+   "kicker": "AUTO · DEUTSCHLAND",
+   "title": "Teslas Fahrassistenzsystem darf in Deutschland genutzt werden",
+   "url": "https://www.wiwo.de/unternehmen/auto/fahrassistenzsystem-teslas-duerfen-in-deutschland-fahrassistenzsystem-nutzen/100279821.html"
   }
  ]
 }
