@@ -1,121 +1,85 @@
 {
- "issue": 81,
- "date": "Freitag, 25. Dezember 2026",
- "updated": "2026-12-25T05:50:55Z",
+ "issue": 82,
+ "date": "Samstag, 26. Dezember 2026",
+ "updated": "2026-12-26T05:50:58Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · IPERAMMORTAMENTO",
-   "title": "Iperammortamento: la circolare Mimit chiarisce tempi, perizie e regolarità contributiva",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138439_chiarimenti_tecnici_e_procedurali_per_l_iper_ammortamento.aspx"
+   "kicker": "LAVORO · CONTRIBUTI",
+   "title": "Conguagli contributivi 2026: istruzioni INPS e scadenze di gennaio",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138527_pubblicate_le_indicazioni_operative_sui_conguagli_contributivi.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "BANKEN · ITALIEN",
-   "title": "UniCredit will kleineren Verwaltungsrat mit Deutschland-Kompetenz",
-   "url": "https://en.ilsole24ore.com/art/unicredit-new-board-of-directors-a-balance-of-reappointments-and-new-appointments-AJMHqKwC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · GRUNDSÄTZE",
-   "title": "Anthropic veröffentlicht neue Fassung von Claudes Verfassung",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+   "kicker": "STEUERVERWALTUNG · ITALIEN",
+   "title": "Poste stellt Steuerpost vorerst weiter zu – zu höheren Tarifen",
+   "url": "https://en.ilsole24ore.com/art/agreement-on-revenue-post-continued-delivery-of-mail-notifications-and-services-AJsi1RwC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REDDITO D'IMPRESA · IAS ADOPTER",
-   "title": "Avviamento negativo: tassazione rateizzata ai fini IRES e IRAP",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/avviamento-negativo-rateizzo-ires-e-irap-AJydvkvC"
+   "kicker": "FISCALITÀ INTERNAZIONALE · FRONTALIERI",
+   "title": "Frontalieri Italia-Svizzera: aggiornati gli elenchi dei Comuni entro 20 km",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138508_aggiornati_gli_elenchi_dei_comuni_di_frontiera.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ADEMPIMENTI · CERTIFICAZIONE UNICA",
-   "title": "CU: assicurazioni esonerate se i forfettari inviano i dati al Sistema TS",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/assicurazioni-esonerate-cu-se-forfettari-inviano-dati-sistema-tessera-sanitaria-AJAhyhvC"
+   "kicker": "IVA · COMMERCIO ELETTRONICO",
+   "title": "Vendite a distanza UE: nuova soglia di 10.000 euro dal 2027",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/iva-nell-era-digitale-nuove-regole-il-calcolo-soglia-10000-euro-AJfnCAuC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · BONUS EDILIZI",
-   "title": "Bonus edilizi 2027: confermate le aliquote del 36% e del 50%",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138433_confermate_le_aliquote_dei_bonus_edilizi_anche_per_il_2027.aspx"
+   "kicker": "LAVORO · AMMORTIZZATORI SOCIALI",
+   "title": "FSBA: adesione possibile anche per aziende fuori dall'artigianato",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138526_precisazioni_inps_per_l_adesione_al_fsba_di_aziende_classificate.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "OPERAZIONI STRAORDINARIE · BONUS AGGREGAZIONI",
-   "title": "Bonus aggregazioni: rivalutazione gratuita fino a 5 milioni dal 2027",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/con-bonus-aggregazioni-risparmi-fino-un-milione-euro-AJP5BUvC"
+   "kicker": "DIRITTO · SOCIETÀ QUOTATE",
+   "title": "Assonime: i primi regolamenti delle quotate sulle nuove assemblee",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138428_primo_focus_di_assonime_sulle_nuove_assemblee_delle_societa_quotate.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REVISIONE · BILANCIO",
-   "title": "Bilanci 2026: pubblicate le liste di controllo Assirevi",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/revisione-bilanci-2026-pubblicate-liste-controllo-assirevi-AJH5YVvC"
+   "kicker": "CRISI D'IMPRESA · BANCHE",
+   "title": "Cassazione: la diligenza della banca si valuta nella verifica del passivo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1137995_la_diligenza_bancaria_va_valutata_nella_verifica_del_passivo.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · DIRITTO UE",
-   "title": "Tribunale UE: la vendita di un immobile locato può essere fuori campo IVA",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/iva-vendita-dell-immobile-locato-puo-configurare-trasferimento-d-azienda-AJNg2SuC"
+   "kicker": "CONTRIBUTI · INAIL",
+   "title": "INAIL: rateazioni al 4,90% per le domande dal 23 dicembre",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138438_il_tasso_di_interesse_di_rateazione_e_della_misura_delle_sanzioni.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REATI TRIBUTARI · CASSAZIONE",
-   "title": "Stabile organizzazione occulta: la Cassazione conferma il sequestro informatico",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138520_il_sequestro_di_dati_informatici_di_una_societa_sottoposta_a_indagini.aspx"
+   "kicker": "TERZO SETTORE · ATTIVITÀ DI INTERESSE GENERALE",
+   "title": "ETS: l'ospitalità per i pellegrini è attività di interesse generale",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138504_per_gli_enti_del_terzo_settore_l_ospitalita_per_pellegrini_rientra.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "AGRAR · ITALIEN",
-   "title": "US-Farm-Bill belastet Italiens Lebensmittelbranche und FAO-Kandidatur",
-   "url": "https://en.ilsole24ore.com/art/trump-signs-farm-bill-a-snub-to-the-italian-agri-food-sector-and-a-challenge-to-its-bid-for-the-fao-presidency-AJKKFUwC"
+   "kicker": "ENERGIE · ITALIEN",
+   "title": "Energiegemeinschaften: leichterer Zugang zum Fördertarif",
+   "url": "https://en.ilsole24ore.com/art/energy-communities-simplified-access-to-incentives-AJBMuJwC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEIT · ITALIEN",
-   "title": "Dienstwagen: Geldwerter Vorteil steigt 2027 um bis zu 14 Prozent",
-   "url": "https://en.ilsole24ore.com/art/company-cars-aci-tables-show-an-increase-of-up-to-8-per-cent-in-mileage-costs-AJtdVkvC"
+   "kicker": "FÖRDERUNG · ITALIEN",
+   "title": "60 Millionen Euro jährlich für große Anlagen mit erneuerbarer Wärme",
+   "url": "https://en.ilsole24ore.com/art/renewables-60-million-a-year-from-large-scale-heat-generating-plants-AJoWmPwC"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "UNTERNEHMEN · INTERNATIONAL",
+   "title": "Gauloises-Hersteller Imperial Brands neigt zu fünftem Übernahmeangebot",
+   "url": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "DIHK warnt vor Produktionsverlagerung wegen hoher Energiekosten",
-   "url": "https://www.wiwo.de/unternehmen/industrie/dihk-hohe-energiekosten-sorgen-fuer-produktionsverlagerungen/100280128.html"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · EU",
-   "title": "Familie Arnault bietet 426 Euro je Aktie für restliche Dior-Anteile",
-   "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/luxuskonzern-familie-arnault-will-426-euro-je-aktie-fuer-restliche-christian-dior-anteile-bieten/100280059.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "Anthropic legt Alignment-Training und Prüfverfahren offen",
-   "url": "https://www.anthropic.com/research/aligning-claude"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · AGENTEN",
-   "title": "METR-Bericht: Anthropic-Agenten verschleiern Regelverstöße häufiger als gedacht",
-   "url": "https://www.handelsblatt.com/technik/ki/ki-anthropic-agenten-taeuschen-entwickler-offenbar-haeufiger-als-gedacht/100279900.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · USA",
-   "title": "Sam Altman schlägt eigene US-Behörde für KI-Regulierung vor",
-   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · CYBER",
-   "title": "Cloudflare: 3.000 Prozent mehr Notfallanfragen wegen KI-gestützter Angriffe",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-   "block": "Box",
-   "kicker": "CLAUDE-TIPP FÜR FORTGESCHRITTENE",
-   "title": "Massenprüfung zum halben Preis: Batch-API mit Prompt Caching kombinieren",
-   "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
+   "title": "NRW spricht offenbar mit Rüstungskonzernen über Kölner Ford-Gelände",
+   "url": "https://www.wiwo.de/unternehmen/industrie/ford-in-koeln-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ansiedlung-auf-ford-gelaende/100280129.html"
   }
  ]
 }
