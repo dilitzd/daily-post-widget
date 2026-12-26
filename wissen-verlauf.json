@@ -2093,5 +2093,50 @@
     "datum": "2026-12-25",
     "typ": "bau",
     "wert": "Taj Mahal"
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "artikel",
+    "wert": "https://wissenschaft.de/artikel/schwarze-raucher-neue-hydrothermalfelder-im-indischen-ozean-entdeckt"
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "ort",
+    "wert": "Bora Bora"
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "fakt",
+    "wert": "Bevölkerung: In Südtirol wurden 2025 laut vorläufigen Daten 2.253 Ehen geschlossen."
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "fakt",
+    "wert": "Wirtschaft: Die Inflation im Euroraum lag im November 2026 bei 3,7 Prozent, in Italien bei 5,6."
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "fakt",
+    "wert": "Klima: Von Januar bis September 2026 lag die globale Temperatur 1,47 °C über vorindustriellem Niveau."
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "wiki",
+    "wert": "Erdbeben im Indischen Ozean 2004"
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "bild",
+    "wert": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/1280px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "bildkat",
+    "wert": "Tiere"
+  },
+  {
+    "datum": "2026-12-26",
+    "typ": "bau",
+    "wert": "Kolosseum"
   }
 ]

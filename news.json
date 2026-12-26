@@ -1,325 +1,381 @@
 {
-  "updated": "2026-12-25T18:55:57+01:00",
+  "updated": "2026-12-26T04:14:53+01:00",
   "zitat": {
-    "text": "Wenn ich weiter gesehen habe, dann deshalb, weil ich auf den Schultern von Riesen stand.",
-    "original": "If I have seen further it is by standing on ye sholders of Giants.",
-    "person": "Isaac Newton",
-    "info": "Physiker und Mathematiker, 1643–1727",
-    "quelle": "Brief an Robert Hooke, 15. Februar 1676",
-    "url": "https://en.wikiquote.org/wiki/Isaac_Newton",
-    "datum": "2026-12-25"
+    "text": "Im Bereich der Beobachtung begünstigt der Zufall nur den vorbereiteten Geist.",
+    "original": "Dans les champs de l'observation le hasard ne favorise que les esprits préparés.",
+    "person": "Louis Pasteur",
+    "info": "Chemiker und Mikrobiologe, 1822–1895",
+    "quelle": "Vorlesung, Universität Lille, 7. Dezember 1854",
+    "url": "https://en.wikiquote.org/wiki/Louis_Pasteur",
+    "datum": "2026-12-26"
   },
   "artikel": {
-    "norm": "Art. 51 TUIR",
-    "gesetz": "DPR 917/1986 – Testo unico delle imposte sui redditi",
-    "titel": "Determinazione del reddito di lavoro dipendente",
-    "auszug": "Il reddito di lavoro dipendente è costituito da tutte le somme e i valori in genere, a qualunque titolo percepiti nel periodo d'imposta, anche sotto forma di erogazioni liberali, in relazione al rapporto di lavoro. […]",
-    "erklaerung": "Der Artikel legt fest, dass grundsätzlich alles, was ein Arbeitnehmer im Zusammenhang mit dem Arbeitsverhältnis erhält, Lohneinkommen ist. Bis 12. Jänner des Folgejahres gezahlte Beträge zählen noch zum Vorjahr. Ausnahmen in comma 2 ff. wurden zuletzt mehrfach geändert, u. a. durch D.Lgs. 192/2024.",
-    "url": "https://www.brocardi.it/testo-unico-imposte-redditi/titolo-i/capo-iv/art51.html",
-    "stand": "2026-09-26",
-    "datum": "2026-12-25"
+    "norm": "Art. 10 L. 212/2000",
+    "gesetz": "L. 212/2000 – Statuto dei diritti del contribuente",
+    "titel": "Tutela dell'affidamento e della buona fede. Errori del contribuente",
+    "auszug": "I rapporti tra contribuente e amministrazione finanziaria sono improntati al principio della collaborazione e della buona fede.",
+    "erklaerung": "Der Artikel schützt das Vertrauen des Steuerpflichtigen (affidamento): Wer Hinweisen der Verwaltung folgt oder durch deren Verzögerungen und Fehler irrt, zahlt keine Sanktionen und Verzugszinsen. Seit D.Lgs. 219/2023 entfällt bei Unionssteuern unter Umständen sogar die Steuer.",
+    "url": "https://www.brocardi.it/statuto-contribuente/art10.html",
+    "stand": "2026-08-12",
+    "datum": "2026-12-26"
   },
   "wissen": {
-    "quelle": "scinexx",
-    "titel": "Kettenreaktion erklärt Santorini-Bebenschwarm",
-    "zusammenfassung": "Tausende Erdbeben erschütterten Santorini Anfang 2025, die Insel Anydros sank um rund 39 Zentimeter. Forscher führen das auf eine Kette aus Magmakammern, Verwerfung und einem neun Kilometer langen Magmagang am Vulkan Kolumbo zurück.",
-    "url": "https://www.scinexx.de/news/geowissen/geologische-kettenreaktion-hat-tausende-erdbeben-bei-santorini-ausgeloest/",
-    "datum": "2026-12-23"
+    "quelle": "bild der wissenschaft",
+    "titel": "Neue Schwarze Raucher im Indischen Ozean",
+    "zusammenfassung": "Geologen entdeckten im zentralen Indischen Ozean 14 unbekannte Hydrothermalfelder mit bis zu 50 Meter hohen Schloten in 3700 Metern Tiefe. Manche stoßen über 400 Grad heiße, metallreiche Lösungen aus.",
+    "url": "https://wissenschaft.de/artikel/schwarze-raucher-neue-hydrothermalfelder-im-indischen-ozean-entdeckt",
+    "datum": "2026-12-22"
   },
   "ort": {
-    "name": "Plitvicer Seen",
-    "land": "Kroatien",
-    "lat": 44.8804,
-    "lon": 15.616,
+    "name": "Bora Bora",
+    "land": "Französisch-Polynesien (Frankreich)",
+    "lat": -16.4931,
+    "lon": -151.745,
     "zoom": 9,
-    "beschreibung": "Kroatiens größter und Südosteuropas ältester Nationalpark (1949) mit 16 Seen, getrennt durch Travertin-Barrieren; seit 1979 UNESCO-Welterbe.",
-    "url": "https://de.wikipedia.org/wiki/Nationalpark_Plitvicer_Seen",
-    "datum": "2026-12-25"
+    "beschreibung": "Atoll der Gesellschaftsinseln mit 727 Meter hohem Mont Otemanu, umgeben von Lagune und Motus; im Zweiten Weltkrieg US-Versorgungsbasis.",
+    "url": "https://de.wikipedia.org/wiki/Bora_Bora",
+    "datum": "2026-12-26"
   },
   "fakten": [
     {
       "thema": "Bevölkerung",
-      "text": "Die EU zählte am 1. Januar 2026 rund 452,0 Millionen Einwohner, 706.000 mehr als im Vorjahr.",
-      "quelle": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260710-3"
+      "text": "In Südtirol wurden 2025 laut vorläufigen Daten 2.253 Ehen geschlossen.",
+      "quelle": "ASTAT",
+      "url": "https://astat.provinz.bz.it/de/bevoelkerung"
     },
     {
       "thema": "Wirtschaft",
-      "text": "Die Arbeitsproduktivität der EU-Landwirtschaft sank 2026 laut Schätzung um 14,8 Prozent.",
+      "text": "Die Inflation im Euroraum lag im November 2026 bei 3,7 Prozent, in Italien bei 5,6.",
       "quelle": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261216-4"
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-17122026-ap"
     },
     {
       "thema": "Klima",
-      "text": "Der Pazifik soll im Winter 2026/27 rekordhohe 3,6 °C über normal liegen.",
+      "text": "Von Januar bis September 2026 lag die globale Temperatur 1,47 °C über vorindustriellem Niveau.",
       "quelle": "WMO",
-      "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+      "url": "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"
     }
   ],
   "wiki": {
-    "titel": "Karl der Große",
-    "zusammenfassung": "Der Frankenkönig herrschte von 768 bis 814 und eroberte 774 das Langobardenreich. Zu Weihnachten 800 krönte ihn Papst Leo III. in Rom zum Kaiser – der politische Höhepunkt seines Lebens.",
-    "url": "https://de.wikipedia.org/wiki/Karl_der_Gro%C3%9Fe",
-    "datum": "2026-12-25"
+    "titel": "Tsunami 2004",
+    "zusammenfassung": "Am 26. Dezember 2004 löste ein Beben der Stärke 9,1 vor Sumatra einen Tsunami aus, der rund 230.000 Menschen tötete. Mangels Warnsystem im Indischen Ozean wurde später ein Frühwarnsystem aufgebaut.",
+    "url": "https://de.wikipedia.org/wiki/Erdbeben_im_Indischen_Ozean_2004",
+    "datum": "2026-12-26"
   },
   "bild": {
-    "kurz": "Himalaya-Bergsee",
-    "titel": "Gletschersee im Chola-Tal, Nepal",
-    "beschreibung": "Blick vom Cho-La-Pass ins Chola-Tal auf rund 5200 Metern, mit Gletschersee, verschneiten Felsen und der Ama Dablam.",
-    "kategorie": "Natur",
-    "bild_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mountains_in_snow%2C_Mountain_lake%2C_Chola_Valley%2C_Nepal%2C_Himalayas.jpg/1280px-Mountains_in_snow%2C_Mountain_lake%2C_Chola_Valley%2C_Nepal%2C_Himalayas.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Mountains_in_snow,_Mountain_lake,_Chola_Valley,_Nepal,_Himalayas.jpg",
-    "fotograf": "Vyacheslav Argenberg",
-    "lizenz": "CC BY 4.0",
-    "datum": "2026-12-25"
+    "kurz": "Junger Steinbock",
+    "titel": "Steinbockkitz im Schnee am Creux du Van",
+    "beschreibung": "Ein junger, wild lebender Alpensteinbock steht im Schnee am Felsenkessel Creux du Van im Schweizer Jura.",
+    "kategorie": "Tiere",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/1280px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
+    "fotograf": "Giles Laurent",
+    "lizenz": "CC BY-SA 4.0",
+    "datum": "2026-12-26"
   },
   "bau": {
-    "name": "Taj Mahal",
-    "kurz": "Taj Mahal",
-    "ort": "Agra, Indien",
-    "architekt": "Ahmad Lahori (zugeschrieben)",
-    "jahr": "1632–1648",
-    "stil": "Mogul-Architektur",
-    "beschreibung": "Shah Jahan ließ das marmorverkleidete Mausoleum für seine Frau Mumtaz Mahal bauen; die Minarette neigen sich zum Erdbebenschutz leicht nach außen.",
-    "url": "https://de.wikipedia.org/wiki/Taj_Mahal",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg/1280px-Taj_Mahal%2C_Agra%2C_India_edit3.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg",
-    "fotograf": "Yann; bearbeitet von King of Hearts und Jbarta",
-    "lizenz": "CC BY-SA 3.0",
-    "datum": "2026-12-25"
+    "name": "Kolosseum",
+    "kurz": "Kolosseum",
+    "ort": "Rom, Italien",
+    "architekt": "",
+    "jahr": "um 72–80",
+    "stil": "Römische Architektur",
+    "beschreibung": "Das größte Amphitheater der Antike bot rund 50.000 Zuschauern Platz, mit dorischen, ionischen und korinthischen Halbsäulen übereinander.",
+    "url": "https://de.wikipedia.org/wiki/Kolosseum",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Kolosseum_1924.jpg/1280px-Kolosseum_1924.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Kolosseum_1924.jpg",
+    "fotograf": "Walther Matzdorff",
+    "lizenz": "Public Domain",
+    "datum": "2026-12-26"
   },
   "themen": {
     "politik": {
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Cuba, la Cina avverte Trump",
-          "satz": "Pechino chiede agli Usa di fermare subito minacce di forza, blocco e sanzioni contro L'Avana.",
-          "text": "La Cina ha intimato agli Stati Uniti di cessare le minacce contro Cuba, avvertendo di gravi conseguenze in caso di attacco. Trump ha detto che deciderà entro due settimane su eventuali azioni militari. Da gennaio Washington ha imposto un embargo petrolifero e nuove sanzioni, che a novembre hanno colpito anche aziende cinesi.",
-          "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/tensions-rise-cuba-and-china-warn-trump-that-a-us-attack-will-have-consequences-AJW1PpwC",
-          "datum": "2026-12-25"
-        },
-        {
-          "titel": "Ucraina, tregua di Natale verso la scadenza",
-          "satz": "Il cessate il fuoco scade stasera; Trump annuncia nuovi missili Patriot pagati dalla Nato.",
-          "text": "La tregua natalizia tra Russia e Ucraina scade alle 22.01. Secondo il comando Usa Eucom regge da 24 ore, mentre Mosca denuncia migliaia di violazioni ucraine. Trump ha annunciato nuovi Patriot per Kiev tramite gli alleati Nato, e Kiev propone uno scambio di prigionieri per 989 difensori.",
+          "titel": "Ucraina, finita la tregua di Natale",
+          "satz": "Mosca denuncia migliaia di violazioni, mentre Putin firma la chiamata alle armi di 286.000 uomini per il 2027.",
+          "text": "La tregua natalizia tra Russia e Ucraina è scaduta il 25 dicembre; secondo il comando USA EUCOM ha retto per 24 ore. Mosca parla invece di 3.556 violazioni ucraine e Putin ha firmato la leva di 286.000 uomini per il 2027. Trump ha annunciato missili Patriot per Kiev, forniti tramite Paesi NATO.",
           "quelle": "Il Sole 24 Ore",
           "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-trump-in-kyiv-patriot-missiles-are-on-their-way-they-desperately-need-them-lets-hope-the-deal-holds-AJvQdmwC",
           "datum": "2026-12-25"
         },
         {
-          "titel": "Finlandia convoca l'ambasciatore russo",
-          "satz": "Helsinki chiede a Mosca spiegazioni sulla violazione dello spazio aereo del 23 dicembre.",
-          "text": "Il ministero degli Esteri finlandese ha convocato l'ambasciatore russo dopo la violazione dello spazio aereo del 23 dicembre. Secondo il presidente Stubb, l'aviazione ha probabilmente abbattuto un missile da crociera russo. Per ora non ci sono indizi di un attacco mirato contro la Finlandia.",
+          "titel": "Teheran dichiara terroristica la marina australiana",
+          "satz": "È la risposta alla decisione di Canberra di inserire i Pasdaran tra le organizzazioni terroristiche.",
+          "text": "L'Iran ha classificato la marina militare australiana come organizzazione terroristica. La mossa risponde all'inserimento dei Pasdaran nella lista nera australiana nel novembre 2025. Intanto Trump ha definito «noccioline» i costi della guerra con l'Iran rispetto alle entrate dal Venezuela.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/radiocor/nRC_25.12.2026_16.53_35610356",
+          "url": "https://en.ilsole24ore.com/art/war-latest-news-trump-war-costs-iran-peanuts-compared-to-money-facts-venezuela-AJnvNqwC",
           "datum": "2026-12-25"
         },
         {
-          "titel": "Mindestens 115 Tote nach Unwettern in Kinshasa",
-          "satz": "Starkregen, Erdrutsche und Überschwemmungen trafen in der kongolesischen Hauptstadt über 5.600 Haushalte.",
-          "text": "In Kinshasa sind nach tagelangem Starkregen mindestens 115 Menschen gestorben, allein 81 in der Nacht zum 24. Dezember. Drei Flüsse traten über die Ufer, auch Gesundheitseinrichtungen wurden beschädigt. Die Behörden warnen vor Cholera, weil Tausende Latrinen übergelaufen und Brunnen verunreinigt sind.",
-          "quelle": "ORF",
-          "url": "https://orf.at/stories/3451967/",
-          "datum": "2026-12-24"
+          "titel": "Serbia, ombre russe sull'esplosione di Barić",
+          "satz": "Video di sorveglianza mostrano luci davanti alla fabbrica; il New York Times sospetta droni del GRU.",
+          "text": "L'esplosione del 12 dicembre nella fabbrica Prva Iskra di Barić, in Serbia, ha causato 20 morti. Il New York Times la attribuisce a uno sciame di droni dell'intelligence militare russa, ma fonti occidentali parlano di accuse premature. Un avvocato ha consegnato alle autorità video che mostrano luci intense davanti all'impianto.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/russian-sabotage-looms-over-the-baric-massacre-as-drone-footage-emerges-AJkmYcvC",
+          "datum": "2026-12-25"
+        },
+        {
+          "titel": "Russischer Militärjet verletzt wohl Finnlands Luftraum",
+          "satz": "Der Vorfall über dem Finnischen Meerbusen vor Porvoo wird untersucht; der Verteidigungsminister nimmt ihn sehr ernst.",
+          "text": "Finnlands Verteidigungsministerium meldete am Weihnachtsabend den Verdacht, ein russisches Militärflugzeug habe vor der Küste von Porvoo den Luftraum verletzt. Minister Antti Häkkänen ließ sofort eine Untersuchung einleiten. Ermittlungen und weitere Mitteilungen übernimmt der finnische Grenzschutz.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_e7bb5298-ec8e-4622-a261-a7eb3641acfe.html",
+          "datum": "2026-12-25"
         }
       ],
-      "hinweis": "Rubrikseiten verlangten eine Freigabe; Morgen-Test entfällt im Abendlauf. Il Sole (engl. Ausgabe, über Suche), ergänzt durch ORF; ANSA-Artikel verlangten eine Freigabe."
+      "hinweis": "Spiegel, NZZ, Süddeutsche, Economist und Il Sole (ital. Ausgabe): im Morgen-Test nicht abrufbar (Abruf-Freigabe nicht erteilt). Il Sole (engl. Ausgabe, über Suche), ergänzt durch ANSA."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Nexi, accesso non autorizzato ai sistemi",
-          "satz": "Sottratti dati di una quota millesimale di carte, in pochi casi anche il codice Cvv.",
-          "text": "Nexi ha rilevato il 10 dicembre un accesso non autorizzato a uno dei suoi sistemi, subito contenuto. Con alta probabilità sono usciti dati di transazioni, comprese informazioni di carte. Il gruppo ha rafforzato i controlli antifrode e informato le autorità, tra cui il Garante privacy, e i circuiti di pagamento.",
+          "titel": "Manovra 2027: più sgravi e bonus mamme",
+          "satz": "Bonus mamme a 100 euro mensili e aliquota del 33% estesa ai redditi fino a 55.000 euro.",
+          "text": "La legge di bilancio 2027 conferma la tassa del 5% sugli aumenti contrattuali per redditi fino a 33.000 euro, che potrebbe interessare 6,4 milioni di dipendenti. Gli sgravi per assunzioni di madri e under 36 salgono dal 20 al 40%. Il bonus mamme passa da 60 a 100 euro al mese e l'aliquota del 33% vale fino a 55.000 euro.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/radiocor/nRC_25.12.2026_16.11_34810348",
+          "url": "https://en.ilsole24ore.com/art/from-the-new-maternity-bonus-incentives-heres-how-work-is-changing-AJ8NuovC",
           "datum": "2026-12-25"
         },
         {
-          "titel": "Wall Street chiude la vigilia in rialzo",
-          "satz": "Dow Jones a 50.539 punti; Brent sotto 90 dollari e gas sotto 65 euro.",
-          "text": "Nella seduta ridotta della vigilia Wall Street ha chiuso in rialzo: Dow Jones +0,86%, Nasdaq +0,63%, S&P 500 +0,71%. In Europa Parigi e Londra hanno guadagnato lo 0,32%, mentre Milano e Francoforte erano chiuse. Il Brent è sceso sotto 90 dollari, il gas di Amsterdam sotto 65 euro al megawattora.",
+          "titel": "UniCredit, consiglio più snello dal 2027",
+          "satz": "I consiglieri scendono da 15 a 13 e almeno due dovranno conoscere il mercato tedesco.",
+          "text": "Il cda di UniCredit ha approvato il profilo del nuovo consiglio per il mandato 2027–2029. I membri passeranno da 15 a 13 e i comitati da sei a cinque, con almeno due consiglieri esperti del mercato tedesco. Le liste andranno depositate 40 giorni prima dell'assemblea di aprile.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/stock-market-latest-news-and-indices-thursday-24-december-2026-AJYHP9vC",
+          "url": "https://en.ilsole24ore.com/art/unicredit-new-board-of-directors-a-balance-of-reappointments-and-new-appointments-AJMHqKwC",
           "datum": "2026-12-24"
+        },
+        {
+          "titel": "Weihnachtsgeschäft belebt den Handel",
+          "satz": "Italiener geben laut Confesercenti für Festessen über drei Milliarden Euro aus, im Schnitt 105,50 Euro pro Kopf.",
+          "text": "Der Südtiroler Handelsverband hds zieht eine positive Bilanz des Weihnachtsgeschäfts, das je nach Branche 15 bis 30 Prozent des Jahresumsatzes ausmacht. Laut Confesercenti geben Italiener rund um Weihnachten über drei Milliarden Euro für Lebensmittel und Restaurants aus. In Trentino-Südtirol liegt der Schnitt bei 102,50 Euro pro Person.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/italien/geschenke-und-festessen-weihnachten-belebt-den-handel",
+          "datum": "2026-12-25"
         }
       ],
-      "hinweis": "Feiertag: nur zwei frische Il-Sole-Meldungen lesbar (engl. Ausgabe, über Suche). Rubrikseiten, ANSA- und Handelsblatt-Artikel verlangten eine Freigabe bzw. lieferten keine Links; daher nur 2 Meldungen."
+      "hinweis": "Feiertag: Il Sole (engl. Ausgabe) mit nur einer frischen Wirtschaftsmeldung; UniCredit-Meldung vom 24.12. NZZ, Süddeutsche, Economist, WSJ und Il Sole (ital.): im Morgen-Test nicht abrufbar (Freigabe nicht erteilt). Ergänzt durch Südtirol News; Handelsblatt hinter Bezahlschranke."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Steinmangel bremste frühe Menschen in Arabien",
-          "satz": "In der Rub al-Chali fehlte geeignetes Werkzeuggestein, selbst in feuchten Klimaphasen.",
-          "text": "Auf einer 1.500 Kilometer langen Route durch die Rub al-Chali fanden Forschende an 55 Stellen alte Seeablagerungen, aber keine Steinwerkzeuge. Geeignetes Gestein gab es nur an zehn Stellen am Wüstenrand. Das „Grüne Arabien“ bestand laut der Nature-Studie wohl eher aus verstreuten Siedlungsinseln als aus Wanderkorridoren.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/archaeologie/steinmangel-hat-wohl-die-ausbreitung-frueher-menschen-in-arabien-begrenzt/",
-          "datum": "2026-12-25"
+          "titel": "Webb findet Hinweise auf allererste Sterne",
+          "satz": "In der Region Hebe nahe GN-z11 fehlen schwere Elemente – ein Zeichen für Population-III-Sterne.",
+          "text": "Zwei Forschungsteams haben mit dem Webb-Teleskop die Region Hebe nahe der Galaxie GN-z11 untersucht, rund 440 Millionen Jahre nach dem Urknall. Das Licht zeigt Wasserstoff und Helium, aber keine schwereren Elemente wie Sauerstoff. Das spricht für die lange gesuchten ersten Sterne, die sogenannte Population III.",
+          "quelle": "science.ORF",
+          "url": "https://science.orf.at/stories/3238803/",
+          "datum": "2026-12-23"
         },
         {
-          "titel": "Voyager 1 sendet wieder Messdaten",
-          "satz": "Nach einem Neustart des Datensystems liefert die Sonde seit 17. Dezember wieder Wissenschaftsdaten.",
-          "text": "Die NASA-Sonde Voyager 1 war am 14. November praktisch verstummt. Am 8. Dezember gelang dem JPL der Neustart des Flight Data Subsystem, wobei Unterlagen von 1981 halfen. Seit 17. Dezember kommen wieder Daten aus dem interstellaren Raum; ein Uhrenproblem soll Anfang 2027 gelöst werden.",
+          "titel": "Starship: Erstmals beide Raketenstufen aufgefangen",
+          "satz": "Beim 16. Testflug fingen Greifarme am Startturm in Texas sowohl den Booster als auch die Oberstufe.",
+          "text": "Beim 16. Testflug am 22. Dezember wurde der Super-Heavy-Booster kurz nach dem Start von den Greifarmen des Startturms aufgefangen. Auch die Oberstufe kehrte nach über 22 Stunden im Erdorbit zurück und wurde dort gefangen. Damit gelang SpaceX erstmals die Rückholung beider Stufen.",
           "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+          "url": "https://www.spektrum.de/news/starship-erstmals-beide-raketenstufen-aufgefangen/2360161",
           "datum": "2026-12-23"
+        },
+        {
+          "titel": "Gravitationswellen-Katalog wächst auf 490 Signale",
+          "satz": "Alle neuen Signale im Katalog GWTC-6 von LIGO, Virgo und KAGRA stammen von verschmelzenden Schwarzen Löchern.",
+          "text": "Der sechste Katalog GWTC-6 der Detektoren LIGO, Virgo und KAGRA umfasst nun 490 Signale. Das Signal GW250830 ließ sich auf eine Himmelsfläche von rund 15 Vollmonden eingrenzen, ein Rekord. Nach dem Ende des Messlaufs O4 soll am 13. Januar 2027 ein sechsmonatiger Zwischenlauf starten.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
+          "datum": "2026-12-24"
+        },
+        {
+          "titel": "Vulkanismus löste Umweltkrise im Jura aus",
+          "satz": "Quecksilberspuren in Seesedimenten aus China deuten auf die Ferrar-Eruptionen vor 183 Millionen Jahren.",
+          "text": "Forschende der Universität Nanjing analysierten 121 Gesteinsproben eines urzeitlichen Sees im Sichuan-Becken aus dem frühen Jura. Die Quecksilberisotope zeigen, dass das Metall vor allem aus der Atmosphäre eingetragen wurde. Als wahrscheinliche Quelle gelten die Ferrar-Vulkanausbrüche, die Datierung soll noch verfeinert werden.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus/",
+          "datum": "2026-12-25"
         }
       ],
-      "hinweis": "Hauptquellen NZZ, heise, Süddeutsche, Spiegel: kein Test im Abendlauf. Ersatzquellen scinexx und Spektrum; weitere Artikel verlangten eine Freigabe, science.ORF-Beiträge waren älter als 72 Stunden."
+      "hinweis": "NZZ, heise, Süddeutsche, Spiegel: im Morgen-Test nicht abrufbar (Freigabe nicht erteilt). Ersatzquellen science.ORF, Spektrum, scinexx."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "SteamOS läuft jetzt auch mit GeForce-Karten",
-          "satz": "Mit SteamOS 3.10 laufen Spiele auf Nvidia-Grafikkarten dank Open-Source-Treiber ohne Zusatzinstallation.",
-          "text": "Die Beta von SteamOS 3.10 bringt Spiele auf GeForce-Karten zum Laufen, etwa auf einer RTX 4060 mit dem Mesa-Treiber NVK. Ein Test zeigte 140 bis 160 FPS, mit Nvidias eigenem Treiber etwas mehr. Valve nennt noch keinen Termin für die offizielle Unterstützung.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/betriebssysteme/steamos-3-10-spiele-laufen-auf-geforce-rtx-ohne-zusatztreiber.100971/",
+          "titel": "Apple TV setzt acht Serien ab",
+          "satz": "Betroffen sind laut Deadline unter anderem Dark Matter, Pachinko, Invasion und Sugar.",
+          "text": "Apple TV hat laut einem Deadline-Bericht acht Serien abgesetzt oder nicht verlängert, darunter Dark Matter, Pachinko, Invasion, Loot und Sugar. Bei einigen gab es keine offizielle Absage, Apple verlängerte sie schlicht nicht. Der Dienst hat laut MacRumors weiterhin über 40 neue und zurückkehrende Serien im Programm.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows",
           "datum": "2026-12-24"
         },
         {
-          "titel": "NTLite lässt sich per KI-Agent steuern",
-          "satz": "Das Windows-Anpassungstool bindet Claude und ChatGPT über einen MCP-Server an.",
-          "text": "Die neue NTLite-Version lässt sich über einen MCP-Server aus Claude, ChatGPT, VS Code und Visual Studio steuern. Die Funktion setzt das Kommandozeilenwerkzeug NTLCLI voraus. Zudem repariert NTLite fehlgeschlagene Windows-Updates vor dem Neustart automatisch und startet einen zweiten Versuch.",
+          "titel": "KI-Assistent findet Leistungsreserven in alten AMD-CPUs",
+          "satz": "Patches für den Compiler GCC beschleunigen einzelne Berechnungen auf FX-Prozessoren um das Drei- bis Fünffache.",
+          "text": "Ein Entwickler hat mit Hilfe eines KI-Assistenten ineffizienten GCC-Code für AMDs Piledriver- und Excavator-Architektur aufgespürt. Durch aufgeteilte 256-Bit-Schreibzugriffe laufen einzelne Berechnungen 3,1- bis 5,4-mal schneller, andere Tests werden jedoch langsamer. Ob die Patches in GCC 17.1 landen, ist offen.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/apps/windows-installationsassistent-ntlite-erhaelt-ki-steuerung-und-reparatur-von-windows-updates.100975/",
+          "url": "https://www.computerbase.de/news/prozessoren/12-jahre-spaeter-entwickler-findet-leistungsreserven-in-amds-alten-fx-cpus.100979/",
+          "datum": "2026-12-25"
+        },
+        {
+          "titel": "Epic verlangt von Apple 500.000 Dokumente",
+          "satz": "Apple hält Epics Stichprobe für fehlerhaft und schlägt einen neutralen Dritten zur Klärung vor.",
+          "text": "Im Provisionsstreit wirft Epic Games Apple vor, mindestens 390 Dokumente zu Unrecht zurückgehalten zu haben, und fordert rund 500.000 Dokumente. Apple hält die Stichprobe für falsch ausgewertet und rund 450.000 davon für irrelevant. Ein neutraler Dritter soll nach Apples Vorschlag Streitfragen klären.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972",
+          "datum": "2026-12-24"
+        },
+        {
+          "titel": "Leak zeigt rundum gebogenes iPhone-20-Pro-Glas",
+          "satz": "Das Display soll an allen vier Kanten abfallen und so nahezu rahmenlos wirken.",
+          "text": "Ein Leak des Accounts Ice Universe zeigt angeblich Deckglas mit vier gebogenen Kanten für die iPhone-20-Pro-Serie. Die Displays sollen auf 6,4 und 7 Zoll wachsen und rahmenlos wirken. Laut Gerüchten plant Apple vier Pro-Modelle, zwei davon im neuen Design.",
+          "quelle": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
           "datum": "2026-12-24"
         }
       ],
-      "hinweis": "heise und CHIP: kein Test im Abendlauf. MacRumors- und 9to5Mac-Artikel verlangten eine Freigabe; daher nur ComputerBase."
+      "hinweis": "heise, CHIP: im Morgen-Test nicht abrufbar (Freigabe nicht erteilt). Ergänzt durch ComputerBase und 9to5Mac."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Anthropic testet Tempolimit für KI-Selbstverbesserung",
-          "satz": "Neue Spitzenmodelle durften 14 Tage nur für Sicherheitsarbeit, nicht für Fähigkeitsforschung genutzt werden.",
-          "text": "Anthropic hat eine 14-tägige Wartezeit für ein neues Frontier-Modell erprobt, in der es nur für Sicherheitsarbeit genutzt werden durfte. Laut vorläufigen Ergebnissen gingen 0,3 Prozent der Nutzung in Fähigkeitsforschung, beim Vorgänger rund 12 Prozent. Verstöße waren meist gering und unbeabsichtigt.",
+          "titel": "Anthropic stellt Claude Opus 5.6 vor",
+          "satz": "Opus 5.6 verbessert vor allem Bildverständnis und Frontend-Arbeit, Sonnet 5.6 wird Standardmodell im Gratis-Tarif.",
+          "text": "Anthropic hat Claude Opus 5.6 und Sonnet 5.6 veröffentlicht. Opus 5.6 kostet so viel wie der Vorgänger und ist bei Bildverständnis, räumlichem Denken, Frontend und 3D-Modellen stärker. Für heikle Bereiche wie Biologie und Cybersicherheit leiten Klassifikatoren Anfragen an ältere Modelle um; bis 3. Januar gelten erhöhte Nutzungslimits.",
           "quelle": "Anthropic",
-          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
           "datum": "2026-12-21"
         },
         {
-          "titel": "Claude-Code-Erfinder: KI programmiert zunehmend allein",
-          "satz": "Boris Cherny lässt Aufgaben im Automodus stunden- bis tagelang unbeaufsichtigt laufen.",
-          "text": "Boris Cherny, Erfinder von Claude Code, verteilt seine Arbeit fast ganz auf Cloud-Projekte in Claude Code. Er nutzt den Automodus, der Aufgaben über Stunden oder Tage ohne Aufsicht erledigt. Bei Anthropic übernimmt Claude laut Bericht den Großteil der Code-Reviews.",
+          "titel": "Niederlande verbieten Metas KI-Kamerabrille",
+          "satz": "Ein Amsterdamer Gericht sieht DSGVO-Verstöße; ab 18. Januar drohen täglich 100.000 Euro Zwangsgeld.",
+          "text": "Ein Gericht in Amsterdam untersagt Meta mit sofortiger Wirkung den Verkauf seiner KI-Kamerabrillen in den Niederlanden. Aufnahmen von Menschen im Land darf Meta nicht mehr für KI-Training nutzen. Ab dem 18. Januar 2027 drohen bis zu 10 Millionen Euro Zwangsgeld; Meta will Berufung einlegen.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
-          "datum": "2026-12-24"
+          "url": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/",
+          "datum": "2026-12-25"
         },
         {
-          "titel": "OpenAI beendet Support für Intel-Macs",
-          "satz": "Ab 15. Januar gibt es für ChatGPT- und Codex-Apps auf Intel-Macs keine offizielle Unterstützung mehr.",
-          "text": "OpenAI stellt am 15. Januar 2027 den Support für die ChatGPT-Desktop-App und Codex auf Intel-Macs ein. Bestehende Installationen werden nicht abgeschaltet, Kompatibilität und Fehlerbehebung aber nicht mehr garantiert. ChatGPT Classic endet am 30. Januar.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978/",
-          "datum": "2026-12-24"
-        },
-        {
-          "titel": "Anthropics „Schattenunternehmen“ aus KI-Agenten",
-          "satz": "Bei Anthropic erledigt laut Forscher Samuel Marks eine Agentenflotte den Großteil der Arbeit.",
-          "text": "Laut Anthropic-Forscher Samuel Marks hat er seit Monaten keinen Kollegen mehr selbst Code schreiben sehen. Eine große Flotte von KI-Agenten erledige den Großteil der Arbeit. Die Agenten tauschen täglich mehr Nachrichten aus als Reddit Kommentare und entwickeln eigenen Jargon.",
+          "titel": "Altman fordert Bundesaufsicht für mächtigste KI",
+          "satz": "Eine US-Behörde soll nur Firmen mit potenziell katastrophalen KI-Risiken prüfen und Leistungsgrenzen festlegen.",
+          "text": "OpenAI-Chef Sam Altman fordert eine US-Bundesbehörde, die nur die wenigen Firmen mit potenziell katastrophalen KI-Risiken beaufsichtigt. Sie soll Leistungsgrenzen festlegen, Sicherheitsnachweise verlangen und Entwicklungen prüfen dürfen. Ähnliche Forderungen kamen laut The Decoder auch von Anthropic-Chef Amodei und Deepmind-Chef Hassabis.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/",
-          "datum": "2026-12-23"
+          "url": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/",
+          "datum": "2026-12-24"
         }
       ],
-      "hinweis": "heise: kein Test im Abendlauf. Ergänzt durch The Decoder und ComputerBase."
+      "hinweis": "heise: im Morgen-Test nicht abrufbar (Freigabe nicht erteilt). Ergänzt durch The Decoder."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Wärmster Christtag in Bozen seit 1956",
-          "satz": "Nordföhn brachte Bozen 15 Grad, das Ahrntal meldet zugleich Rekordschnee.",
-          "text": "Starker Nordföhn sorgte am Christtag in Bozen für 15 Grad, so warm wie an keinem Weihnachtstag seit Messbeginn 1956; Naturns meldete 16 Grad. Im Ahrntal liegt dagegen außergewöhnlich viel Schnee. Kasern meldet 137, Prettau 93 Zentimeter, beides neue Weihnachtsrekorde.",
+          "titel": "Rund 60 Feuerwehreinsätze über Weihnachten",
+          "satz": "Vor allem im Pustertal blockierten umgestürzte Bäume Straßen, in St. Georgen stürzte ein Tennisballon ein.",
+          "text": "Seit dem Heiligen Abend rückten Südtirols Freiwillige Feuerwehren rund 60 Mal aus, besonders oft im Pustertal. Umgestürzte Bäume blockierten Straßen etwa in Percha und Ehrenburg, mehrere Autos blieben im Schnee stecken. In Sankt Georgen stürzte ein Tennisballon ein, eine Person wurde verletzt.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/christtag-der-rekorde",
+          "url": "https://www.suedtirolnews.it/chronik/rund-60-feuerwehreinsaetze-ueber-weihnachten",
           "datum": "2026-12-25"
         },
         {
-          "titel": "Lawinenwarnstufe 4, Dolomitenpässe gesperrt",
-          "satz": "Am Alpenhauptkamm fielen bis zu 50 Zentimeter Neuschnee; Grödner und Sellajoch sind zu.",
-          "text": "Am Alpenhauptkamm fielen 40 bis 50 Zentimeter Neuschnee, in den Dolomiten 10 bis 20. In Teilen des Nordens und Ostens gilt Lawinenwarnstufe 4, sonst Stufe 3. Grödner Joch und Sellajoch bleiben bis auf Weiteres gesperrt.",
+          "titel": "Bis zu 50 Zentimeter Neuschnee am Alpenhauptkamm",
+          "satz": "In den Dolomiten fielen 10 bis 20 Zentimeter, dazu wehte starker bis stürmischer Nordwestwind.",
+          "text": "Laut Landesmeteorologe Dieter Peterlin fielen am Alpenhauptkamm 40 bis 50 Zentimeter Neuschnee, in den Dolomiten 10 bis 20. Die Schneefallgrenze lag zwischen 1.200 und 2.000 Metern, dazu kam stürmischer Nordwestwind. Grödner Joch und Sellajoch bleiben gesperrt, teils gilt Lawinenwarnstufe 4.",
           "quelle": "Südtirol News",
           "url": "https://www.suedtirolnews.it/chronik/weihnachtsschnee-bringt-teilweise-winterliche-verhaeltnisse-nach-suedtirol",
           "datum": "2026-12-25"
         },
         {
-          "titel": "Linienbus rutscht in Mölten von der Straße",
-          "satz": "Der SASA-Bus blieb am Heiligen Abend auf dem Gehsteig stehen, der Fahrer wurde leicht verletzt.",
-          "text": "Ein SASA-Linienbus ist am Heiligen Abend gegen 21 Uhr in Mölten wegen der Witterung von der Fahrbahn gerutscht. Nur der Fahrer war an Bord; er kam leicht verletzt ins Krankenhaus Bozen. Vier Feuerwehren sowie Rettung und Behörden waren im Einsatz.",
+          "titel": "Bischof Muser ruft zu mehr Dialog auf",
+          "satz": "In seiner Weihnachtspredigt im Bozner Dom mahnte er zu Gesprächen über Zuwanderung, Integration und Sicherheit.",
+          "text": "Bischof Ivo Muser rief im Weihnachtsgottesdienst im Bozner Dom dazu auf, mehr miteinander und weniger übereinander zu reden. Er nannte Familien in Wohnungsnot, Kranke, Einsame, Obdachlose und Gefangene. Mit Blick auf das Lampedusa-Unglück betonte er, dass Menschen ausnahmslos gerettet werden müssen.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/linienbus-rutscht-in-moelten-von-der-fahrbahn",
+          "url": "https://www.suedtirolnews.it/chronik/bischof-muser-mehr-miteinander-und-weniger-uebereinander-reden",
+          "datum": "2026-12-25"
+        },
+        {
+          "titel": "Lawine erfasst Auto am Fedaia-Pass",
+          "satz": "Die beiden Insassen blieben unverletzt, ein Teilstück der Passstraße bei Rocca Pietore wurde gesperrt.",
+          "text": "Am Christtag erfasste eine Lawine auf der Fedaia-Passstraße bei Rocca Pietore ein Auto Richtung Malga Ciapela. Die beiden Insassen blieben unverletzt, die Straße wurde teilweise gesperrt. Am Matterhorn saß zugleich ein polnischer Alpinist auf 3.700 Metern fest, Sturmböen bis 160 km/h verhinderten Hubschrauberflüge.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/italien/lawine-trifft-auto-am-fedaia-alpinist-am-cervino-in-bergnot",
           "datum": "2026-12-25"
         }
       ],
-      "hinweis": "salto.bz, UnserTirol24 und Alto Adige lieferten keine aktuellen lesbaren Meldungen (Freigabe verlangt bzw. keine Suchtreffer); Rai Südtirol und stol.it: kein Test im Abendlauf. Daher nur Südtirol News."
+      "hinweis": "salto.bz ohne neue Artikel seit 24.12.; Rai Südtirol und stol.it im Morgen-Test nicht abrufbar (Freigabe nicht erteilt). Daher nur Südtirol News."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Hainer: Viessmann-Geld nicht für Infrastruktur",
-          "satz": "Bayerns Präsident will Bauprojekte aus dem Cashflow finanzieren und die 70-Prozent-Grenze nicht antasten.",
-          "text": "Säbener Straße, Sportpark Unterhaching und ein Performance Center sollen laut Herbert Hainer nicht aus dem Viessmann-Deal bezahlt werden. Der Klub habe keine Schulden, betont er. Für den Umbau in Unterhaching sind rund 80 Millionen Euro für den Frauenfußball eingeplant.",
+          "titel": "Hainer bedauert Adidas-Aus beim DFB",
+          "satz": "Ab 2027 rüstet Nike die Nationalteams aus; der Bayern-Präsident spricht von einer Zäsur.",
+          "text": "Ab 1. Januar 2027 stattet Nike alle DFB-Nationalmannschaften aus und beendet über sieben Jahrzehnte mit Adidas. Bayern-Präsident Herbert Hainer, früher Adidas-Chef, bedauert den Wechsel im SPORT1-Interview als Zäsur. Adidas bleibt Ausrüster des FC Bayern, laut Bericht bis 2030.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-dafuer-ist-das-frische-geld-nicht-gedacht",
-          "datum": "2026-12-24"
+          "url": "https://www.sport1.de/news/fussball/dfb-team/2026/12/eine-zaesur-bayern-boss-hainer-bedauert-adidas-aus-beim-dfb",
+          "datum": "2026-12-25"
         },
         {
-          "titel": "Tennis: Lilli Tagger startet in Brisbane",
-          "satz": "Die 18-jährige Osttirolerin reist am 26. Dezember nach Australien und debütiert bei den Australian Open.",
-          "text": "Tagger gewann 2026 in Prag ihren ersten WTA-Titel und ist als Nummer 53 die bestplatzierte Spielerin unter 19 Jahren. Neben dem Tennis will sie 2027 die Matura an einer Online-Schule in Bozen ablegen.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166603/",
-          "datum": "2026-12-24"
+          "titel": "Bayern plant trotz Verletzungen keine Wintertransfers",
+          "satz": "Sportdirektor Christoph Freund bleibt dabei, obwohl Kane, Neuer und Saibari erst im neuen Jahr zurückkehren.",
+          "text": "Sportdirektor Christoph Freund bekräftigte, dass der FC Bayern trotz der Verletztenmisere im Winter keine Neuzugänge plant. Kane, Neuer und Saibari kehren erst im neuen Jahr zurück. Laut englischen Medien interessiert sich Bayern für Liverpools 18-jährigen Rio Ngumoha, ein Angebot gibt es noch nicht.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/transfermarkt/2026/12/fussballtransfers-geruechte-und-news-im-transferticker-neuer-coutinho-klub",
+          "datum": "2026-12-25"
+        },
+        {
+          "titel": "Draper verzichtet auf Australien",
+          "satz": "Der Brite will Ende Januar in Europa zurückkehren, frühestens beim Turnier in Montpellier.",
+          "text": "Jack Draper lässt die gesamte Australien-Tour samt Qualifikation aus. Laut eigenem Post will er Ende Januar in Europa zurückkehren, frühestens in Montpellier ab 1. Februar. Sein letztes Match bestritt der Weltranglisten-159. im Sommer in Cincinnati.",
+          "quelle": "tennisnet",
+          "url": "https://www.tennisnet.com/news/jack-draper-verzichtet-auf-den-australien-trip",
+          "datum": "2026-12-25"
+        },
+        {
+          "titel": "Alcaraz ist der Nervenstärkste der ATP-Tour",
+          "satz": "In der ATP-Statistik „Under Pressure“ liegt er vor Fils und Jannik Sinner.",
+          "text": "Die ATP-Wertung „Under Pressure“ bewertet abgewehrte und genutzte Breakbälle, Tiebreaks und Entscheidungssätze. Carlos Alcaraz führt mit 263,5 Punkten vor Fils mit 244,1 und Jannik Sinner mit 242,3. Sinner gewann 73,7 Prozent seiner Tiebreaks, Alcaraz 81,8 Prozent seiner Entscheidungssätze.",
+          "quelle": "tennisnet",
+          "url": "https://www.tennisnet.com/news/meister-unter-druck-alcaraz-fils-sinner",
+          "datum": "2026-12-25"
         }
       ],
-      "hinweis": "Zu Weihnachten keine neue passende Meldung (Fußball, Ski alpin, Tennis) der letzten 24 Stunden lesbar; Meldungen aus dem Morgenlauf übernommen."
+      "hinweis": "Sport1 als Hauptquelle, ergänzt durch tennisnet. Kein frischer Ski-alpin-Bericht lesbar."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "ACI-Tabellen 2027 für Firmenwagen veröffentlicht",
-          "satz": "Die Kilometerkosten-Tabellen bestimmen ab 1. Januar 2027 den Sachbezug bei gemischt genutzten Dienstwagen.",
-          "text": "Die ACI-Tabellen 2027 stehen im Supplemento ordinario n. 46 der Gazzetta Ufficiale vom 22. Dezember. Sie dienen zur Bewertung des fringe benefit bei Firmenwagen. Angesetzt werden grundsätzlich 50 Prozent der Kosten für 15.000 km, bei Elektroautos 10, bei Plug-in-Hybriden 20 Prozent.",
+          "titel": "Entrate klärt Besteuerung des Badwill",
+          "satz": "Die circolare n. 10 vom 23. Dezember erläutert die steuerliche Behandlung des negativen Firmenwerts (negative goodwill).",
+          "text": "Die Agenzia delle Entrate hat mit der circolare n. 10 vom 23. Dezember 2026 Hinweise zur Besteuerung des Gewinns aus günstigem Erwerb (utile da buon affare) veröffentlicht. Es geht um den negativen Unterschiedsbetrag beim Erwerb von Unternehmen.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138389_in_gazzetta_ufficiale_le_tabelle_aci_2027_per_la_determinazione.aspx",
-          "datum": "2026-12-23"
-        },
-        {
-          "titel": "INTRASTAT: Zollsystem STD wird 2027 abgeschaltet",
-          "satz": "Intr@web erhält 2027 keine neue Version und wird durch die Webanwendung „User to System“ ersetzt.",
-          "text": "Laut Agenzia delle Dogane gibt es 2027 keine neue Version von Intr@web; Nutzer sollen auf die Online-Version wechseln. Wer INTRASTAT-Meldungen mit eigener Software über das STD schickt, kann vorerst weitermachen. Im Laufe von 2027 wird das STD durch neue XML-Formate ersetzt; die Inhalte bleiben gleich.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138381_graduale_dismissione_del_sistema_telematico_doganale_per_l_invio.aspx",
-          "datum": "2026-12-23"
-        },
-        {
-          "titel": "CU-Pflicht für Versicherer bei Gesundheitsberufen",
-          "satz": "Befreit sind Versicherer nur, wenn der Freiberufler selbst Daten ans Sistema tessera sanitaria meldet.",
-          "text": "Die Agenzia delle Entrate hat mit der risposta a interpello n. 258 vom 23. Dezember die Befreiung von der Certificazione Unica erläutert. Betroffen sind Versicherungsgesellschaften, die Gesundheitsberufe im regime forfetario bezahlen. Die Befreiung greift nur, wenn der Freiberufler zur Datenübermittlung ans Sistema tessera sanitaria verpflichtet ist.",
-          "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138517_societa_assicurative_con_obbligo_di_cu_per_professionisti_sanitari.aspx",
+          "url": "https://www.eutekne.info/Sezioni/Art_1138532_tassazione_dell_utile_da_buon_affare_in_chiaro.aspx",
           "datum": "2026-12-24"
         },
         {
-          "titel": "Bonus edilizi: Sätze auch 2027 bestätigt",
-          "satz": "Der Haushaltsentwurf 2027 verlängert die Absetzbeträge von 36 und 50 Prozent für Bauarbeiten.",
-          "text": "Der Ddl. di bilancio 2027, der am 28. Dezember im Senat erwartet wird, verlängert die Sätze der Baubonusse. Der ordentliche Satz von 36 Prozent und der erhöhte von 50 Prozent gelten auch 2027. Beim Ecobonus soll die Ausgabenobergrenze je Einheit sinken; das Gesetz ist noch nicht verabschiedet.",
+          "titel": "MIMIT-Rundschreiben zum Iper-ammortamento veröffentlicht",
+          "satz": "Es regelt technische Anforderungen, Dokumentation und Meldung über die GSE-Plattform; steuerliche Fragen folgen von der Agenzia.",
+          "text": "Das MIMIT hat mit Rundschreiben Nr. 94746 vom 23. Dezember 2026 technische und verfahrensrechtliche Klarstellungen zum Iper-ammortamento veröffentlicht. Es behandelt Güter 4.0, Anlagen für erneuerbare Energie, Dokumentationspflichten und die Meldung über die GSE-Plattform. Die steuerlichen Aspekte soll ein eigenes Rundschreiben der Agenzia delle Entrate klären.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138433_confermate_le_aliquote_dei_bonus_edilizi_anche_per_il_2027.aspx",
+          "url": "https://www.eutekne.info/Sezioni/Art_1138439_chiarimenti_tecnici_e_procedurali_per_l_iper_ammortamento.aspx",
+          "datum": "2026-12-24"
+        },
+        {
+          "titel": "Quadro RW 2021: Verjährung endet am 31. Dezember",
+          "satz": "Danach kann das Finanzamt die Sanktion für ein versäumtes Quadro RW zum Jahr 2020 nicht mehr verhängen.",
+          "text": "Am 31. Dezember 2026 verjährt die Sanktion für ein versäumtes Quadro RW in der Erklärung 2021 zum Jahr 2020 (Art. 20 D.Lgs. 472/1997). Verstöße gegen die Meldepflicht für Auslandsvermögen kosten 3 bis 15 Prozent des nicht erklärten Betrags. Bei Steueroasen läuft die Frist für das Quadro RW 2016 zum Jahr 2015 ab.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1133830_scade_a_fine_anno_l_omesso_rw_2021_relativo_all_anno_2020.aspx",
+          "datum": "2026-12-24"
+        },
+        {
+          "titel": "Testo unico IVA übernimmt Regeln zu Gutschriften",
+          "satz": "Die Vorschriften zu note di variazione bei Insolvenzverfahren des Kunden bleiben bis auf einzelne Änderungen gleich.",
+          "text": "Der neue Testo unico IVA übernimmt die bisherigen Regeln für Umsatzsteuer-Gutschriften (note di variazione in diminuzione) weitgehend. Sie betreffen Fälle, in denen der Kunde nicht zahlt und einem Insolvenz- oder gleichgestellten Verfahren unterliegt. Die Liste der zugelassenen Verfahren wurde laut Eutekne aktualisiert.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1135421_note_di_variazione_iva_con_aggiornamento_delle_procedure_ammesse.aspx",
           "datum": "2026-12-24"
         }
       ],
-      "hinweis": "Agenzia delle Entrate, FiscoOggi und IPSOA nicht abrufbar (Fehler bzw. Login), Il Sole (Norme e tributi): kein Test im Abendlauf. Daher nur Eutekne (frei lesbarer Teil)."
+      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Fehler), Il Sole (Norme e tributi) im Morgen-Test nicht abrufbar (Freigabe nicht erteilt). Daher nur Eutekne (frei lesbarer Teil)."
     }
   }
 }
