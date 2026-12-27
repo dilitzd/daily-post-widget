@@ -1,85 +1,37 @@
 {
- "issue": 82,
- "date": "Samstag, 26. Dezember 2026",
- "updated": "2026-12-26T05:50:58Z",
+ "issue": 83,
+ "date": "Sonntag, 27. Dezember 2026",
+ "updated": "2026-12-27T05:50:42Z",
  "items": [
   {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · CONTRIBUTI",
-   "title": "Conguagli contributivi 2026: istruzioni INPS e scadenze di gennaio",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138527_pubblicate_le_indicazioni_operative_sui_conguagli_contributivi.aspx"
+   "block": "Wirtschaftsnews",
+   "kicker": "ZAHLUNGSVERKEHR · ITALIEN",
+   "title": "Nexi: Hackerangriff trifft rund 42.000 Kartenzahlungen",
+   "url": "https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STEUERVERWALTUNG · ITALIEN",
-   "title": "Poste stellt Steuerpost vorerst weiter zu – zu höheren Tarifen",
-   "url": "https://en.ilsole24ore.com/art/agreement-on-revenue-post-continued-delivery-of-mail-notifications-and-services-AJsi1RwC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · FRONTALIERI",
-   "title": "Frontalieri Italia-Svizzera: aggiornati gli elenchi dei Comuni entro 20 km",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138508_aggiornati_gli_elenchi_dei_comuni_di_frontiera.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "IVA · COMMERCIO ELETTRONICO",
-   "title": "Vendite a distanza UE: nuova soglia di 10.000 euro dal 2027",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/iva-nell-era-digitale-nuove-regole-il-calcolo-soglia-10000-euro-AJfnCAuC"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "LAVORO · AMMORTIZZATORI SOCIALI",
-   "title": "FSBA: adesione possibile anche per aziende fuori dall'artigianato",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138526_precisazioni_inps_per_l_adesione_al_fsba_di_aziende_classificate.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "DIRITTO · SOCIETÀ QUOTATE",
-   "title": "Assonime: i primi regolamenti delle quotate sulle nuove assemblee",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138428_primo_focus_di_assonime_sulle_nuove_assemblee_delle_societa_quotate.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · BANCHE",
-   "title": "Cassazione: la diligenza della banca si valuta nella verifica del passivo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1137995_la_diligenza_bancaria_va_valutata_nella_verifica_del_passivo.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "CONTRIBUTI · INAIL",
-   "title": "INAIL: rateazioni al 4,90% per le domande dal 23 dicembre",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138438_il_tasso_di_interesse_di_rateazione_e_della_misura_delle_sanzioni.aspx"
-  },
-  {
-   "block": "Notizie fiscali",
-   "kicker": "TERZO SETTORE · ATTIVITÀ DI INTERESSE GENERALE",
-   "title": "ETS: l'ospitalità per i pellegrini è attività di interesse generale",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138504_per_gli_enti_del_terzo_settore_l_ospitalita_per_pellegrini_rientra.aspx"
+   "kicker": "INDUSTRIE · ITALIEN",
+   "title": "Ansaldo Energia steht vor Übernahme von Franco Tosi Meccanica",
+   "url": "https://en.ilsole24ore.com/art/ansaldo-energia-acquires-franco-tosi-meccanica-in-legnano-AJHKsbxC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIE · ITALIEN",
-   "title": "Energiegemeinschaften: leichterer Zugang zum Fördertarif",
-   "url": "https://en.ilsole24ore.com/art/energy-communities-simplified-access-to-incentives-AJBMuJwC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "FÖRDERUNG · ITALIEN",
-   "title": "60 Millionen Euro jährlich für große Anlagen mit erneuerbarer Wärme",
-   "url": "https://en.ilsole24ore.com/art/renewables-60-million-a-year-from-large-scale-heat-generating-plants-AJoWmPwC"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · INTERNATIONAL",
-   "title": "Gauloises-Hersteller Imperial Brands neigt zu fünftem Übernahmeangebot",
-   "url": "https://www.handelsblatt.com/unternehmen/industrie/tabakbranche-fuenfte-offerte-fuer-gauloises-mega-deal-rueckt-naeher/100280169.html"
+   "kicker": "KONSUM · ITALIEN",
+   "title": "Lotteria Italia 2027: Losverkauf dürfte unter 9 Millionen fallen",
+   "url": "https://en.ilsole24ore.com/art/italian-lottery-2027-sales-fall-below-9-million-tickets-having-peaked-in-2025-AJFcf6wC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "NRW spricht offenbar mit Rüstungskonzernen über Kölner Ford-Gelände",
-   "url": "https://www.wiwo.de/unternehmen/industrie/ford-in-koeln-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ansiedlung-auf-ford-gelaende/100280129.html"
+   "title": "BDI: Industrieproduktion sinkt 2026 das fünfte Jahr in Folge",
+   "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "AUTO · DEUTSCHLAND",
+   "title": "Deloitte-Umfrage: Hohe Spritpreise treiben den Umstieg aufs E-Auto",
+   "url": "https://www.wiwo.de/unternehmen/auto/mobilitaet-warum-menschen-in-deutschland-e-autos-kaufen-oder-nicht/100280187.html"
   }
  ]
 }
