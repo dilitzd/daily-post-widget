@@ -1,8 +1,78 @@
 {
-  "updated": "2026-12-22T22:55:03+01:00",
+  "updated": "2026-12-28T22:50:55+01:00",
   "saison": "2026/27",
   "herren": {
     "rennen": [
+      {
+        "datum": "2026-12-28",
+        "ort": "Bormio",
+        "land": "ITA",
+        "disziplin": "Abfahrt",
+        "wettbewerb": "Weltcup",
+        "url": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co795/bormio/ma12539499/ergebnisse",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Marco Odermatt",
+            "nation": "SUI",
+            "zeit": "1:53,24"
+          },
+          {
+            "rang": 2,
+            "name": "Cameron Alexander",
+            "nation": "CAN",
+            "rueckstand": "+0,33"
+          },
+          {
+            "rang": 3,
+            "name": "Alexis Monney",
+            "nation": "SUI",
+            "rueckstand": "+0,50"
+          },
+          {
+            "rang": 4,
+            "name": "Raphael Haaser",
+            "nation": "AUT",
+            "rueckstand": "+0,69"
+          },
+          {
+            "rang": 5,
+            "name": "Vincent Kriechmayr",
+            "nation": "AUT",
+            "rueckstand": "+0,78"
+          },
+          {
+            "rang": 6,
+            "name": "Miha Hrobat",
+            "nation": "SLO",
+            "rueckstand": "+0,97"
+          },
+          {
+            "rang": 7,
+            "name": "Mattia Casse",
+            "nation": "ITA",
+            "rueckstand": "+1,38"
+          },
+          {
+            "rang": 8,
+            "name": "Adrian Smiseth Sejersted",
+            "nation": "NOR",
+            "rueckstand": "+1,40"
+          },
+          {
+            "rang": 9,
+            "name": "Blaise Giezendanner",
+            "nation": "FRA",
+            "rueckstand": "+1,46"
+          },
+          {
+            "rang": 10,
+            "name": "Franjo von Allmen",
+            "nation": "SUI",
+            "rueckstand": "+1,48"
+          }
+        ]
+      },
       {
         "datum": "2026-12-21",
         "ort": "Alta Badia",
@@ -100,76 +170,6 @@
             "rueckstand": "+0,79"
           }
         ]
-      },
-      {
-        "datum": "2026-12-13",
-        "ort": "Val d'Isère",
-        "land": "FRA",
-        "disziplin": "Slalom",
-        "wettbewerb": "Weltcup",
-        "url": "https://www.ski-nordique.net/ski-alpin-sensation-a-val-disere-azzolin-et-muffat-jeandet-sur-le-podium-du-slalom.6758473-87570.html",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Lucas Pinheiro Braathen",
-            "nation": "BRA",
-            "zeit": "1:35,95"
-          },
-          {
-            "rang": 2,
-            "name": "Antoine Azzolin",
-            "nation": "FRA",
-            "rueckstand": "+0,80"
-          },
-          {
-            "rang": 3,
-            "name": "Victor Muffat-Jeandet",
-            "nation": "FRA",
-            "rueckstand": "+0,97"
-          },
-          {
-            "rang": 4,
-            "name": "Eduard Hallberg",
-            "nation": "FIN",
-            "rueckstand": "+1,22"
-          },
-          {
-            "rang": 5,
-            "name": "Atle Lie McGrath",
-            "nation": "NOR",
-            "rueckstand": "+1,29"
-          },
-          {
-            "rang": 6,
-            "name": "Armand Marchant",
-            "nation": "BEL",
-            "rueckstand": "+1,52"
-          },
-          {
-            "rang": 7,
-            "name": "Henrik Kristoffersen",
-            "nation": "NOR",
-            "rueckstand": "+1,56"
-          },
-          {
-            "rang": 8,
-            "name": "Johannes Strolz",
-            "nation": "AUT",
-            "rueckstand": "+1,81"
-          },
-          {
-            "rang": 9,
-            "name": "Fabian Ax Swartz",
-            "nation": "SWE",
-            "rueckstand": "+1,82"
-          },
-          {
-            "rang": 10,
-            "name": "Laurie Taylor",
-            "nation": "GBR",
-            "rueckstand": "+1,87"
-          }
-        ]
       }
     ],
     "gesamt": [
@@ -197,6 +197,76 @@
   },
   "damen": {
     "rennen": [
+      {
+        "datum": "2026-12-28",
+        "ort": "Gosau",
+        "land": "AUT",
+        "disziplin": "Riesenslalom",
+        "wettbewerb": "Weltcup",
+        "url": "https://www.nbcolympics.com/news/zrinka-ljutic-overcomes-tough-conditions-gosau-first-world-cup-giant-slalom-win",
+        "ergebnis": [
+          {
+            "rang": 1,
+            "name": "Zrinka Ljutić",
+            "nation": "CRO",
+            "zeit": "2:14,31"
+          },
+          {
+            "rang": 2,
+            "name": "Alice Robinson",
+            "nation": "NZL",
+            "rueckstand": "+0,23"
+          },
+          {
+            "rang": 3,
+            "name": "Vanessa Kasper",
+            "nation": "SUI",
+            "rueckstand": "+0,43"
+          },
+          {
+            "rang": 4,
+            "name": "Anna Trocker",
+            "nation": "ITA",
+            "rueckstand": "+0,54"
+          },
+          {
+            "rang": 5,
+            "name": "Camille Rast",
+            "nation": "SUI",
+            "rueckstand": "+0,63"
+          },
+          {
+            "rang": 6,
+            "name": "Franziska Gritsch",
+            "nation": "AUT",
+            "rueckstand": "+0,66"
+          },
+          {
+            "rang": 7,
+            "name": "Britt Richardson",
+            "nation": "CAN",
+            "rueckstand": "+0,67"
+          },
+          {
+            "rang": 8,
+            "name": "Mina Fürst Holtmann",
+            "nation": "NOR",
+            "rueckstand": "+0,81"
+          },
+          {
+            "rang": 8,
+            "name": "Julia Scheib",
+            "nation": "AUT",
+            "rueckstand": "+0,81"
+          },
+          {
+            "rang": 10,
+            "name": "Thea Louise Stjernesund",
+            "nation": "NOR",
+            "rueckstand": "+0,93"
+          }
+        ]
+      },
       {
         "datum": "2026-12-22",
         "ort": "Courchevel",
@@ -300,76 +370,6 @@
             "rueckstand": "+0,44"
           }
         ]
-      },
-      {
-        "datum": "2026-11-29",
-        "ort": "Killington",
-        "land": "USA",
-        "disziplin": "Slalom",
-        "wettbewerb": "Weltcup",
-        "ergebnis": [
-          {
-            "rang": 1,
-            "name": "Camille Rast",
-            "nation": "SUI",
-            "zeit": "1:40,93"
-          },
-          {
-            "rang": 2,
-            "name": "Lara Colturi",
-            "nation": "ALB",
-            "rueckstand": "+0,09"
-          },
-          {
-            "rang": 3,
-            "name": "Mikaela Shiffrin",
-            "nation": "USA",
-            "rueckstand": "+0,59"
-          },
-          {
-            "rang": 4,
-            "name": "Katharina Truppe",
-            "nation": "AUT",
-            "rueckstand": "+0,87"
-          },
-          {
-            "rang": 5,
-            "name": "Hanna Aronsson Elfman",
-            "nation": "SWE",
-            "rueckstand": "+1,42"
-          },
-          {
-            "rang": 5,
-            "name": "Sara Hector",
-            "nation": "SWE",
-            "rueckstand": "+1,42"
-          },
-          {
-            "rang": 7,
-            "name": "Emma Aicher",
-            "nation": "GER",
-            "rueckstand": "+1,52"
-          },
-          {
-            "rang": 8,
-            "name": "Anna Swenn Larsson",
-            "nation": "SWE",
-            "rueckstand": "+1,73"
-          },
-          {
-            "rang": 9,
-            "name": "AJ Hurt",
-            "nation": "USA",
-            "rueckstand": "+1,93"
-          },
-          {
-            "rang": 10,
-            "name": "Marie Lamure",
-            "nation": "FRA",
-            "rueckstand": "+1,95"
-          }
-        ],
-        "url": "https://www.queenatletica.com/camille-rast-trionfa-nello-slalom-di-killington-classifica-e-highlights/"
       }
     ],
     "gesamt": [
