@@ -1,37 +1,115 @@
 {
- "issue": 83,
- "date": "Sonntag, 27. Dezember 2026",
- "updated": "2026-12-27T05:50:42Z",
+ "issue": 84,
+ "date": "Montag, 28. Dezember 2026",
+ "updated": "2026-12-28T05:50:54Z",
  "items": [
   {
+   "block": "Notizie fiscali",
+   "kicker": "LEGGE DI BILANCIO · IMPOSTE",
+   "title": "Manovra 2027 al Senato: bollo sui conti a 250 euro e stretta sull'energia",
+   "url": "https://www.eutekne.info/Sezioni/Art_1136615_bollo_sui_conti_correnti_di_societa_ed_enti_commerciali_verso.aspx"
+  },
+  {
    "block": "Wirtschaftsnews",
-   "kicker": "ZAHLUNGSVERKEHR · ITALIEN",
-   "title": "Nexi: Hackerangriff trifft rund 42.000 Kartenzahlungen",
-   "url": "https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC"
+   "kicker": "ARBEIT · ITALIEN",
+   "title": "Produktivitätsprämien erreichen 6,2 Millionen Beschäftigte in Italien",
+   "url": "https://en.ilsole24ore.com/art/productivity-bonuses-for-62-million-workers-AJbSG4xC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · FORSCHUNG",
+   "title": "Anthropic: Rund die Hälfte der KI-Forschung läuft weitgehend über Agenten",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "ACCERTAMENTO · TERMINI",
+   "title": "Termini di accertamento: in scadenza il 2022 con pagamenti tracciati",
+   "url": "https://www.eutekne.info/Sezioni/Art_1133599_in_scadenza_il_periodo_d_imposta_2022_se_i_pagamenti_sono_tracciati.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "LAVORO · AGEVOLAZIONI",
+   "title": "Bonus mamme 2026: domanda entro il 31 dicembre",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138401_ultimi_giorni_per_la_domanda_del_bonus_mamme_2026.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "FISCO · REGIME FORFETARIO",
+   "title": "Forfetario: le partecipazioni societarie restano un ostacolo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138443_le_partecipazioni_societarie_continuano_a_ostacolare_l_applicazione.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "IVA · TESTO UNICO",
+   "title": "Trasporti internazionali di beni nel nuovo Testo unico IVA",
+   "url": "https://www.eutekne.info/Sezioni/Art_1122041_trasporti_internazionali_di_beni_nel_nuovo_testo_unico_iva.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "DIRITTO · SOCIETÀ",
+   "title": "Compensi degli amministratori di srl solo in linea con lo statuto",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134810_compensi_degli_amministratori_di_societa_di_capitali_solo_in_linea.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CRISI D'IMPRESA · COMPOSIZIONE NEGOZIATA",
+   "title": "Piano generico: niente conferma delle misure protettive",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135148_l_indeterminatezza_del_piano_rende_inammissibili_le_misure_protettive.aspx"
+  },
+  {
+   "block": "Notizie fiscali",
+   "kicker": "CRISI D'IMPRESA · BANCHE",
+   "title": "Garanzie illecite: la banca può rispondere verso i creditori sociali",
+   "url": "https://www.eutekne.info/Sezioni/Art_1132763_la_banca_puo_rispondere_verso_i_creditori_sociali_per_illecita.aspx"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Ansaldo Energia steht vor Übernahme von Franco Tosi Meccanica",
-   "url": "https://en.ilsole24ore.com/art/ansaldo-energia-acquires-franco-tosi-meccanica-in-legnano-AJHKsbxC"
+   "title": "Ex-Ilva sichert Gasversorgung mit neuem Eni-Vertrag",
+   "url": "https://en.ilsole24ore.com/art/former-ilva-secures-gas-supply-and-signs-a-new-contract-with-eni-AJtLbAyC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "KONSUM · ITALIEN",
-   "title": "Lotteria Italia 2027: Losverkauf dürfte unter 9 Millionen fallen",
-   "url": "https://en.ilsole24ore.com/art/italian-lottery-2027-sales-fall-below-9-million-tickets-having-peaked-in-2025-AJFcf6wC"
+   "kicker": "LANDWIRTSCHAFT · ITALIEN",
+   "title": "Zitrusfrüchte kosten im Handel fünfmal so viel wie ab Hof",
+   "url": "https://en.ilsole24ore.com/art/citrus-fruits-on-the-market-cost-five-times-as-much-as-those-from-the-fields-AJCLUNxC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · DEUTSCHLAND",
-   "title": "BDI: Industrieproduktion sinkt 2026 das fünfte Jahr in Folge",
-   "url": "https://www.handelsblatt.com/politik/deutschland/industrie-lage-spitzt-sich-zu-produktion-geht-zurueck/100280305.html"
+   "kicker": "IMMOBILIEN · DEUTSCHLAND",
+   "title": "Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+   "url": "https://www.handelsblatt.com/politik/deutschland/immobilien-vonovia-chef-will-mieten-staerker-ans-einkommen-koppeln/100280436.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "AUTO · DEUTSCHLAND",
-   "title": "Deloitte-Umfrage: Hohe Spritpreise treiben den Umstieg aufs E-Auto",
-   "url": "https://www.wiwo.de/unternehmen/auto/mobilitaet-warum-menschen-in-deutschland-e-autos-kaufen-oder-nicht/100280187.html"
+   "kicker": "MITTELSTAND · DEUTSCHLAND",
+   "title": "Würth meldet Umsatzrekord von mindestens 21,8 Milliarden Euro",
+   "url": "https://www.wiwo.de/unternehmen/industrie/reinhold-wuerth-es-wird-einen-neuen-umsatzrekord-geben/100280403.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · FORSCHUNG",
+   "title": "Formalisierte Mathematik: Bibliothek mit 77 Millionen Zeilen Lean veröffentlicht",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · MODELLE",
+   "title": "Google sperrt Gemini für Angriffe auf Verschlüsselung",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · STUDIE",
+   "title": "Studie: Chatbots geben sichere medizinische Ratschläge bei Widerspruch auf",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "RECHT · DATENSCHUTZ",
+   "title": "Amsterdamer Gericht verbietet Verkauf von Metas KI-Brillen",
+   "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
   }
  ]
 }
