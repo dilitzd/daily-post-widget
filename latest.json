@@ -1,115 +1,85 @@
 {
- "issue": 84,
- "date": "Montag, 28. Dezember 2026",
- "updated": "2026-12-28T05:50:54Z",
+ "issue": 85,
+ "date": "Dienstag, 29. Dezember 2026",
+ "updated": "2026-12-29T05:50:54Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · IMPOSTE",
-   "title": "Manovra 2027 al Senato: bollo sui conti a 250 euro e stretta sull'energia",
-   "url": "https://www.eutekne.info/Sezioni/Art_1136615_bollo_sui_conti_correnti_di_societa_ed_enti_commerciali_verso.aspx"
+   "kicker": "RISCOSSIONE · ENTI LOCALI",
+   "title": "Manovra 2027: riaperta la rottamazione dei ruoli degli enti locali",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138178_riaperta_la_rottamazione_dei_ruoli_degli_enti_locali.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEIT · ITALIEN",
-   "title": "Produktivitätsprämien erreichen 6,2 Millionen Beschäftigte in Italien",
-   "url": "https://en.ilsole24ore.com/art/productivity-bonuses-for-62-million-workers-AJbSG4xC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · FORSCHUNG",
-   "title": "Anthropic: Rund die Hälfte der KI-Forschung läuft weitgehend über Agenten",
-   "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+   "kicker": "HÄFEN · ITALIEN",
+   "title": "Hafen Tarent: Behörde will Betreiber Yilport die Konzession entziehen",
+   "url": "https://en.ilsole24ore.com/art/port-of-taranto-yilport-faro-msc-AJcw2BzC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · TERMINI",
-   "title": "Termini di accertamento: in scadenza il 2022 con pagamenti tracciati",
-   "url": "https://www.eutekne.info/Sezioni/Art_1133599_in_scadenza_il_periodo_d_imposta_2022_se_i_pagamenti_sono_tracciati.aspx"
+   "kicker": "AGEVOLAZIONI · IPER-AMMORTAMENTO",
+   "title": "Iper-ammortamenti 2026: comunicazione di completamento entro il 31 dicembre",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138533_comunicazioni_di_completamento_degli_iper_ammortamenti_2026_al.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · AGEVOLAZIONI",
-   "title": "Bonus mamme 2026: domanda entro il 31 dicembre",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138401_ultimi_giorni_per_la_domanda_del_bonus_mamme_2026.aspx"
+   "kicker": "ACCERTAMENTO · CREDITI D'IMPOSTA",
+   "title": "Crediti compensati: a fine anno scadono i termini per 2018 e 2021",
+   "url": "https://www.eutekne.info/Sezioni/Art_1134075_crediti_inesistenti_compensati_nel_2018_in_scadenza_a_fine_anno.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCO · REGIME FORFETARIO",
-   "title": "Forfetario: le partecipazioni societarie restano un ostacolo",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138443_le_partecipazioni_societarie_continuano_a_ostacolare_l_applicazione.aspx"
+   "kicker": "IMPOSTE INDIRETTE · USUFRUTTO",
+   "title": "Nuovi coefficienti per il valore dell'usufrutto dal 1° gennaio 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138676_definiti_i_nuovi_coefficienti_per_calcolare_il_valore_dell_usufrutto.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · TESTO UNICO",
-   "title": "Trasporti internazionali di beni nel nuovo Testo unico IVA",
-   "url": "https://www.eutekne.info/Sezioni/Art_1122041_trasporti_internazionali_di_beni_nel_nuovo_testo_unico_iva.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · TRANSFER PRICING",
+   "title": "TNMM: l'identità dei prodotti non è un requisito imprescindibile",
+   "url": "https://www.eutekne.info/Sezioni/Art_1135468_nell_applicazione_del_tnmm_l_identita_dei_prodotti_non_e_imprescindibile.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DIRITTO · SOCIETÀ",
-   "title": "Compensi degli amministratori di srl solo in linea con lo statuto",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134810_compensi_degli_amministratori_di_societa_di_capitali_solo_in_linea.aspx"
+   "kicker": "OPERAZIONI STRAORDINARIE · FUSIONI",
+   "title": "Acquisizioni con indebitamento e limiti al riporto delle perdite",
+   "url": "https://www.eutekne.info/Sezioni/Art_1132326_acquisizione_con_indebitamento_al_nodo_dei_limiti_antielusivi.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · COMPOSIZIONE NEGOZIATA",
-   "title": "Piano generico: niente conferma delle misure protettive",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135148_l_indeterminatezza_del_piano_rende_inammissibili_le_misure_protettive.aspx"
+   "kicker": "CRISI D'IMPRESA · CONCORDATO SEMPLIFICATO",
+   "title": "Concordato semplificato: inammissibile la domanda solo «in bianco»",
+   "url": "https://www.eutekne.info/Sezioni/Art_1130511_inammissibile_la_domanda_di_concordato_semplificato_solo_in_bianco.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · BANCHE",
-   "title": "Garanzie illecite: la banca può rispondere verso i creditori sociali",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132763_la_banca_puo_rispondere_verso_i_creditori_sociali_per_illecita.aspx"
+   "kicker": "LAVORO · TERZO SETTORE",
+   "title": "ETS: contributo per assunzioni di under 35 con disabilità entro giovedì",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138198_incentivi_al_lavoro_per_under_35_con_disabilita_negli_ets_da_chiedere.aspx"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Ex-Ilva sichert Gasversorgung mit neuem Eni-Vertrag",
-   "url": "https://en.ilsole24ore.com/art/former-ilva-secures-gas-supply-and-signs-a-new-contract-with-eni-AJtLbAyC"
+   "title": "Prysmian kauft Glasfasergeschäft von TKH für 225 Millionen Euro",
+   "url": "https://en.ilsole24ore.com/art/prysmian-new-acquisition-cables-extraordinary-global-demand-AJhOxeyC"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "LANDWIRTSCHAFT · ITALIEN",
-   "title": "Zitrusfrüchte kosten im Handel fünfmal so viel wie ab Hof",
-   "url": "https://en.ilsole24ore.com/art/citrus-fruits-on-the-market-cost-five-times-as-much-as-those-from-the-fields-AJCLUNxC"
+   "title": "Sardische Schafhalter drohen ab 1. Januar mit Milch-Lieferstopp",
+   "url": "https://en.ilsole24ore.com/art/sardinia-price-rises-and-rising-milk-prices-spark-renewed-protests-by-shepherds-AJiEDpyC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "IMMOBILIEN · DEUTSCHLAND",
-   "title": "Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
-   "url": "https://www.handelsblatt.com/politik/deutschland/immobilien-vonovia-chef-will-mieten-staerker-ans-einkommen-koppeln/100280436.html"
+   "kicker": "ARBEITSMARKT · DEUTSCHLAND",
+   "title": "Arbeitslosigkeit kostete den Staat 2025 fast 85 Milliarden Euro",
+   "url": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen/100280631.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "MITTELSTAND · DEUTSCHLAND",
-   "title": "Würth meldet Umsatzrekord von mindestens 21,8 Milliarden Euro",
-   "url": "https://www.wiwo.de/unternehmen/industrie/reinhold-wuerth-es-wird-einen-neuen-umsatzrekord-geben/100280403.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · FORSCHUNG",
-   "title": "Formalisierte Mathematik: Bibliothek mit 77 Millionen Zeilen Lean veröffentlicht",
-   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · MODELLE",
-   "title": "Google sperrt Gemini für Angriffe auf Verschlüsselung",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · STUDIE",
-   "title": "Studie: Chatbots geben sichere medizinische Ratschläge bei Widerspruch auf",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · DATENSCHUTZ",
-   "title": "Amsterdamer Gericht verbietet Verkauf von Metas KI-Brillen",
-   "url": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+   "kicker": "LUFTFAHRT · DEUTSCHLAND",
+   "title": "Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
+   "url": "https://www.wiwo.de/unternehmen/dienstleister/lufthansa-kabinenpersonal-laesst-tarifkompromiss-scheitern/100280637.html"
   }
  ]
 }
