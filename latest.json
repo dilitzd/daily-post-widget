@@ -1,85 +1,121 @@
 {
- "issue": 85,
- "date": "Dienstag, 29. Dezember 2026",
- "updated": "2026-12-29T05:50:54Z",
+ "issue": 86,
+ "date": "Mittwoch, 30. Dezember 2026",
+ "updated": "2026-12-30T05:51:06Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · ENTI LOCALI",
-   "title": "Manovra 2027: riaperta la rottamazione dei ruoli degli enti locali",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138178_riaperta_la_rottamazione_dei_ruoli_degli_enti_locali.aspx"
+   "kicker": "LEGGE DI BILANCIO · IMPOSTE",
+   "title": "Manovra 2027 è legge: le novità fiscali per imprese e professionisti",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/29/legge-di-bilancio-2027-via-libera-definitivo-del-senato-al-via-le-novita-fiscali/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HÄFEN · ITALIEN",
-   "title": "Hafen Tarent: Behörde will Betreiber Yilport die Konzession entziehen",
-   "url": "https://en.ilsole24ore.com/art/port-of-taranto-yilport-faro-msc-AJcw2BzC"
+   "kicker": "HAUSHALT · ITALIEN",
+   "title": "Italiens Haushalt 2027 ist Gesetz: rund 27 Milliarden Euro",
+   "url": "https://en.ilsole24ore.com/art/budget-bill-given-final-approval-by-the-senate-and-becomes-law-AJtkHnzC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "SICHERHEIT · MODELLE",
+   "title": "Hacker erbeuten Code von zwei Gemini-Modellen",
+   "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · IPER-AMMORTAMENTO",
-   "title": "Iper-ammortamenti 2026: comunicazione di completamento entro il 31 dicembre",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138533_comunicazioni_di_completamento_degli_iper_ammortamenti_2026_al.aspx"
+   "kicker": "IRPEF · LAVORO DIPENDENTE",
+   "title": "Giovani al primo posto fisso: imponibile ridotto al 70% solo nel 2027",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/per-giovani-assunti-posto-fisso-reddito-imponibile-ridotto-70percento-AJGC8xzC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · CREDITI D'IMPOSTA",
-   "title": "Crediti compensati: a fine anno scadono i termini per 2018 e 2021",
-   "url": "https://www.eutekne.info/Sezioni/Art_1134075_crediti_inesistenti_compensati_nel_2018_in_scadenza_a_fine_anno.aspx"
+   "kicker": "CONTENZIOSO · DEFINIZIONE LITI",
+   "title": "Sanatoria liti pendenti: senza l'IVA la convenienza cala",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/sanatoria-liti-pendenti-senza-l-iva-poca-convenienza-AJihwyyC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IMPOSTE INDIRETTE · USUFRUTTO",
-   "title": "Nuovi coefficienti per il valore dell'usufrutto dal 1° gennaio 2027",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138676_definiti_i_nuovi_coefficienti_per_calcolare_il_valore_dell_usufrutto.aspx"
+   "kicker": "FISCO · REGIME FORFETARIO",
+   "title": "Forfetario ammesso anche fatturando all'ex datore di lavoro estero",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138829_il_lavoro_dipendente_all_estero_non_rileva_per_il_regime_forfetario.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · TRANSFER PRICING",
-   "title": "TNMM: l'identità dei prodotti non è un requisito imprescindibile",
-   "url": "https://www.eutekne.info/Sezioni/Art_1135468_nell_applicazione_del_tnmm_l_identita_dei_prodotti_non_e_imprescindibile.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · IMPATRIATI",
+   "title": "Impatriati: niente regime con trasferte ricorrenti oltre 183 giorni",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138835_niente_regime_degli_impatriati_con_trasferte_ricorrenti_che_superano.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "OPERAZIONI STRAORDINARIE · FUSIONI",
-   "title": "Acquisizioni con indebitamento e limiti al riporto delle perdite",
-   "url": "https://www.eutekne.info/Sezioni/Art_1132326_acquisizione_con_indebitamento_al_nodo_dei_limiti_antielusivi.aspx"
+   "kicker": "FISCALITÀ INTERNAZIONALE · EXIT TAX",
+   "title": "Exit tax per le persone fisiche: decisive black list e white list",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/exit-tax-soglia-reddito-due-milioni-chi-espatria-AJcPUszC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CRISI D'IMPRESA · CONCORDATO SEMPLIFICATO",
-   "title": "Concordato semplificato: inammissibile la domanda solo «in bianco»",
-   "url": "https://www.eutekne.info/Sezioni/Art_1130511_inammissibile_la_domanda_di_concordato_semplificato_solo_in_bianco.aspx"
+   "kicker": "REATI TRIBUTARI · CASSAZIONE",
+   "title": "Fatture trovate solo presso i clienti: occultamento di scritture contabili",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/29/fatture-trovate-solo-presso-i-clienti-scatta-il-reato-di-occultamento-di-documenti-contabili/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "LAVORO · TERZO SETTORE",
-   "title": "ETS: contributo per assunzioni di under 35 con disabilità entro giovedì",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138198_incentivi_al_lavoro_per_under_35_con_disabilita_negli_ets_da_chiedere.aspx"
+   "kicker": "ACCERTAMENTO · INTELLIGENZA ARTIFICIALE",
+   "title": "Accertamento annullabile se le prove arrivano dall'IA generativa",
+   "url": "https://www.mysolution.it/fisco/mia/commentoia/2026/12/accertamento-annullabile-se-il-fisco-ha-affidato-la-ricerca-delle-prove-allia/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Prysmian kauft Glasfasergeschäft von TKH für 225 Millionen Euro",
-   "url": "https://en.ilsole24ore.com/art/prysmian-new-acquisition-cables-extraordinary-global-demand-AJhOxeyC"
+   "kicker": "WOHNUNGSBAU · ITALIEN",
+   "title": "Wohnungsplan: Add Capital investiert 3 Milliarden in fast 10.000 Wohnungen",
+   "url": "https://en.ilsole24ore.com/art/housing-scheme-3-billion-capital-injection-scheme-10000-homes-AJ0Ho4zC"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "LANDWIRTSCHAFT · ITALIEN",
-   "title": "Sardische Schafhalter drohen ab 1. Januar mit Milch-Lieferstopp",
-   "url": "https://en.ilsole24ore.com/art/sardinia-price-rises-and-rising-milk-prices-spark-renewed-protests-by-shepherds-AJiEDpyC"
+   "kicker": "MITTELSTAND · ITALIEN",
+   "title": "Bluegem und Simest übernehmen Mehrheit an Rispo Frozen Food",
+   "url": "https://en.ilsole24ore.com/art/bluegem-and-simest-agree-to-acquire-a-majority-stake-in-rispo-frozen-food-AJbrlK0C"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ARBEITSMARKT · DEUTSCHLAND",
-   "title": "Arbeitslosigkeit kostete den Staat 2025 fast 85 Milliarden Euro",
-   "url": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen/100280631.html"
+   "kicker": "STEUERPOLITIK · DEUTSCHLAND",
+   "title": "Selbstanzeige: CDU-Wirtschaftsflügel stellt sich gegen Klingbeil-Plan",
+   "url": "https://www.handelsblatt.com/politik/deutschland/steuerpolitik-cdu-wirtschaftsfluegel-stellt-sich-gegen-klingbeil-plan/100280640.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "LUFTFAHRT · DEUTSCHLAND",
-   "title": "Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
-   "url": "https://www.wiwo.de/unternehmen/dienstleister/lufthansa-kabinenpersonal-laesst-tarifkompromiss-scheitern/100280637.html"
+   "kicker": "RENTE · DEUTSCHLAND",
+   "title": "Kapitalrente soll 2028 starten, Rentenreform erst 2027 im Kabinett",
+   "url": "https://www.wiwo.de/politik/deutschland/rentenreform-minister-schweitzer-bekennt-sich-zur-kapitalrente-ab-2028/100280801.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "ANTHROPIC · ANWENDUNG",
+   "title": "Mit Claude entdeckt: Apollo-8-Foto zeigt wohl chinesischen Atomtest",
+   "url": "https://en.ilsole24ore.com/art/claude-discovers-a-photograph-taken-at-a-chinese-nuclear-test-site-AJNtIxyC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "REGULIERUNG · USA",
+   "title": "Amodei, Altman und Co. sollen am 9. Februar vor dem Kongress aussagen",
+   "url": "https://www.wiwo.de/technologie/digitale-welt/kuenstliche-intelligenz-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress/100280921.html"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "MARKT · CHIPS",
+   "title": "Chip-Exportgesetz gilt ab 1. Januar – ohne Trumps Unterschrift",
+   "url": "https://en.ilsole24ore.com/art/trumps-refusal-to-sign-the-chip-deal-will-harm-us-and-china-AJdLumyC"
+  },
+  {
+   "block": "KI-News",
+   "kicker": "RECHT · VERBRAUCHERSCHUTZ",
+   "title": "Verbraucherzentrale mahnt Meta wegen KI-Assistent Muse ab",
+   "url": "https://www.wiwo.de/technologie/digitale-welt/ki-assistent-verbraucherzentrale-mahnt-meta-wegen-muse-ab/100280695.html"
+  },
+  {
+   "block": "Box",
+   "kicker": "USECASE DER WOCHE · FINANCE",
+   "title": "Morgan Stanley: KI-Agent klärt 18.000 Abstimmungsdifferenzen im Monatsabschluss",
+   "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
   }
  ]
 }
