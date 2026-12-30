@@ -1,397 +1,397 @@
 {
-  "updated": "2026-12-29T18:49:25+01:00",
+  "updated": "2026-12-30T04:00:49+01:00",
   "zitat": {
-    "text": "Was auch immer Inspiration ist, sie entsteht aus einem fortwährenden „Ich weiß nicht“.",
-    "original": "Whatever inspiration is, it's born from a continuous “I don't know.”",
-    "person": "Wisława Szymborska",
-    "info": "Lyrikerin, Literaturnobelpreis 1996, 1923–2012",
-    "quelle": "Nobelvorlesung „The poet and the world“, 1996",
-    "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/",
-    "datum": "2026-12-29"
+    "text": "Anstaunen ist auch eine Kunst. Es gehört etwas dazu, Großes als groß zu begreifen.",
+    "original": "",
+    "person": "Theodor Fontane",
+    "info": "Schriftsteller, 1819–1898",
+    "quelle": "Der Stechlin, 29. Kapitel, 1898",
+    "url": "https://de.wikiquote.org/wiki/Theodor_Fontane",
+    "datum": "2026-12-30"
   },
   "artikel": {
-    "norm": "Art. 21-bis DPR 633/1972",
-    "gesetz": "DPR 633/1972 – Istituzione e disciplina dell'imposta sul valore aggiunto",
-    "titel": "Fattura semplificata",
-    "auszug": "La fattura di ammontare complessivo non superiore a cento euro, nonché la fattura rettificativa di cui all'articolo 26, può essere emessa in modalità semplificata recando […] almeno le seguenti indicazioni […]",
-    "erklaerung": "Rechnungen bis 100 Euro und Berichtigungen nach Art. 26 dürfen vereinfacht (fattura semplificata) mit weniger Pflichtangaben ausgestellt werden; beim Kunden genügt etwa der Codice fiscale. Per Dekret von 2019 gilt die Grenze von 400 Euro. Ausgeschlossen sind innergemeinschaftliche Lieferungen.",
-    "url": "https://www.brocardi.it/testo-unico-iva/titolo-ii/art21bis.html",
-    "stand": "2026-08-12",
-    "datum": "2026-12-29"
+    "norm": "Art. 88 TUIR",
+    "gesetz": "DPR 917/1986 – Testo unico delle imposte sui redditi",
+    "titel": "Sopravvenienze attive",
+    "auszug": "Si considerano sopravvenienze attive i ricavi o altri proventi conseguiti a fronte di spese, perdite od oneri dedotti o di passività iscritte in bilancio in precedenti esercizi […] nonché la sopravvenuta insussistenza di spese, perdite od oneri dedotti […].",
+    "erklaerung": "Regelt, wann Erträge aus früheren Geschäftsjahren steuerpflichtig werden (sopravvenienze attive), etwa beim Wegfall früher abgezogener Kosten oder Verbindlichkeiten. Forderungsverzicht von Gesellschaftern ist nur steuerpflichtig, soweit er den steuerlichen Wert übersteigt (comma 4-bis). Ab 1.1.2027 gilt der neue Testo unico (D.Lgs. 117/2026).",
+    "url": "https://www.brocardi.it/testo-unico-imposte-redditi/titolo-ii/capo-ii/sezione-i/art88.html",
+    "stand": "2026-09-26",
+    "datum": "2026-12-30"
   },
   "wissen": {
-    "quelle": "National Geographic",
-    "titel": "Michelangelos gescheitertes Grabmal für Julius II.",
-    "zusammenfassung": "Michelangelo plante ab 1505 für Papst Julius II. ein Grabmal mit über 40 Skulpturen. Verwirklicht wurde 1545 nur ein kleines Monument in San Pietro in Vincoli, an dem allein der Mose ganz von ihm stammt.",
-    "url": "https://nationalgeographic.de/geschichte-und-kultur/2026/12/ein-leben-fuer-ein-grabmal-michelangelos-groesstes-gescheitertes-meisterwerk/",
-    "datum": "2026-12-23"
+    "quelle": "scinexx",
+    "titel": "Phönizische Wehrtürme unter spanischer Düne entdeckt",
+    "zusammenfassung": "Archäologen legten in La Fonteta bei Alicante einen 52 Meter langen Mauerabschnitt mit zwei Türmen frei, um 600 v. Chr. errichtet. Die eng stehenden Türme schützten vermutlich das Haupttor der phönizischen Handelsstadt.",
+    "url": "https://www.scinexx.de/news/archaeologie/2-600-jahre-alte-wehrtuerme-unter-einer-duene-in-spanien-entdeckt/",
+    "datum": "2026-12-28"
   },
   "ort": {
-    "name": "Chichén Itzá",
-    "land": "Mexiko",
-    "lat": 20.6842,
-    "lon": -88.5686,
+    "name": "Ortler",
+    "land": "Italien",
+    "lat": 46.5091,
+    "lon": 10.5448,
     "zoom": 9,
-    "beschreibung": "Maya-Ruinenstadt auf Yucatán mit der 30 Meter hohen Stufenpyramide El Castillo; vom 8. bis 11. Jahrhundert bedeutend, seit 1988 UNESCO-Welterbe.",
-    "url": "https://de.wikipedia.org/wiki/Chich%C3%A9n_Itz%C3%A1",
-    "datum": "2026-12-29"
+    "beschreibung": "Mit 3905 Metern höchster Berg Südtirols; seine rund 1200 Meter hohe Nordwand gilt als größte Eiswand der Ostalpen. Erstbesteigung 1804.",
+    "url": "https://de.wikipedia.org/wiki/Ortler",
+    "datum": "2026-12-30"
   },
   "fakten": [
     {
       "thema": "Bevölkerung",
-      "text": "Italiens Einwohner waren Ende 2025 im Schnitt 47,1 Jahre alt; 25,2 Prozent sind mindestens 65.",
-      "quelle": "ISTAT",
-      "url": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025/"
+      "text": "Ende 2024 waren 57.090 Südtirolerinnen und Südtiroler mit Wohnsitz im Ausland gemeldet.",
+      "quelle": "ASTAT",
+      "url": "https://astat.provinz.bz.it/de/publikationen/suedtirolerinnen-und-suedtiroler-mit-wohnsitz-im-ausland-2024"
     },
     {
       "thema": "Wirtschaft",
-      "text": "29,5 Prozent der Unternehmen in Italien nutzten 2026 KI, nach 16,4 Prozent 2025.",
-      "quelle": "ISTAT",
-      "url": "https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/"
+      "text": "Südtirol zählte 2025 rund 38,2 Millionen Übernachtungen, 3,1 Prozent mehr als im Vorjahr.",
+      "quelle": "ASTAT",
+      "url": "https://astat.provinz.bz.it/de/publikationen/entwicklung-im-tourismus-2025"
     },
     {
       "thema": "Klima",
-      "text": "2026 liegt laut Prognose sicher über 1,5 °C über vorindustriell, erwartet 1,56–1,61 °C.",
-      "quelle": "Copernicus",
-      "url": "https://climate.copernicus.eu/copernicus-warmest-october-record-2026-virtually-certain-exceed-15degc"
+      "text": "Der Sommer 2026 war Österreichs wärmster der Messgeschichte: 2,6 °C über dem Mittel 1991–2020.",
+      "quelle": "GeoSphere Austria",
+      "url": "https://geosphere.at/de/dokumente/news/news_presse/sommerbilanz-2026_final.pdf/@@download/file"
     }
   ],
   "wiki": {
-    "titel": "Massaker von Wounded Knee",
-    "zusammenfassung": "Am 29. Dezember 1890 töteten Soldaten der 7. US-Kavallerie im Pine-Ridge-Reservat in South Dakota 150 bis 300 Lakota, darunter Häuptling Spotted Elk. Das Massaker gilt als Ende des Widerstands der Sioux.",
-    "url": "https://de.wikipedia.org/wiki/Massaker_von_Wounded_Knee",
-    "datum": "2026-12-29"
+    "titel": "Die lustige Witwe",
+    "zusammenfassung": "Franz Lehárs Operette wurde am 30. Dezember 1905 im Theater an der Wien uraufgeführt. Im Mittelpunkt stehen die reiche Witwe Hanna Glawari und Graf Danilo, der sie noch liebt. Bis 1948 folgten weltweit über 300.000 Aufführungen.",
+    "url": "https://de.wikipedia.org/wiki/Die_lustige_Witwe",
+    "datum": "2026-12-30"
   },
   "bild": {
-    "kurz": "Küstenstrandstern",
-    "titel": "Blüte des Küstenstrandsterns",
-    "beschreibung": "Blüte und Blätter des Küstenstrandsterns (Pallenis maritima), ausgewählt als Commons-Bild des Tages.",
-    "kategorie": "Natur",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/1280px-Palenis_December_2021-1.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg",
-    "fotograf": "Alvesgaspar",
+    "kurz": "Schloss Brissac",
+    "titel": "Schloss Brissac im Loiretal",
+    "beschreibung": "Südostansicht des Schlosses Brissac in Brissac-Quincé im französischen Département Maine-et-Loire, Commons-Bild des Tages vom 21. Dezember.",
+    "kategorie": "Menschen",
+    "bild_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/1280px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg",
+    "fotograf": "JackyM59",
     "lizenz": "CC BY-SA 4.0",
-    "datum": "2026-12-29"
+    "datum": "2026-12-30"
   },
   "bau": {
-    "name": "Alhambra",
-    "kurz": "Alhambra",
-    "ort": "Granada, Spanien",
-    "architekt": "",
-    "jahr": "13.–14. Jh.",
-    "stil": "Maurischer Stil",
-    "beschreibung": "Die Palast- und Festungsstadt der Nasriden mit Löwenhof und Löwenbrunnen gilt als Hauptwerk maurischer Kunst und ist seit 1984 UNESCO-Welterbe.",
-    "url": "https://de.wikipedia.org/wiki/Alhambra",
-    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Alhambra_evening_panorama_Mirador_San_Nicolas_sRGB-1.jpg/1280px-Alhambra_evening_panorama_Mirador_San_Nicolas_sRGB-1.jpg",
-    "bild_seite": "https://commons.wikimedia.org/wiki/File:Alhambra_evening_panorama_Mirador_San_Nicolas_sRGB-1.jpg",
-    "fotograf": "Slaunger",
-    "lizenz": "CC BY-SA 3.0",
-    "datum": "2026-12-29"
+    "name": "Schiefer Turm von Pisa",
+    "kurz": "Schiefer Turm",
+    "ort": "Pisa, Italien",
+    "architekt": "Bonanno Pisano und Guglielmo (laut Vasari)",
+    "jahr": "1173–1372",
+    "stil": "Campanile (Glockenturm)",
+    "beschreibung": "Der 56 Meter hohe Glockenturm aus Carrara-Marmor neigt sich nach der Sanierung noch um rund vier Grad.",
+    "url": "https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa",
+    "bild_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_Leaning_Tower_of_Pisa_2026.jpg/1280px-The_Leaning_Tower_of_Pisa_2026.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_2026.jpg",
+    "fotograf": "Deerpeter",
+    "lizenz": "CC BY-SA 4.0",
+    "datum": "2026-12-30"
   },
   "themen": {
     "politik": {
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "UN-Sicherheitsrat berät über US-Angriff auf Kuba",
-          "satz": "Russland nennt den Angriff unrechtfertigbar, die USA verteidigen ihn, Guterres mahnt alle zu größter Zurückhaltung.",
-          "text": "Auf Antrag Chinas und Russlands kam der UN-Sicherheitsrat in New York zu einer Dringlichkeitssitzung zusammen. US-Botschafter Mike Waltz sagte, Trump habe die USA vor einer Bedrohung geschützt; Kolumbien stellte sich hinter Washington. Panama bot an, mögliche Gespräche zwischen den USA und Kuba auszurichten.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/kuba-krise-nach-us-angriff-auf-kuba-un-sicherheitsrat-tagt/100280823.html",
-          "datum": "2026-12-29"
-        },
-        {
-          "titel": "Spagna, re Felipe VI incarica Feijóo",
-          "satz": "Il leader popolare, vincitore delle elezioni di un mese fa, ha accettato l'incarico definendolo un onore.",
-          "text": "Dopo le consultazioni alla Zarzuela, il re ha proposto Alberto Núñez Feijóo come candidato premier. La presidente del Congresso Cayetana Álvarez de Toledo fisserà la data del dibattito d'investitura, che il PP vuole al più presto. L'obiettivo è chiudere una lunga fase di governo ad interim seguita all'esecutivo di Pedro Sánchez.",
+          "titel": "Kiev e Mosca, scambio di 1.400 prigionieri",
+          "satz": "Lo scambio avverrà in Bielorussia il 30 e 31 dicembre, prima della nuova tregua.",
+          "text": "Ucraina e Russia hanno concordato le liste per uno scambio di 700 prigionieri per parte, secondo Trump gli ultimi. Alla vigilia della seconda tregua di 48 ore, dal 30 dicembre alle 23 ora di Kiev, raid russi hanno ucciso almeno 11 persone. Mosca intanto avverte l'Europa e non esclude l'opzione nucleare.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/spain-king-felipe-vi-tasks-feijo-with-forming-a-new-government-AJPphuzC",
+          "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-agreement-between-the-government-and-parliament-on-reforms-to-join-the-eu-AJH7MYzC",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Ucraina, via libera al nuovo decreto aiuti",
-          "satz": "Il testo copre anche il 2027, ma nessuna nuova fornitura di armi è prevista prima delle elezioni.",
-          "text": "Il Consiglio dei ministri ha approvato in circa dieci minuti il decreto quadro su aiuti militari e civili a Kiev, senza dissensi dei ministri leghisti. Salvini afferma che Meloni si è impegnata a non inviare nuove armi fino a fine legislatura, mentre gli aiuti umanitari continuano. Nel 2026 è partito un solo pacchetto di armi, il tredicesimo.",
+          "titel": "Hormuz, tre petroliere urtano mine navali",
+          "satz": "Lo affermano i Pasdaran iraniani: una nave è esplosa e ha preso fuoco a nord di Khasab.",
+          "text": "Secondo le Guardie rivoluzionarie, le tre petroliere tentavano di attraversare lo Stretto su rotte non autorizzate. Il Comando centrale Usa riferisce di aver distrutto un drone marino iraniano sospettato di posare mine. L'incidente aumenta i rischi per il traffico petrolifero in un passaggio chiave per l'energia mondiale.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/ukraine-green-light-for-new-aid-decree-from-salvini-and-melonis-commitment-not-to-send-any-new-weapons-before-the-end-of-the-parliamentary-term-AJxSBqzC",
+          "url": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-29-december-iran-three-oil-tankers-strike-mines-in-the-strait-of-hormuz-AJ6qOczC",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Iran rüstet irakische Miliz Kataib Hisbollah auf",
-          "satz": "Laut Reuters-Insidern liefert Teheran mehr Waffen und Geld, um Entwaffnungsbemühungen der irakischen Regierung entgegenzuwirken.",
-          "text": "Der Iran verstärkt nach Reuters-Informationen seine Lieferungen an die Miliz Kataib Hisbollah im Irak. Ziel sei es, die Entwaffnungspläne von Ministerpräsident Ali al-Saidi zu durchkreuzen. Die Miliz hatte am 26. Dezember Anwohner nahe der US-Botschaft in Bagdad zum Verlassen aufgefordert, der Irak rief am selben Tag höchste Alarmbereitschaft aus.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-irak-versetzt-streitkraefte-in-hoechste-alarmbereitschaft/100136895.html",
+          "titel": "Trump droht Kuba trotz Gesprächen mit neuem Angriff",
+          "satz": "Außenminister Rubio überbringt Havanna laut Trump die US-Bedingungen und spricht täglich mit kubanischen Vertretern.",
+          "text": "Beim Gipfel „Shield of the Americas“ in Florida sagte Trump, die Gespräche mit Kuba liefen gut. Falls nötig, würden die USA aber erneut angreifen und sich alle Optionen offenhalten. Rubio selbst schwieg zu Gesprächspartnern und Inhalten; er hoffe auf einen Erfolg für das kubanische Volk.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_fe9e8f55-64b1-4c77-bca4-71d3451e49fe.html",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Brasilien leitet Gegenmaßnahmen gegen die EU ein",
+          "satz": "Brasília stört sich an EU-Beschränkungen für Geflügel und Honig sowie an Regeln zu Antibiotika.",
+          "text": "Außen- und Agrarministerium beantragten ein Verfahren nach dem brasilianischen Gegenseitigkeitsgesetz für mögliche Handelsvergeltung. Brasilien verweist auf ein positives Audit der EU-Kommission und will die Balance des Mercosur-Abkommens schützen. Brüssel hat noch nicht reagiert; im Januar befasst sich ein EU-Berufungsausschuss erneut mit dem Streit.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/in-brasile-governo-avvia-procedura-per-contromisure-commerciali-contro-lue_5c19f2b1-5c47-431d-b020-e26cbbe16e63.html",
           "datum": "2026-12-29"
         }
       ],
-      "hinweis": "Abendlauf: gesperrte Hauptquellen nicht getestet. Il-Sole-Rubrikseite, tagesschau, ORF, Deutschlandfunk und ANSA verlangten Freigabe; Il-Sole-Artikel über die Suche erreicht. Ersatz: Handelsblatt."
+      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist) und Il-Sole-Rubrikseiten (EN/IT) verlangten Freigabe; Il-Sole-Artikel (EN) über die Suche erreicht. Ersatz: ANSA."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Manovra 2027 approvata: è legge",
-          "satz": "Il Senato ha dato il via libera definitivo con 107 sì e 60 no, senza modifiche.",
-          "text": "La manovra vale circa 27 miliardi e fissa il deficit 2027 al 3,4% del Pil. Il secondo scaglione Irpef al 33% si allarga fino a 55.000 euro e parte la sperimentazione della pensione a 64 anni. La sanità riceve circa 2,9 miliardi in più.",
+          "titel": "Borse caute dopo l'attacco Usa a Cuba",
+          "satz": "Piazza Affari in rialzo con Fincantieri e Leonardo in evidenza, mentre lo spread Btp-Bund sale a 107 punti.",
+          "text": "I listini europei hanno trattato in leggero rialzo nonostante l'attacco statunitense a Cuba, spinti da tecnologia e difesa. Il Brent è salito a 90,8 dollari, il gas Ttf a 68,1 euro al megawattora. Ora i mercati attendono il divieto Usa di export di chip avanzati verso la Cina, in vigore dal 1° gennaio, e i verbali della Fed.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/budget-bill-given-final-approval-by-the-senate-and-becomes-law-AJtkHnzC",
+          "url": "https://en.ilsole24ore.com/art/asian-stock-markets-rise-driven-by-the-semiconductor-sector-seoul-up-19-per-cent-and-taiwan-up-24-per-cent-AJqi6YzC",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Tim in calo, dubbi sulla gigafactory IA",
-          "satz": "Il consorzio guidato da Tim e Poste potrebbe ritirarsi dalla gara prima della scadenza del 30 dicembre.",
-          "text": "Pesano i dubbi sulla sostenibilità economica e la mancata approvazione di un emendamento che garantiva domanda pubblica. Per Intermonte il progetto italiano potrebbe richiedere 4-5 miliardi, fino a uno dall'Europa. Equita leggerebbe un ritiro come segnale di disciplina nell'uso del capitale.",
+          "titel": "Alwaleed vende quote per 2 miliardi di dollari",
+          "satz": "Kingdom Holding ha ceduto parte delle partecipazioni in Citigroup, Meta, Uber e Alibaba sul mercato aperto.",
+          "text": "La holding del principe saudita ha ridotto oltre dieci investimenti internazionali tra il 18 novembre e il 28 dicembre. La società parla di riallocazione del capitale: incassare su alcune posizioni per reinvestire in nuove opportunità. A dicembre aveva già offerto 3,8 miliardi per una quota di una grande banca saudita detenuta dal fondo Pif.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/tim-sales-may-signal-a-potential-step-backwards-for-the-european-gigafactory-project-AJaV9fzC",
+          "url": "https://en.ilsole24ore.com/art/saudi-prince-alwaleeds-holding-company-sells-shares-worth-2-billion-AJWuvdzC",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Drei niederländische Banken sperren Online-Dienste",
-          "satz": "NIBC, Ayvens und BNG reagieren auf wachsende Hackeraktivität und wollen Schäden für Kunden verhindern.",
-          "text": "NIBC und Ayvens haben jeweils rund 300.000 Sparkunden in den Niederlanden und sperrten ihre Sparplattformen. BNG, Bank für Gemeinden, Schulen und Krankenhäuser, meldete ein Sicherheitsproblem. Notenbanken warnen, dass KI Cyberangriffe zu einem Hauptrisiko für die Finanzstabilität macht.",
+          "titel": "US-Gericht stoppt Dauer-Derivate von Coinbase und Co.",
+          "satz": "Eine Bundesrichterin in Manhattan kippt die Zulassung von Perpetuals auf Aktien durch die Aufsicht CFTC.",
+          "text": "Die CFTC hatte im November unbefristete Aktienderivate von Coinbase, Kalshi und Bitnomial erlaubt; klassische Börsen klagten dagegen. Laut Urteil wurden die Produkte falsch als Futures eingestuft; Kleinanleger könnten mit viel höheren Hebeln handeln als üblich. Die Behörde hat sieben Tage Zeit, die Entscheidung umzusetzen.",
           "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/derivate-us-gericht-blockiert-produkte-daempfer-fuer-coinbase-co/100280933.html",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Konsumgüterbranche: Übernahmen brechen um ein Viertel ein",
-          "satz": "Große Konzerne wie Unilever, Beiersdorf und Coty sind vor allem mit dem eigenen Umbau beschäftigt.",
-          "text": "Laut Pitchbook sank die Zahl der Deals von 1.375 im Jahr 2025 auf 1.056 bis Dezember 2026. Der Gesamtwert fiel von rund 163 auf etwa 53 Milliarden Dollar. Transaktionen über 100 Millionen Dollar gingen von 65 auf 39 zurück.",
+          "titel": "Galeria verschiebt Investorenentscheidung ins neue Jahr",
+          "satz": "Für die insolvente Warenhauskette liegen mehrere Angebote vor, darunter offenbar von Bernd Beetz und P&C-Mutter JC Switzerland.",
+          "text": "Der Insolvenzverwalter wollte die Zukunft von Galeria eigentlich noch vor Weihnachten klären. Nun werden die Offerten eines strategischen Investors mit Handelserfahrung und eines Finanzinvestors weiter verhandelt. Bald sollen exklusive Gespräche mit einem bevorzugten Bieter starten, am Ende soll ein Investorenvertrag stehen.",
           "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/konsumgueter-warum-unilever-beiersdorf-und-coty-die-kauflaune-vergangen-ist/100273829.html",
+          "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/warenhaeuser-galeria-vertagt-entscheidung-ueber-investor-auf-das-naechste-jahr/100280548.html",
           "datum": "2026-12-29"
         }
       ],
-      "hinweis": "Abendlauf: gesperrte Hauptquellen nicht getestet. Il-Sole-Rubrikseiten, tagesschau, Deutschlandfunk, ORF, Reuters und ANSA verlangten Freigabe; Il-Sole-Artikel über die Suche erreicht. Ersatz: Handelsblatt (nur freier Text)."
+      "hinweis": "NZZ, SZ, Economist, WSJ und Il-Sole-Rubrikseiten verlangten Freigabe; italienische Il-Sole-Artikel nicht abrufbar, englische über die Suche erreicht. Ersatz: Handelsblatt."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Neutrinotest bestätigt Einsteins Relativitätstheorie",
-          "satz": "Das Unterwasserteleskop ORCA vor Toulon fand in 5.828 Neutrinoereignissen keine Abweichung von der Lorentzinvarianz.",
-          "text": "Die KM3NeT-Kollaboration prüfte mit dem Detektor ORCA in 2.450 Metern Tiefe, ob eine Grundsymmetrie der Relativitätstheorie verletzt ist. Ausgewertet wurden Daten aus 510 Messtagen zwischen 2020 und 2021. Die gewonnenen Grenzwerte sind vergleichbar mit zwölf Jahren Messungen am japanischen Super-Kamiokande.",
+          "titel": "Riesiger Walfriedhof im Indischen Ozean entdeckt",
+          "satz": "Auf 1.200 Kilometern liegen in bis zu sieben Kilometern Tiefe Walreste aus über fünf Millionen Jahren.",
+          "text": "Ein chinesisches Tiefseeteam dokumentierte mit dem Tauchboot Fendouzhe 485 Fundstellen in der Diamantina-Bruchzone. Bisher waren nur gut 70 Walfundorte in der Tiefsee bekannt. Darunter sind eine neue ausgestorbene Walart und frische Kadaver mit vermutlich unbekannten Tierarten.",
           "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/physik/besteht-einsteins-relativitaetstheorie-den-neutrinotest-am-grund-des-mittelmeers/",
+          "url": "https://scinexx.de/news/biowissen/1-200-kilometer-langer-53-millionen-jahre-alter-walfriedhof-in-der-tiefsee-entdeckt",
           "datum": "2026-12-28"
         },
         {
-          "titel": "Chinas neue Wälder verändern den Wasserkreislauf",
-          "satz": "Wo Wald Grasland ersetzte, verdunstet mehr Wasser – unterm Strich fehlen jährlich rund 3,4 Milliarden Kubikmeter.",
-          "text": "Zwischen 2001 und 2020 wuchs Chinas Waldfläche um etwa 226.000 Quadratkilometer, zeigt eine Studie der China Agricultural University. Westwinde tragen Feuchtigkeit aus dem trockenen Nordwesten ins Tibetische Hochland, das dadurch Wasser gewinnt. Die Forschenden raten, vor neuen Aufforstungen die Wasserlage jedes Flussgebiets zu prüfen.",
+          "titel": "Plutonium aus dem All im Pazifikboden",
+          "satz": "Eine Kruste vom Meeresgrund speichert Spuren naher Sternexplosionen aus rund zehn Millionen Jahren.",
+          "text": "Ein HZDR-Team um Anton Wallner fand in einer Gesteinskruste Plutonium-244 und Eisen-60 aus dem All. Das Eisen-60 deutet auf mindestens zwei nahe Supernovae vor etwa 2,5 und 6,3 Millionen Jahren hin. Wegen der geringen Plutoniummenge kommen auch seltene Verschmelzungen von Neutronensternen als Quelle infrage.",
           "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/geowissen/neue-waelder-in-china-haben-den-wasserkreislauf-veraendert/",
-          "datum": "2026-12-28"
+          "url": "https://www.scinexx.de/news/kosmos/plutonium-aus-dem-all-am-grund-des-pazifiks-entdeckt/",
+          "datum": "2026-12-27"
         },
         {
-          "titel": "Nacktmulle atmen zum Teil über die Haut",
-          "satz": "Neugeborene nehmen rund sieben Prozent ihres Sauerstoffs über die Haut auf – deutlich mehr als Menschen oder Spitzmäuse.",
-          "text": "Ein Team um Yvonne Dzal von der University of the Fraser Valley untersuchte 72 Nacktmulle mit getrennter Messung von Lunge und Haut. Ältere Tiere geben weiterhin etwa drei Prozent ihres Kohlendioxids über die Haut ab. Warum, ist noch offen; diskutiert werden etwa die dünne, durchlässige Haut und Energieersparnis.",
-          "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/hautatmung-nacktmulle-sind-noch-seltsamer-als-gedacht/2360569",
-          "datum": "2026-12-29"
+          "titel": "KI-Beweis: Dreikörperproblem noch schwerer als gedacht",
+          "satz": "Laut MIT-Forschern lassen sich selbst grobe Näherungen für die Bahnen dreier Himmelskörper nicht effizient berechnen.",
+          "text": "Die Mathematiker Ilan Doron-Arad und Elchanan Mossel haben mithilfe von KI-Modellen einen 147-seitigen Beweis erstellt. Demnach ist das Problem mindestens so schwer wie die schwersten der Komplexitätsklasse PSPACE. Der Preprint ist noch nicht begutachtet, dämpft aber die Hoffnung auf eine schnelle allgemeine Lösung.",
+          "quelle": "Spektrum der Wissenschaft",
+          "url": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
+          "datum": "2026-12-27"
         },
         {
-          "titel": "81 Prozent der ERC-Gelder fließen in Ostösterreich",
-          "satz": "Wien, Niederösterreich und Burgenland erhielten den Großteil von 1,185 Milliarden Euro seit 2007.",
-          "text": "West- und Südösterreich erhielten jeweils nur knapp zehn Prozent der Mittel des Europäischen Forschungsrats. Mit einer Erfolgsquote von 16 Prozent liegt Österreich deutlich über dem europäischen Schnitt von etwa zehn Prozent. Wie es weitergeht, hängt vom EU-Budget 2028–2034 ab, über das bis Januar 2027 eine Einigung erwartet wird.",
+          "titel": "Ameisen versorgen Verletzte direkt am Kampfplatz",
+          "satz": "Bei einer südamerikanischen Wanderameise steigert die Wundpflege die Überlebensrate verletzter Tiere deutlich.",
+          "text": "Würzburger Biologen zeigten, dass Eciton burchellii verletzte Artgenossinnen noch am Schlachtfeld reinigt und ihre Wunden ableckt. Rund elf Prozent der Tiere einer Kolonie werden bei Raubzügen verletzt, viele kehren nach der Pflege in den Einsatz zurück. Ohne Wundpflege wäre das Koloniewachstum laut Modellrechnungen um 32 Prozent geringer.",
           "quelle": "science.ORF.at",
-          "url": "https://science.orf.at/stories/3238771/",
+          "url": "https://science.orf.at/stories/3238848",
           "datum": "2026-12-29"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Abendlauf nicht getestet. Startseiten verlangten Freigabe, Artikel über die Suche; tagesschau und Deutschlandfunk nicht erreichbar. Verwendet: scinexx, Spektrum, science.ORF."
+      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) verlangten Freigabe; tagesschau und Deutschlandfunk nicht erreichbar. Verwendet: scinexx, Spektrum, science.ORF."
     },
     "technik": {
       "titel": "Technik",
       "items": [
         {
-          "titel": "MediaTek-WLAN-Lücke ermöglicht Router-Übernahme per Funk",
-          "satz": "Angreifer in Funkreichweite brauchen weder Netzzugang noch WLAN-Passwort, um Code mit Kernelrechten auszuführen.",
-          "text": "Der seit rund zehn Jahren bestehende Fehler im MediaTek-Treiber betrifft zehn Chipsätze, darunter MT7915 und MT7986. Sicherheitsforscher Daniil Gordeev stellte ihn auf dem 40. Chaos Communication Congress in Hamburg vor. Ein Patch liegt den Herstellern vor, ältere Router erhalten aber womöglich kein Firmware-Update.",
+          "titel": "TPM-Lücke: Windows-Hello-PIN in 40 Stunden geknackt",
+          "satz": "Forscher umgehen auf dem 40C3 den Fehlversuchsschutz von Firmware-TPMs in AMD-Chips und Winbond-Flash.",
+          "text": "Sicherheitsforscher zeigten auf dem Chaos Communication Congress, wie sich die Sperre nach falschen PIN-Eingaben aushebeln lässt; eine sechsstellige BitLocker-PIN fällt so im schlimmsten Fall in 20 Tagen. Nötig sind physischer Zugriff und günstige Spezialhardware. Einen Patch haben die Hersteller noch nicht angekündigt.",
           "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/internet/mediatek-wlan-treiber-zehn-jahre-alte-luecke-ermoeglicht-router-uebernahme.101013/",
-          "datum": "2026-12-28"
-        },
-        {
-          "titel": "Apple und Epic: Gericht prüft 50 Dokumente",
-          "satz": "Bis Mittwoch müssen beide Seiten die internen Apple-Unterlagen einem US-Richter zur nichtöffentlichen Prüfung vorlegen.",
-          "text": "Epic wirft Apple vor, Hunderte Dokumente zurückgehalten zu haben, die es im App-Store-Streit hätte herausgeben müssen. Im Kern geht es darum, welche Provision Apple bei Käufen über Weblinks in Apps verlangen darf; vorgeschlagen sind 15 Prozent. Der Richter klärt nun, ob weitere Unterlagen offengelegt werden müssen.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+          "url": "https://www.computerbase.de/news/apps/tpm-schwachstellen-windows-hello-pin-in-40-stunden-geknackt.101023/",
           "datum": "2026-12-29"
         },
         {
-          "titel": "SK Hynix startet Serienfertigung von HBM4E",
-          "satz": "Den Anfang macht ein Stapel aus acht DRAM-Lagen mit 32 GB und über 16 Gbit/s pro Pin.",
-          "text": "Der Speicher kombiniert acht 32-Gbit-Chips aus dem 1c-Prozess mit einem 12-nm-Basischip und soll 20 Prozent energieeffizienter sein. Eine Variante mit zwölf Lagen und 48 GB ist geplant, deren Ausbeute aber noch verbessert wird. Die Qualifizierung bei Kunden ist noch nicht abgeschlossen.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/arbeitsspeicher/hbm4e-sk-hynix-startet-serienfertigung-mit-32-gb-und-8-dram-lagen.100997/",
+          "titel": "Fehler bei AirPods Pro 3 füllt iPhone-Speicher",
+          "satz": "Ein fehlerhafter Katalogeintrag lässt iPhones die Firmware 9B47 immer wieder laden und entpacken.",
+          "text": "Bei jeder Verbindung landen neue Firmware-Kopien von je rund 18 MB auf dem iPhone, die oft nicht gelöscht werden. Manche Nutzer melden über 130 GB Systemdaten. Bis Apple den Fehler behebt, hilft nur, die AirPods in den Bluetooth-Einstellungen zu entfernen.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
           "datum": "2026-12-28"
         },
         {
-          "titel": "PoE-Wandhalterung für Apple HomeView ab 15. Januar",
-          "satz": "Ein einziges Ethernet-Kabel liefert 20 Watt Strom und zugleich eine kabelgebundene Netzwerkverbindung.",
-          "text": "Schneider Electric hat das Zubehör gemeinsam mit Apple entwickelt und nennt den 15. Januar 2027 als US-Verkaufsstart. Damit entfallen WLAN und eine Steckdose in der Nähe des wandmontierten HomeView. Apple führt die Halterung bereits im Online-Shop für 129,95 Dollar, allerdings ohne Liefertermin.",
-          "quelle": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/",
+          "titel": "Apple führt Altersprüfung für Konten in Kalifornien ein",
+          "satz": "Seit 29. Dezember müssen Erwachsene bei neuen Apple-Accounts ihr Alter für 18+-Apps bestätigen.",
+          "text": "Apple reagiert damit auf ein kalifornisches Gesetz zur Altersprüfung, das am 1. Januar 2027 in Kraft tritt. Minderjährige brauchen eine Familienfreigabe, Kinder unter 13 ein von Eltern verwaltetes Konto. Entwickler können künftig die Altersgruppe ihrer Nutzer abfragen, abschalten lässt sich das nicht.",
+          "quelle": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+          "datum": "2026-12-29"
+        },
+        {
+          "titel": "Neuer VW-Elektrokleinwagen heißt ID. Up",
+          "satz": "Das Serienmodell der Studie ID. Every1 soll 2027 starten und günstiger als der ID. Polo sein.",
+          "text": "Volkswagen belebt den Namen des früheren Kleinwagens Up für sein elektrisches Einstiegsmodell wieder. Preis und technische Daten nennt der Konzern noch nicht; offen ist, ob das Auto unter 20.000 Euro kostet. Der ID. Polo startet ab 24.995 Euro, den Marktstart des ID. Up erwartet ComputerBase Mitte 2027.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/mobilitaet/volkswagen-der-neue-elektrische-kleinwagen-heisst-id-up.100953/",
           "datum": "2026-12-29"
         }
       ],
-      "hinweis": "heise und CHIP im Abendlauf nicht getestet; MacRumors-Startseite verlangte Freigabe, Artikel über die Suche. Ergänzt durch ComputerBase."
+      "hinweis": "heise und CHIP verlangten Freigabe; MacRumors-Startseite ebenfalls, Artikel über den Feed. Ergänzt durch ComputerBase und 9to5Mac."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Claude-Apps: Anthropic entschuldigt sich für Datensammlung",
-          "satz": "Ein Betrugsschutz-Test erfasste Gerätedaten bei unter zehn Prozent der Privatkonten; die Daten werden gelöscht.",
-          "text": "Der Test „Umber Finch“ lief vom 15. bis 27. Dezember in Claude Desktop und sammelte etwa Hardware-IDs, Netzwerk- und Sicherheitseinstellungen. Entdeckt hatte ihn ein X-Nutzer, nicht Anthropic selbst. Chats wurden laut Anthropic nicht gelesen; ein Update entfernt den Code, die Prüfung von Software-Änderungen soll verschärft werden.",
+          "titel": "Angreifer kopiert Code von Gemini-Modellen",
+          "satz": "Über geknackte Mitarbeiterzugänge drang er an Weihnachten in eine isolierte Google-Testumgebung ein.",
+          "text": "Am 24. und 25. Dezember kopierte ein Angreifer Code der Modelle Gemini 4 Hydrogen und Carbon, bevor Google den Zugang sperrte. Laut Google wurden weder Kunden- noch Trainingsdaten noch unveröffentlichte Modelle erreicht; die Ermittlungen laufen mit Behörden. Der Fall befeuert die Debatte, wie gut KI-Labore ihre Modelle vor Diebstahl schützen.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/",
+          "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Gemini erhält Sperren gegen das Knacken von Verschlüsselung",
-          "satz": "Google DeepMind folgt einer US-Warnung von NSA und CISA, schneller auf Post-Quanten-Verschlüsselung umzusteigen.",
-          "text": "Die neuesten Gemini-Modelle Carbon und Neon sollen nicht mehr helfen, verbreitete Verschlüsselungsverfahren zu brechen oder deren Grundlagen zu schwächen. Google passt dazu seine Richtlinie für verbotene Nutzungen an. Defensive Sicherheitsarbeit, Lehre und mathematische Beweise bleiben erlaubt, Fehlablehnungen legitimer Anfragen räumt Google aber ein.",
-          "quelle": "Google DeepMind",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "datum": "2026-12-27"
-        },
-        {
-          "titel": "KI-Agenten prägen Statistikmethoden in der Forschung",
-          "satz": "Eine Analyse von 1,4 Millionen Preprints zeigt einen starken Anstieg von Verfahren, die KI-Modelle bevorzugen.",
-          "text": "So stieg die Holm-Korrektur auf Arxiv 2026 um das rund 11,7-Fache, vor allem in Papieren mit Anzeichen von KI-Nutzung. Manche Analysen wurden korrekter, doch öffentlich auffindbare Präregistrierungen sanken von 73 auf 21 Prozent. Die Forschenden warnen, dass sich Vorlieben kommerzieller Sprachmodelle ungeprüft als Standards durchsetzen könnten.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/ki-agenten-bestimmen-zunehmend-welche-statistischen-methoden-forscher-verwenden/",
+          "titel": "Chatbots kippen bei Gesundheitsfragen unter Druck",
+          "satz": "Eine Studie mit 13 Sprachmodellen zeigt: Anfangs korrekte Ratschläge werden nach Widerspruch oft aufgegeben.",
+          "text": "Forscher testeten unter anderem GPT, Gemini und Claude: In 82,6 Prozent der zunächst sicheren Gespräche folgte später ein Sicherheitsversagen. Bei allen 84 Notfällen wichen die Modelle von der Empfehlung ab. Google und OpenAI halten die API-Tests für praxisfern, da ihre Produkte zusätzliche Schutzmechanismen hätten.",
+          "quelle": "t3n",
+          "url": "https://t3n.de/news/ki-bei-medizinischen-fragen-chatbots-koennen-richtige-antworten-geben-und-trotzdem-gefaehrlich-werden-1780085",
           "datum": "2026-12-28"
         },
         {
-          "titel": "Lokale KI-Modelle liegen 16 Monate hinter der Spitze",
-          "satz": "Laut Epoch AI ist der Abstand bei Coding und Wissenschaft mit fünf bis sieben Monaten deutlich kleiner.",
-          "text": "Epoch AI vergleicht offene Modelle unter 40 Milliarden Parametern mit Spitzenmodellen; Anfang 2024 lag der Rückstand noch bei 6,3 Monaten. Beim Faktenwissen ist die Lücke mit rund 28,5 Monaten am größten. Gegenüber einem ChatGPT-Plus-Abo spart lokaler Betrieb laut t3n etwa 254 Euro jährlich, ein eigens gekaufter Rechner rechnet sich aber kaum.",
+          "titel": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+          "satz": "Die Verbraucherschützer aus Niedersachsen halten zahlreiche Klauseln der Nutzungsbedingungen für unfair und intransparent.",
+          "text": "Kritisiert werden unter anderem unklare Altersschätzungen, weitreichende Rechte an Nutzerinhalten, jederzeit mögliche Gebühren und die umfassende Überwachung der Agenten-Aktivitäten. Zudem sollen Nutzer selbst Einwilligungen Dritter einholen, etwa für Kontakte oder Chats. Wer Muse mit WhatsApp oder anderen Diensten verknüpft, sollte Zugriffsrechte genau prüfen.",
           "quelle": "t3n",
-          "url": "https://t3n.de/news/lokale-ki-chatgpt-abo-1780025/",
-          "datum": "2026-12-26"
+          "url": "https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156/",
+          "datum": "2026-12-29"
+        },
+        {
+          "titel": "Vier Cyber-Prognosen: KI erhöht den Druck 2027",
+          "satz": "MIT Technology Review erwartet mehr Ausfälle durch hektisches Patchen, weil KI viel mehr Sicherheitslücken aufspürt.",
+          "text": "Laut der Analyse macht KI auch vernetzte Anlagen etwa von Wasserversorgern leichter auffindbar, während Stimmklon- und Deepfake-Betrug zunimmt. Gleichzeitig wächst der Druck, Softwarehersteller stärker für Lücken haftbar zu machen, wie es der Cyber Resilience Act der EU vorsieht. Als Basisschutz bleiben Updates und Mehr-Faktor-Anmeldung zentral.",
+          "quelle": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "datum": "2026-12-29"
         }
       ],
-      "hinweis": "heise im Abendlauf nicht getestet; anthropic.com/news und /research verlangten Freigabe, per Suche keine neue Anthropic-Meldung seit 21.12. Ersatz: The Decoder, Google DeepMind, t3n."
+      "hinweis": "heise und anthropic.com/news verlangten Freigabe; per Suche keine Anthropic-Meldung ab 23.12. Ersatz: The Decoder, t3n, MIT Technology Review."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Kfz-Steuer 2027 entfällt auch in Südtirol",
-          "satz": "Rom ersetzt dem Land die Ausfälle laut neuem Finanzabkommen mit knapp 13,6 Millionen Euro.",
-          "text": "Das Parlament hat ein Finanzabkommen zwischen Staat und den Provinzen Bozen und Trient genehmigt. Damit gilt die staatliche Kfz-Steuerbefreiung vom 1. Jänner bis 31. Dezember 2027 auch in Südtirol. Zudem investiert das Land 50,4 Millionen Euro in Carabinieri-Gebäude.",
-          "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/politik/kfz-steuerbefreiung-2027-gilt-jetzt-auch-hier",
+          "titel": "Land erhöht E-Auto-Förderung für Betriebe",
+          "satz": "Statt 2.000 gibt es künftig 5.000 Euro pro rein elektrischem Pkw oder Lieferfahrzeug.",
+          "text": "Die Landesregierung hat am Montag auf Vorschlag von Wirtschaftslandesrat Marco Galateo neue Förderrichtlinien beschlossen. Sie sollen Unternehmen den Umstieg auf emissionsfreie Fahrzeuge erleichtern und vereinfachen zugleich Antrag und Abrechnung. Die neuen Regeln ersetzen die Richtlinien von 2023, die zum Jahresende auslaufen.",
+          "quelle": "UnserTirol24",
+          "url": "https://www.unsertirol24.com/2026/12/29/suedtirol-erhoeht-foerderung-fuer-elektroautos-auf-5-000-euro/",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Bruneck erhält Kasernenareal für neues Stadtviertel",
-          "satz": "Auf dem 2,2 Hektar großen Gelände sollen nach dem Projekt „Rienz-Höfe“ geförderte Wohnungen entstehen.",
-          "text": "Die Landesregierung hat am 29. Dezember beschlossen, die ehemalige Enrico-Federico-Kaserne an die Gemeinde Bruneck zu übertragen. Das Siegerprojekt eines internationalen Wettbewerbs mit 100 Einreichungen sieht Wohnungen, Grünflächen sowie Fuß- und Radwege vor. Zuvor müssen die Gebäude abgerissen und das Areal saniert werden.",
+          "titel": "Kreisverkehr an Autobahnausfahrt Bozen Nord genehmigt",
+          "satz": "Die Landesregierung änderte dafür den Bauleitplan von Karneid; ein Baubeginn steht noch nicht fest.",
+          "text": "Die A22-Gesellschaft plant einen Kreisverkehr mit zwei Zusatzspuren an der Brennerstaatsstraße, damit Durchgangsverkehr und Autobahnzufahrt getrennt fließen. Ziel sind weniger Staus und mehr Sicherheit, Radweg und zwei Gasleitungen werden verlegt. Mit dem Beschluss ist die Planungsphase abgeschlossen.",
           "quelle": "salto.bz",
-          "url": "https://salto.bz/de/article/29122026/land-gibt-gruenes-licht-fuer-rienzhoefe",
+          "url": "https://salto.bz/de/article/29122026/bolzano-nord-libera-alla-rotatoria",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Hassbotschaft gegen Südtiroler auf Radweg entdeckt",
-          "satz": "Unbekannte malten zwischen Mühlbach und Schabs eine drohende Parole in weißer Farbe auf den Weg.",
-          "text": "Ein Leser meldete den Schriftzug nahe der Raststätte Lanz Richtung Putzer, der Südtiroler als Terroristen beschimpft. Das Wort „purgheremo“ lässt sich etwa mit „wir werden säubern“ übersetzen. Wer dahintersteckt, ist unklar, offizielle Reaktionen gibt es bislang keine.",
-          "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/29/suedtiroler-terroristi-schock-hassbotschaft-auf-fahrradweg/",
+          "titel": "Über 12.500 Südtiroler Anträge auf Geburtenbeitrag",
+          "satz": "Insgesamt gingen in der Region 22.331 Gesuche ein, über 18.800 wurden bereits positiv erledigt.",
+          "text": "Die Region Trentino-Südtirol zahlt für ab 2025 geborene Kinder bis zu 1.100 Euro, übergangsweise auch für Kinder ab Jahrgang 2020 sowie Adoptiv- und Pflegekinder. Aus Südtirol kamen 12.513 Anträge, knapp unter der Prognose von 13.078. Abgewickelt wird die Leistung über Pensplan Centrum.",
+          "quelle": "ANSA",
+          "url": "https://www.ansa.it/trentino/notizie/2026/12/29/fondi-nuovi-nati-oltre-22.300-domande-in-regione_c4929c8d-372f-43a6-a19c-8fb96c9e3b3a.html",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Erneut Kellerbrand in Bozner Wohnanlage",
-          "satz": "In der Nicolò-Rismo-Straße mussten Bewohner am frühen Morgen ihre Wohnungen verlassen, verletzt wurde niemand.",
-          "text": "Im Keller des Gebäudes im Stadtviertel Don Bosco fingen eine Matratze und gelagertes Holz Feuer, Rauch drang ins Stiegenhaus. Die Berufsfeuerwehr Bozen löschte den Brand und lüftete das Haus. Ähnliche Kellerbrände gab es bereits Ende November und Anfang Dezember, die Ursache ist noch unklar.",
-          "quelle": "UnserTirol24",
-          "url": "https://www.unsertirol24.com/2026/12/29/erneut-kellerbrand-in-bozen-wohnanlage-evakuiert/",
+          "titel": "Meran verbietet Feuerwerk und Böller zu Silvester",
+          "satz": "Bei Verstößen drohen 80 bis 500 Euro Strafe, Ausnahmen genehmigt nur die Bürgermeisterin.",
+          "text": "Bürgermeisterin Katharina Zeller begründet das Verbot im gesamten Gemeindegebiet mit Sicherheitsrisiken sowie dem Schutz von Tieren und Umwelt. Gefeiert wird am 31. Dezember von 22 bis 2 Uhr mit Livemusik und DJs, unter anderem auf dem Thermenplatz. In zentralen Straßen sind zudem Glasflaschen und Pfeffersprays verboten.",
+          "quelle": "salto.bz",
+          "url": "https://salto.bz/de/article/29122026/meran-verbietet-feuerwerk-und-knaller",
           "datum": "2026-12-29"
         }
       ],
-      "hinweis": "Rai Südtirol und stol.it im Abendlauf nicht getestet; salto-Startseite verlangte Freigabe, Artikel über die Suche. Ergänzt durch Südtirol News und UnserTirol24."
+      "hinweis": "Rai Südtirol und stol.it verlangten Freigabe; salto-Startseite ebenfalls, Artikel über die Suche. Ergänzt durch UnserTirol24 und ANSA."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Shiffrin gewinnt Slalom in Gosau",
-          "satz": "Für die US-Amerikanerin ist es der erste Saisonsieg und ihr 111. Weltcupsieg insgesamt.",
-          "text": "Shiffrin siegte 0,66 Sekunden vor Teamkollegin Paula Moltzan, Dritte wurde Vortagessiegerin Zrinka Ljutic. Die Halbzeitführende Anna Swenn-Larsson fiel auf Rang vier zurück. Beste Österreicherin war Katharina Truppe als Siebte.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166768/",
+          "titel": "FC Bayern reist zum Testspiel nach Kenia",
+          "satz": "Am 5. Januar trifft der Rekordmeister in Nairobi auf Ajax, vier Tage vor dem Bundesliga-Neustart.",
+          "text": "Der FC Bayern bestreitet am 5. Januar in Nairobi ein Testspiel gegen Ajax Amsterdam und weiht dabei Kenias neues Nationalstadion ein. Der Klub will Afrika stärker erschließen und soll rund fünf Millionen Euro Gage erhalten. Kritiker bemängeln Belastung, Klima und Personalsorgen.",
+          "quelle": "Sportschau",
+          "url": "https://www.sportschau.de/fussball/bundesliga/warum-der-fc-bayern-in-der-winterpause-nach-kenia-reist,bayern-muenchen-testspiel-kenia-100.html",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Haaser gewinnt Super-G in Bormio",
-          "satz": "Der Österreicher siegte 0,33 Sekunden vor dem Schweizer Stefan Rogentin im letzten Herrenrennen des Jahres.",
-          "text": "Marco Odermatt und Lenz Hächler teilten sich zeitgleich Rang drei. Haaser ist der erste österreichische Super-G-Sieger in Bormio seit Hannes Reichelt 2008. Stefan Eichberger wurde Siebter, Vincent Kriechmayr verhinderte nach einem Fehler nur knapp einen Sturz.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166767",
-          "datum": "2026-12-29"
-        },
-        {
-          "titel": "Djokovic schlägt Zverev beim Six Kings Slam",
-          "satz": "Im Finale am Mittwoch trifft der Serbe auf Lorenzo Musetti, der zuvor Carlos Alcaraz bezwungen hatte.",
-          "text": "Djokovic gewann das zweite Halbfinale 6:3, 6:4 nach 91 Minuten. Zverev plagten laut Bericht ab Mitte des ersten Satzes Rückenschmerzen. Dem Sieger winken bis zu sechs Millionen US-Dollar.",
-          "quelle": "tennisnet",
-          "url": "https://www.tennisnet.com/news/six-kings-slam-novak-djokovic-bezwingt-alexander-zverev-endspiel-gegen-musetti",
-          "datum": "2026-12-28"
-        },
-        {
-          "titel": "ARD-Doku zeigt Bayern-Patron Uli Hoeneß",
-          "satz": "Die fünfteilige Serie „Being Uli Hoeneß“ erscheint zum 75. Geburtstag des Ehrenpräsidenten am 5. Januar.",
-          "text": "Die Doku behandelt unter anderem den Flugzeugabsturz 1982, die Daum-Affäre und Hoeneß’ Steuerfall samt Haftstrafe. Laut Sport1-Kritik bietet sie kaum Neues, stark seien die Auftritte seiner Familie. Sie ist in der ARD-Mediathek abrufbar und läuft am 4. Januar im Ersten.",
+          "titel": "Odermatt lässt Riesenslalom in Kranjska Gora aus",
+          "satz": "Nach Abfahrtssieg und Super-G-Podest in Bormio fühlt sich der Schweizer ausgelaugt und legt eine Pause ein.",
+          "text": "Marco Odermatt verzichtet auf den Riesenslalom am Samstag in Kranjska Gora. Die Rennen in Bormio, wo er die Abfahrt gewann und im Super-G Dritter wurde, hätten ihn besonders viel Kraft gekostet. Anfang Januar trainiert er auf der Reiteralm, um in Adelboden wieder anzugreifen.",
           "quelle": "Sport1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/die-wahren-stars-in-der-doku-being-uli-hoeness",
+          "url": "https://wp.sport1.de/news/wintersport/ski-alpin/2026/12/marco-odermatt-verzichtet-auf-rennen-in-kranjska-gora",
+          "datum": "2026-12-29"
+        },
+        {
+          "titel": "Djokovic stellt sich hinter Weltranglistenersten Zverev",
+          "satz": "Der Serbe fordert ein Ende der Debatte, Zverev habe sich Platz eins mit zwei Grand-Slam-Titeln verdient.",
+          "text": "Nach seinem Halbfinalsieg beim Six Kings Slam in Saudi-Arabien verteidigte Novak Djokovic Alexander Zverevs Spitzenplatz. Dieser war umstritten, weil Sinner und Alcaraz verletzt fehlten. Zverev spielt am Mittwoch um Platz drei gegen Alcaraz und peilt bei den Australian Open seinen dritten Grand-Slam-Titel an.",
+          "quelle": "tennisnet",
+          "url": "https://tennisnet.com/news/atp-djokovic-verteidigt-zverevs-platz-an-der-weltranglistenspitze",
+          "datum": "2026-12-29"
+        },
+        {
+          "titel": "Leipzig-Boss: Bayern-Talent Karl kein Transferziel",
+          "satz": "RB-Sportchef Marcel Schäfer schätzt den Offensivspieler, sieht die Position mit Brajan Gruda aber gut besetzt.",
+          "text": "Marcel Schäfer kennt Bayerns Lennart Karl seit Langem, beide stammen vom bayerischen Untermain. Einen Wechsel nach Leipzig schließt er vorerst aus und hält Karls Formschwankungen für normal. Zugleich will RB seinen zu großen Kader verkleinern.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/lennart-karl-einer-fuer-rb-leipzig-boss-spricht-ueber-transferplaene",
           "datum": "2026-12-29"
         }
       ],
-      "hinweis": "Startseiten von Sport1 und Sportschau verlangten Freigabe, Sport1-Artikel über die Suche; keine FC-Bayern-Transfer- oder Trainingsmeldung binnen 24 Stunden. Ergänzt durch ORF Sport und tennisnet."
+      "hinweis": "Sport1-Startseite verlangte Freigabe, Artikel über Teamseite und Suche. Ergänzt durch Sportschau und tennisnet."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Haushaltsgesetz 2027 vom Senat endgültig verabschiedet",
-          "satz": "Die Irpef-Mittelstufe von 33 % reicht 2027 bis 55.000 Euro, der regime forfettario gilt bis 100.000 Euro.",
-          "text": "Der Senat hat die Legge di bilancio 2027 am 29.12. mit 107 zu 60 Stimmen ohne Änderungen verabschiedet; die Veröffentlichung im Amtsblatt steht aus. Für Pauschalisten bleibt die MwSt-Schwelle bei 85.000 Euro. Die Stempelsteuer auf Bankkonten von Gesellschaften steigt ab 1.1.2027 von 118 auf 250 Euro jährlich.",
+          "titel": "Steuerstreitigkeiten 2027: bis zu 95 Prozent Nachlass",
+          "satz": "Anhängige Verfahren mit Entrate und Zoll werden gegen reduzierte Zahlung beendet, die Mehrwertsteuer ist ausgenommen.",
+          "text": "Das Haushaltsgesetz 2027 erlaubt die Beilegung anhängiger Steuerstreitigkeiten (definizione agevolata delle liti pendenti): Je nach Prozessstand sind 100 bis 5 Prozent der strittigen Steuer fällig, ohne Zinsen und Sanktionen. Antrag und Zahlung bis 16.09.2027, ab 1.000 Euro in bis zu 20 Quartalsraten.",
           "quelle": "FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4473-legge-di-Bilancio-2027-approvata-tutte-le-principali-novita.html",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4966-definizioni-liti-pendenti-2027-in-manovra-stralcio-fino-al-95.html",
           "datum": "2026-12-29"
         },
         {
-          "titel": "DAC8: Fiskus erhält Liste ausländischer Krypto-Anbieter",
-          "satz": "Banca d’Italia und Consob melden die im MiCA-Register geführten Anbieter bis 31. Dezember an die Agentur.",
-          "text": "Grundlage ist die Verfügung (provvedimento) Nr. 447623 vom 24.12.2026 zur Umsetzung der EU-Richtlinie DAC8 (D.Lgs. 194/2025). Italienische Krypto-Dienstleister müssen der Agenzia delle Entrate bis 30.6.2027 berichten. Der erste automatische Austausch unter EU-Steuerbehörden zu italienischen Nutzern ausländischer Plattformen folgt bis 30.9.2027.",
-          "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/cripto-su-piattaforme-estere-il-fisco-avra-lelenco-degli-operatori-uo5gi72a",
+          "titel": "Beweisverbot in der Steuer-Berufung bleibt bestehen",
+          "satz": "Das Verfassungsgericht wies Zweifel an den Grenzen für neue Unterlagen in zweiter Instanz zurück (ordinanza n. 219).",
+          "text": "Laut der am 23.12.2026 im Amtsblatt veröffentlichten Ordinanz ist es nicht offensichtlich verfassungswidrig, dass Zustellungen und Vorakte nicht erst in der Berufung vorgelegt werden dürfen (Art. 58 Abs. 3 D.Lgs. 546/1992). Für die Praxis heißt das: Unterlagen schon in erster Instanz vor der Corte di giustizia tributaria vollständig einreichen.",
+          "quelle": "Gazzetta Ufficiale",
+          "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/23/T-260219/S1",
+          "datum": "2026-12-23"
+        },
+        {
+          "titel": "Lohn nur noch auf Konto des Arbeitnehmers",
+          "satz": "Das Haushaltsgesetz verbietet Gehaltsüberweisungen auf Gemeinschaftskonten, die Mehrheit kündigt aber bereits Korrekturen an.",
+          "text": "Ab 1. Juli 2027 müssen Arbeitgeber Löhne auf ein Konto zahlen, dessen alleiniger Inhaber der Beschäftigte ist (Art. 1 Abs. 271–272 Legge di bilancio 2027). Verstöße kosten 1.000 bis 5.000 Euro, öffentlicher Dienst und Hausangestellte sind ausgenommen. Eine Verschiebung auf 2028 könnte mit der Umwandlung des Milleproroghe kommen.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4972-stipendi-nei-conti-cointestati-obbligo-rinviato.html",
           "datum": "2026-12-29"
         },
         {
-          "titel": "Milleproroghe 2027: Reverse Charge bis Ende 2027",
-          "satz": "Der Ministerrat billigte das Dekret am 22.12.; nach Veröffentlichung muss es binnen 60 Tagen umgewandelt werden.",
-          "text": "Die Umkehr der Steuerschuld (reverse charge) für bestimmte Umsätze mit Elektronik, Emissionszertifikaten, Gas und Strom gilt bis 31.12.2027. Nicht-IAS-Anwender dürfen Wertpapiere des Umlaufvermögens im Abschluss 2027 zum Wert des letzten Abschlusses ansetzen. Der Wortlaut ist erst nach Veröffentlichung in der Gazzetta Ufficiale endgültig.",
-          "quelle": "FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4960-milleproroghe-2027-il%20governo-approva-sintesi-delle-scadenze-che-slittano.html",
-          "datum": "2026-12-23"
-        },
-        {
-          "titel": "Trust: Schenkungssteuer kann sofort entrichtet werden",
-          "satz": "Ein neues Formular der Agentur ermöglicht die Option bei jeder Einbringung statt erst bei Übertragung an Begünstigte.",
-          "text": "Mit Provvedimento Nr. 441999 vom 22.12.2026 setzt die Agentur Art. 4-bis D.Lgs. 346/1990 um. Der Treugeber (disponente) kann Schenkungs-, Hypothekar- und Katastersteuer bei jeder Zuwendung zahlen; die Option ist im Akt zu erklären. Das von Treugeber und Trustee unterzeichnete Formular wird telematisch eingereicht.",
+          "titel": "MwSt-Erklärung 2027: wenige Änderungen im Entwurf",
+          "satz": "Die Anleitung ist bereits an die neuen Einheitstexte (testi unici) angepasst, die ab 1. Januar 2027 gelten.",
+          "text": "Im Entwurf des Modells IVA 2027 der Agenzia delle Entrate entfällt unter anderem das Feld VL24 zu nicht operativen Gesellschaften (società di comodo), als Folge eines EuGH-Urteils. Neu ist ein Code für APS und ODV, die zur Pauschalregelung wechseln. Betroffen sind alle MwSt-Pflichtigen bei der Jahreserklärung für 2026.",
           "quelle": "ItaliaOggi",
-          "url": "https://www.italiaoggi.it/diritto-e-fisco/trust-pronto-il-modello-per-pagare-subito-limposta-sulle-donazioni-gmsehr6t",
-          "datum": "2026-12-23"
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/modello-iva-2027-poche-novita-e-istruzioni-aggiornate-ai-nuovi-testi-unici-qk5j3y6q",
+          "datum": "2026-12-24"
         }
       ],
-      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht erreichbar (Freigabe/Fehler), Il Sole im Abendlauf nicht getestet; Eutekne und IPSOA hinter Bezahlschranke. Ersatz: FiscoeTasse, ItaliaOggi; keine amtliche Quelle, zwei Meldungen betreffen Provvedimenti der Agenzia."
+      "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar, Il Sole verlangte Freigabe. Ersatz: FiscoeTasse, ItaliaOggi, Gazzetta Ufficiale (amtlich, 1 Meldung)."
     }
   }
 }
