@@ -1,121 +1,85 @@
 {
- "issue": 86,
- "date": "Mittwoch, 30. Dezember 2026",
- "updated": "2026-12-30T05:51:06Z",
+ "issue": 87,
+ "date": "Donnerstag, 31. Dezember 2026",
+ "updated": "2026-12-31T05:50:52Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · IMPOSTE",
-   "title": "Manovra 2027 è legge: le novità fiscali per imprese e professionisti",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/29/legge-di-bilancio-2027-via-libera-definitivo-del-senato-al-via-le-novita-fiscali/"
+   "kicker": "RIFORMA FISCALE · TESTI UNICI",
+   "title": "Correttivo dei Testi unici in Gazzetta: ritocchi a CPB, IVA e riscossione",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/riforma-fiscale-in-gazzetta-il-decreto-correttivo-dei-testi-unici-tributari/"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "HAUSHALT · ITALIEN",
-   "title": "Italiens Haushalt 2027 ist Gesetz: rund 27 Milliarden Euro",
-   "url": "https://en.ilsole24ore.com/art/budget-bill-given-final-approval-by-the-senate-and-becomes-law-AJtkHnzC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "SICHERHEIT · MODELLE",
-   "title": "Hacker erbeuten Code von zwei Gemini-Modellen",
-   "url": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html"
+   "kicker": "CYBERSICHERHEIT · ITALIEN",
+   "title": "Cyberangriffe explodieren: Rom warnt Banken, Energie- und Telekomkonzerne",
+   "url": "https://en.ilsole24ore.com/art/cybersecurity-palazzo-chigi-issues-warning-banks-energy-and-telecoms-sectors-to-step-up-measures-AJtBQy0C"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IRPEF · LAVORO DIPENDENTE",
-   "title": "Giovani al primo posto fisso: imponibile ridotto al 70% solo nel 2027",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/per-giovani-assunti-posto-fisso-reddito-imponibile-ridotto-70percento-AJGC8xzC"
+   "kicker": "RISCOSSIONE · RATEAZIONE",
+   "title": "Cartelle: dal 2027 fino a 96 rate senza provare la difficoltà",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/cartelle-dal-2027-fino-a-96-rate-su-semplice-richiesta/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "CONTENZIOSO · DEFINIZIONE LITI",
-   "title": "Sanatoria liti pendenti: senza l'IVA la convenienza cala",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/sanatoria-liti-pendenti-senza-l-iva-poca-convenienza-AJihwyyC"
+   "kicker": "IRPEF · LEGGE DI BILANCIO",
+   "title": "IRPEF 2027: lo scaglione al 33% arriva fino a 55.000 euro",
+   "url": "https://ntplusfisco.ilsole24ore.com/art/per-anno-aliquota-irpef-33percento-fino-55mila-euro-AJXkq3zC"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCO · REGIME FORFETARIO",
-   "title": "Forfetario ammesso anche fatturando all'ex datore di lavoro estero",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138829_il_lavoro_dipendente_all_estero_non_rileva_per_il_regime_forfetario.aspx"
+   "kicker": "AGEVOLAZIONI · IPER-AMMORTAMENTO",
+   "title": "Iper-ammortamento: i giovani commercialisti chiedono più tempo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138837_per_l_ungdcec_serve_piu_tempo_per_la_comunicazione_di_completamento.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · IMPATRIATI",
-   "title": "Impatriati: niente regime con trasferte ricorrenti oltre 183 giorni",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138835_niente_regime_degli_impatriati_con_trasferte_ricorrenti_che_superano.aspx"
+   "kicker": "OPERAZIONI STRAORDINARIE · AGEVOLAZIONI",
+   "title": "Torna il bonus aggregazioni per fusioni e scissioni 2027-2028",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/legge-di-bilancio-2027-ritorna-il-bonus-per-le-aggregazioni-aziendali/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "FISCALITÀ INTERNAZIONALE · EXIT TAX",
-   "title": "Exit tax per le persone fisiche: decisive black list e white list",
-   "url": "https://ntplusfisco.ilsole24ore.com/art/exit-tax-soglia-reddito-due-milioni-chi-espatria-AJcPUszC"
+   "kicker": "FISCO · GRUPPI",
+   "title": "Cash pooling: errori di qualificazione correggibili con l'integrativa",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/cash-pooling-errore-qualificatorio-correggibile-con-dichiarazioni-integrative/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REATI TRIBUTARI · CASSAZIONE",
-   "title": "Fatture trovate solo presso i clienti: occultamento di scritture contabili",
-   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/29/fatture-trovate-solo-presso-i-clienti-scatta-il-reato-di-occultamento-di-documenti-contabili/"
+   "kicker": "FISCALITÀ INTERNAZIONALE · PENSIONATI ESTERI",
+   "title": "Sostitutiva del 7%: ammesse pensioni integrative belghe e SEP-IRA statunitensi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138803_titolare_di_pensione_belga_o_statunitense_con_accesso_alla_sostitutiva.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · INTELLIGENZA ARTIFICIALE",
-   "title": "Accertamento annullabile se le prove arrivano dall'IA generativa",
-   "url": "https://www.mysolution.it/fisco/mia/commentoia/2026/12/accertamento-annullabile-se-il-fisco-ha-affidato-la-ricerca-delle-prove-allia/"
+   "kicker": "DIRITTO · MERCATI DEI CAPITALI",
+   "title": "Riforma dei mercati dei capitali: primo sì al correttivo",
+   "url": "https://www.eutekne.info/Sezioni/Art_1138840_via_libera_preliminare_del_cdm_al_correttivo_della_riforma_in.aspx"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "WOHNUNGSBAU · ITALIEN",
-   "title": "Wohnungsplan: Add Capital investiert 3 Milliarden in fast 10.000 Wohnungen",
-   "url": "https://en.ilsole24ore.com/art/housing-scheme-3-billion-capital-injection-scheme-10000-homes-AJ0Ho4zC"
+   "kicker": "GESUNDHEITSWIRTSCHAFT · ITALIEN",
+   "title": "Verfassungsgericht kippt Umsatzabgabe für Medizinproduktehersteller ab 2028",
+   "url": "https://en.ilsole24ore.com/art/medical-devices-2028-end-of-levy-of-075-per-cent-of-companies-turnover-AJ4Bbw0C"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "MITTELSTAND · ITALIEN",
-   "title": "Bluegem und Simest übernehmen Mehrheit an Rispo Frozen Food",
-   "url": "https://en.ilsole24ore.com/art/bluegem-and-simest-agree-to-acquire-a-majority-stake-in-rispo-frozen-food-AJbrlK0C"
+   "kicker": "KONSUM · ITALIEN",
+   "title": "Sechs von zehn Italienern erwarten 2027 höhere Lebenshaltungskosten",
+   "url": "https://en.ilsole24ore.com/art/the-year-2027-is-coming-six-out-of-ten-italians-predict-a-rise-in-the-cost-of-living-AJvAAk0C"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STEUERPOLITIK · DEUTSCHLAND",
-   "title": "Selbstanzeige: CDU-Wirtschaftsflügel stellt sich gegen Klingbeil-Plan",
-   "url": "https://www.handelsblatt.com/politik/deutschland/steuerpolitik-cdu-wirtschaftsfluegel-stellt-sich-gegen-klingbeil-plan/100280640.html"
+   "kicker": "ARBEIT · DEUTSCHLAND",
+   "title": "Mindestlohn 14,60 Euro, Minijob 633 Euro: Das ändert sich 2027",
+   "url": "https://www.handelsblatt.com/politik/deutschland/jahreswechsel-rente-mindestlohn-und-was-sich-2027-im-geldbeutel-aendert/100281196.html"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "RENTE · DEUTSCHLAND",
-   "title": "Kapitalrente soll 2028 starten, Rentenreform erst 2027 im Kabinett",
-   "url": "https://www.wiwo.de/politik/deutschland/rentenreform-minister-schweitzer-bekennt-sich-zur-kapitalrente-ab-2028/100280801.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · ANWENDUNG",
-   "title": "Mit Claude entdeckt: Apollo-8-Foto zeigt wohl chinesischen Atomtest",
-   "url": "https://en.ilsole24ore.com/art/claude-discovers-a-photograph-taken-at-a-chinese-nuclear-test-site-AJNtIxyC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "REGULIERUNG · USA",
-   "title": "Amodei, Altman und Co. sollen am 9. Februar vor dem Kongress aussagen",
-   "url": "https://www.wiwo.de/technologie/digitale-welt/kuenstliche-intelligenz-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress/100280921.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · CHIPS",
-   "title": "Chip-Exportgesetz gilt ab 1. Januar – ohne Trumps Unterschrift",
-   "url": "https://en.ilsole24ore.com/art/trumps-refusal-to-sign-the-chip-deal-will-harm-us-and-china-AJdLumyC"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "RECHT · VERBRAUCHERSCHUTZ",
-   "title": "Verbraucherzentrale mahnt Meta wegen KI-Assistent Muse ab",
-   "url": "https://www.wiwo.de/technologie/digitale-welt/ki-assistent-verbraucherzentrale-mahnt-meta-wegen-muse-ab/100280695.html"
-  },
-  {
-   "block": "Box",
-   "kicker": "USECASE DER WOCHE · FINANCE",
-   "title": "Morgan Stanley: KI-Agent klärt 18.000 Abstimmungsdifferenzen im Monatsabschluss",
-   "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+   "kicker": "AUSSENHANDEL · DEUTSCHLAND/CHINA",
+   "title": "Rekorddefizit: Deutschlands Handelsminus mit China steigt auf 122 Milliarden",
+   "url": "https://www.wiwo.de/unternehmen/handel/122-milliarden-euro-deutschlands-handelsdefizit-mit-china-auf-rekordniveau/100280786.html"
   }
  ]
 }
