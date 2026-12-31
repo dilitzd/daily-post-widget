@@ -1,357 +1,389 @@
 {
- "updated": "2026-12-31T04:12:53+01:00",
- "zitat": {
-  "text": "Ich male nicht die Dinge. Ich male nur die Unterschiede zwischen den Dingen.",
-  "original": "Je ne peins pas les choses. Je ne peins que les différences entre les choses.",
-  "person": "Henri Matisse",
-  "info": "Maler, 1869–1954",
-  "quelle": "„Henri Matisse: contre vents et marées“ (1939–1943)",
-  "url": "https://en.wikiquote.org/wiki/Henri_Matisse",
-  "datum": "2026-12-31"
- },
- "artikel": {
-  "norm": "Art. 15-ter DPR 602/1973",
-  "gesetz": "DPR 602/1973 – Disposizioni sulla riscossione delle imposte sul reddito",
-  "titel": "Inadempimenti nei pagamenti delle somme dovute a seguito dell'attività di controllo dell'Agenzia delle entrate",
-  "auszug": "In caso di rateazione ai sensi dell'articolo 3-bis del decreto legislativo 18 dicembre 1997, n. 462, il mancato […] comporta la decadenza dal beneficio della rateazione […] in misura piena",
-  "erklaerung": "Regelt die Folgen versäumter Raten bei der Ratenzahlung von Beträgen aus Kontrollmitteilungen (avvisi bonari, Art. 3-bis D.Lgs. 462/1997): Verlust der Ratenzahlung (decadenza) und Eintragung des Restbetrags samt voller Sanktion in die Steuerrolle (ruolo). Comma 1 gilt in der Fassung des D.Lgs. 108/2024 seit 1.1.2025.",
-  "url": "https://www.brocardi.it/disposizioni-riscossione-imposte-redditi/titolo-i/capo-ii/art15ter.html",
-  "stand": "2026-05-23",
-  "datum": "2026-12-31"
- },
- "wissen": {
-  "quelle": "Spektrum der Wissenschaft",
-  "titel": "Warum 2027 eine besondere Primzahl ist",
-  "zusammenfassung": "2027 ist eine Primzahl und gehört mit 2029 zu einem Primzahlzwilling. Außerdem ist sie eine sichere Primzahl (2·1013+1) und eine reguläre Primzahl, für die Kummer 1850 Fermats letzten Satz bewies.",
-  "url": "https://spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555",
-  "datum": "2026-12-30"
- },
- "ort": {
-  "name": "Kyōto",
-  "land": "Japan",
-  "lat": 35.0117,
-  "lon": 135.7681,
-  "zoom": 10,
-  "beschreibung": "Von 794 bis 1868 Sitz des Kaiserhofs; mit rund 1600 buddhistischen Tempeln und 400 Shintō-Schreinen, seit 1994 teils UNESCO-Welterbe.",
-  "url": "https://de.wikipedia.org/wiki/Ky%C5%8Dto",
-  "datum": "2026-12-31"
- },
- "fakten": [
-  {
-   "thema": "Bevölkerung",
-   "text": "Die USA zählen am 1. Januar 2027 voraussichtlich 342,65 Millionen Einwohner, kaum mehr als 2026.",
-   "quelle": "US Census",
-   "url": "https://www.census.gov/library/stories/2026/12/whats-driving-population.html"
+  "updated": "2026-12-31T18:49:44+01:00",
+  "zitat": {
+    "text": "Ich male nicht die Dinge. Ich male nur die Unterschiede zwischen den Dingen.",
+    "original": "Je ne peins pas les choses. Je ne peins que les différences entre les choses.",
+    "person": "Henri Matisse",
+    "info": "Maler, 1869–1954",
+    "quelle": "„Henri Matisse: contre vents et marées“ (1939–1943)",
+    "url": "https://en.wikiquote.org/wiki/Henri_Matisse",
+    "datum": "2026-12-31"
   },
-  {
-   "thema": "Wirtschaft",
-   "text": "Italiens Beschäftigungsquote lag im dritten Quartal 2026 bei 63,0 Prozent.",
-   "quelle": "ISTAT",
-   "url": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/"
+  "artikel": {
+    "norm": "Art. 15-ter DPR 602/1973",
+    "gesetz": "DPR 602/1973 – Disposizioni sulla riscossione delle imposte sul reddito",
+    "titel": "Inadempimenti nei pagamenti delle somme dovute a seguito dell'attività di controllo dell'Agenzia delle entrate",
+    "auszug": "In caso di rateazione ai sensi dell'articolo 3-bis del decreto legislativo 18 dicembre 1997, n. 462, il mancato […] comporta la decadenza dal beneficio della rateazione […] in misura piena",
+    "erklaerung": "Regelt die Folgen versäumter Raten bei der Ratenzahlung von Beträgen aus Kontrollmitteilungen (avvisi bonari, Art. 3-bis D.Lgs. 462/1997): Verlust der Ratenzahlung (decadenza) und Eintragung des Restbetrags samt voller Sanktion in die Steuerrolle (ruolo). Comma 1 gilt in der Fassung des D.Lgs. 108/2024 seit 1.1.2025.",
+    "url": "https://www.brocardi.it/disposizioni-riscossione-imposte-redditi/titolo-i/capo-ii/art15ter.html",
+    "stand": "2026-05-23",
+    "datum": "2026-12-31"
   },
-  {
-   "thema": "Klima",
-   "text": "Die globale Meeresoberfläche erreichte im November 2026 mit 20,92 °C einen Novemberrekord.",
-   "quelle": "Copernicus",
-   "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels"
+  "wissen": {
+    "quelle": "Spektrum der Wissenschaft",
+    "titel": "Warum 2027 eine besondere Primzahl ist",
+    "zusammenfassung": "2027 ist eine Primzahl und gehört mit 2029 zu einem Primzahlzwilling. Außerdem ist sie eine sichere Primzahl (2·1013+1) und eine reguläre Primzahl, für die Kummer 1850 Fermats letzten Satz bewies.",
+    "url": "https://spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555",
+    "datum": "2026-12-30"
+  },
+  "ort": {
+    "name": "Kyōto",
+    "land": "Japan",
+    "lat": 35.0117,
+    "lon": 135.7681,
+    "zoom": 10,
+    "beschreibung": "Von 794 bis 1868 Sitz des Kaiserhofs; mit rund 1600 buddhistischen Tempeln und 400 Shintō-Schreinen, seit 1994 teils UNESCO-Welterbe.",
+    "url": "https://de.wikipedia.org/wiki/Ky%C5%8Dto",
+    "datum": "2026-12-31"
+  },
+  "fakten": [
+    {
+      "thema": "Bevölkerung",
+      "text": "Die USA zählen am 1. Januar 2027 voraussichtlich 342,65 Millionen Einwohner, kaum mehr als 2026.",
+      "quelle": "US Census",
+      "url": "https://www.census.gov/library/stories/2026/12/whats-driving-population.html"
+    },
+    {
+      "thema": "Wirtschaft",
+      "text": "Italiens Beschäftigungsquote lag im dritten Quartal 2026 bei 63,0 Prozent.",
+      "quelle": "ISTAT",
+      "url": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026/"
+    },
+    {
+      "thema": "Klima",
+      "text": "Die globale Meeresoberfläche erreichte im November 2026 mit 20,92 °C einen Novemberrekord.",
+      "quelle": "Copernicus",
+      "url": "https://climate.copernicus.eu/november-2026-first-month-over-2degc-above-pre-industrial-levels"
+    }
+  ],
+  "wiki": {
+    "titel": "Panamakanal",
+    "zusammenfassung": "Der rund 82 Kilometer lange Kanal wurde am 15. August 1914 eröffnet. Am 31. Dezember 1999 übergaben ihn die USA an Panama; seit 2016 ermöglichen neue Schleusen die Durchfahrt größerer Neopanamax-Schiffe.",
+    "url": "https://de.wikipedia.org/wiki/Panamakanal",
+    "datum": "2026-12-31"
+  },
+  "bild": {
+    "kurz": "Schneeflocke",
+    "titel": "Schneeflocke unter dem Mikroskop",
+    "beschreibung": "Commons-Bild des Tages: eine einzelne Schneeflocke, aufgenommen mit Mikroskop und Focus-Stacking.",
+    "kategorie": "Natur",
+    "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/1280px-Snowflake_%28lumehelves%29.jpg",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
+    "fotograf": "Janek Lass",
+    "lizenz": "CC BY 4.0",
+    "datum": "2026-12-31"
+  },
+  "bau": {
+    "name": "Flatiron Building",
+    "kurz": "Flatiron Building",
+    "ort": "New York City, USA",
+    "architekt": "Daniel Hudson Burnham",
+    "jahr": "1902",
+    "stil": "Stahlskelett-Hochhaus mit Terrakotta",
+    "beschreibung": "Das keilförmige, 93,6 Meter hohe Hochhaus zwischen Fifth Avenue und Broadway ist an seiner Spitze nur rund zwei Meter breit.",
+    "url": "https://de.wikipedia.org/wiki/Flatiron_Building",
+    "bild_url": "https://commons.wikimedia.org/w/thumb.php?f=Flatiron_building_by_day_september_20004.jpg&w=500",
+    "bild_seite": "https://commons.wikimedia.org/wiki/File:Flatiron_building_by_day_september_20004.jpg",
+    "fotograf": "Olahus (Commons-Hochlader)",
+    "lizenz": "CC BY-SA 3.0",
+    "datum": "2026-12-31"
+  },
+  "themen": {
+    "politik": {
+      "titel": "Internationale Politik",
+      "items": [
+        {
+          "titel": "Israel in erhöhter Bereitschaft wegen Iran",
+          "satz": "Trump erwägt laut Medien neue größere Angriffe, Israels Sicherheitskabinett tagt am Silvestertag.",
+          "text": "Israel rechnet mit einer möglichen Vergeltung Irans, falls die USA ihre Angriffe wieder aufnehmen. Das Verteidigungsministerium testete den Raketenschirm Iron Dome gegen Raketen, Marschflugkörper und Drohnen. Sicherheitsberater Nitzan Alon soll dem Kabinett über seine Gespräche mit US-Vizepräsident Vance berichten.",
+          "quelle": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/sicherheitskabinett-einberufen-medien-erhoehte-bereitschaft-in-israel-wegen-iran-spannungen/100281256.html",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Cuba, la Cia smentisce Trump sui droni",
+          "satz": "Secondo un rapporto citato dalla Cnn, i droni cubani non possono raggiungere il territorio continentale Usa.",
+          "text": "La valutazione dell'intelligence indebolisce le ragioni con cui Trump ha giustificato i raid su Cuba. Cina e Brasile chiedono lo stop alle operazioni militari, mentre l'Avana parla di contatti ma non di negoziati. Il 5 gennaio la Camera Usa voterà sui limiti ai poteri di guerra del presidente.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/cuba-attack-latest-news-trumps-claim-denied-cia-says-drones-in-havana-do-not-pose-a-threat-to-the-us-AJEjUc1C",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Kursk, 19 morti dopo l'inizio della tregua",
+          "satz": "L'attacco ucraino su Lgov è avvenuto poche ore dopo l'avvio della tregua di Capodanno di 48 ore.",
+          "text": "Il bilancio, con 40 feriti, è stato comunicato dal governatore Alexander Khinshtein. Mosca definisce l'attacco barbaro e chiede una condanna internazionale. Sul fronte diplomatico Jared Kushner indica come obiettivo dei colloqui mediati dagli Usa una pace duratura.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-death-toll-rises-to-19-kursk-attack-close-ties-with-putin-also-2027-AJct4Y1C",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Libano, si chiude il mandato Unifil",
+          "satz": "Dal 1° gennaio inizia il ritiro graduale di circa 7.500 caschi blu, tra cui 761 italiani.",
+          "text": "Dopo quasi cinquant'anni la missione Onu lascia il sud del Libano e restituisce le basi a Beirut, mentre Israele continua i raid. Il ritiro durerà da sei a nove mesi. L'Ue prepara la missione Eusm per addestrare esercito e polizia libanesi, e il Consiglio di sicurezza deciderà il dopo-Unifil entro il 31 marzo.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/lebanon-un-mission-unifil-final-stages-mandate-ends-today-gradual-withdrawal-2027-AJfMN80C",
+          "datum": "2026-12-31"
+        }
+      ],
+      "hinweis": "Gesperrt (Abendlauf nicht getestet): Spiegel, NZZ, SZ, Economist, Il Sole IT. Il-Sole-Rubrik verlangte Freigabe, Artikel (englische Ausgabe) per Suche. tagesschau, ORF, ANSA verlangten Freigabe. Ersatz: Handelsblatt."
+    },
+    "wirtschaft": {
+      "titel": "Wirtschaft",
+      "items": [
+        {
+          "titel": "Cina, manifattura in contrazione anche a dicembre",
+          "satz": "L'indice Pmi si ferma a 49,5 punti, terzo mese consecutivo sotto la soglia di 50.",
+          "text": "Il dato dell'Ufficio nazionale di statistica è in linea con le attese e appena migliore dei 49,4 punti di novembre. Valori sotto 50 indicano una contrazione dell'attività. Il risultato chiude un anno segnato dalla debolezza della domanda interna cinese.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/chinas-december-manufacturing-pmi-index-remains-below-50-at-495-points-AJpSDZ1C",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Bollette luce giù del 7,6% per i vulnerabili",
+          "satz": "Il taglio vale nel primo trimestre 2027 per circa tre milioni di clienti in maggior tutela.",
+          "text": "Secondo l'Arera il calo deriva soprattutto dai prezzi all'ingrosso attesi in diminuzione, in parte compensati dalla componente di perequazione. Su base annua, però, la spesa del cliente tipo sale a 731,42 euro, il 23,8% in più rispetto al periodo precedente.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/76-per-cent-of-vulnerable-households-will-be-unable-to-pay-their-electricity-bills-in-the-second-quarter-of-2027-AJd11r0C",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Gigafactory di Brindisi, 385 milioni da Invitalia",
+          "satz": "Il contratto di sviluppo di Eni Storage Systems ha superato la valutazione preliminare.",
+          "text": "Il programma vale 812 milioni di euro e prevede circa 285,7 milioni a fondo perduto e 99,3 milioni di finanziamenti agevolati. L'impianto, in costruzione da luglio, produrrà celle al litio e sistemi di accumulo per circa 8 GWh l'anno. L'erogazione dipende ancora da alcune condizioni formali.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/eni-storage-systems-to-invest-385-million-in-the-gigafactory-AJATey0C",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Opa su Avio, Consob riavvia l'istruttoria",
+          "satz": "Il nuovo termine per approvare il documento d'offerta del gruppo finlandese Iceye scade il 7 gennaio.",
+          "text": "La Consob ha disposto il riavvio dei tempi di esame per l'offerta lanciata da Iceye tramite la controllata Iris 2. Il nuovo periodo decorre dal 31 dicembre 2026. Iceye ha confermato di aver ricevuto la notifica della decisione.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/avio-consob-restarts-the-approval-process-for-the-iceye-takeover-bid-document-deadline-7-january-AJsSz20C",
+          "datum": "2026-12-30"
+        }
+      ],
+      "hinweis": "Gesperrt (Abendlauf nicht getestet): NZZ, SZ, Economist, WSJ, Il Sole IT. Alle 4 aus Il Sole (englische Ausgabe, per Suche), da tagesschau, ORF und ANSA Freigabe verlangten und Handelsblatt nur Bezahlinhalt bot; drei Meldungen ca. 25–28 Stunden alt."
+    },
+    "wissenschaft": {
+      "titel": "Wissenschaft",
+      "items": [
+        {
+          "titel": "Elf Hirnregionen steuern unseren Orientierungssinn",
+          "satz": "Probanden fuhren im Hirnscanner virtuell durch eine Stadt, acht der Regionen waren bisher unbekannt.",
+          "text": "Forschende um Jack Gallant von der UC Berkeley ließen sechs Personen im MRT mit Lenkrad und Pedalen durch eine virtuelle Stadt steuern. Beteiligt waren Areale im präfrontalen Kortex, im Scheitellappen und im visuellen Kortex, der präfrontale Kortex überraschend stark. Die Ergebnisse in Nature Neuroscience könnten bei der Früherkennung von Alzheimer helfen.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Seltene Erden aus Rotschlamm zurückgewonnen",
+          "satz": "Ein dreistufiges Laborverfahren holte über 70 Prozent der Metalle aus Abfällen der Aluminiumproduktion.",
+          "text": "Ein Team des Pacific Northwest National Laboratory nutzte verdünnte Säure, Strom und Hitze mit alkalischen Zusätzen. Das gewonnene Scandiumoxid war zu 99 Prozent rein, als Nebenprodukte fielen Eisenpulver und Titandioxid an. Ob das in Science vorgestellte Verfahren im großen Maßstab funktioniert, muss erst eine Pilotanlage zeigen.",
+          "quelle": "scinexx",
+          "url": "https://www.scinexx.de/news/technik/neues-recyclingverfahren-gewinnt-grossteil-der-seltenen-erden-aus-rotschlamm/",
+          "datum": "2026-12-29"
+        },
+        {
+          "titel": "Wo Mikroben auf dem Mars überleben könnten",
+          "satz": "Lavatunnel und feuchtigkeitsbindende Salze gelten laut einer theoretischen Analyse als aussichtsreichste Nischen.",
+          "text": "Dirk Schulze-Makuch (TU Berlin) und Kai Finster (Universität Aarhus) analysierten in PNAS Nexus, welche Anpassungen Leben unter Marsbedingungen bräuchte. Nötig wären extrem lange Ruhephasen, Toleranz gegenüber Perchloraten und starke Trockenresistenz. Selbst dann wären laut den Autoren weniger als 100 Stunden Aktivität pro Marsjahr möglich.",
+          "quelle": "Spektrum",
+          "url": "https://spektrum.de/news/astrobiologie-was-braucht-ein-organismus-um-am-mars-zu-ueberleben/2360752",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Was Österreichs Forschung 2027 erwartet",
+          "satz": "Neue Ambulanzen für ME/CFS und Long Covid sowie das Wissenschaftszentrum „Q“ in Wien sollen eröffnen.",
+          "text": "Der FTI-Pakt sieht für 2027 bis 2029 5,49 Milliarden Euro vor, die Verteilung auf einzelne Einrichtungen steht noch aus. Offen ist auch das Budget des nächsten EU-Forschungsrahmenprogramms, eine Entscheidung wird im Januar erwartet. Zudem wechseln Spitzenposten, etwa an der Universität Innsbruck und im Haus der Geschichte Österreich.",
+          "quelle": "science.ORF.at",
+          "url": "https://science.orf.at/stories/3238822/",
+          "datum": "2026-12-29"
+        }
+      ],
+      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Abendlauf nicht getestet. Startseiten von science.ORF, scinexx, tagesschau verlangten Freigabe; Artikel per Suche. Ersatz: Spektrum, scinexx, science.ORF.at."
+    },
+    "technik": {
+      "titel": "Technik",
+      "items": [
+        {
+          "titel": "Hanseatic Bank bestätigt Cyberangriff über Dienstleister",
+          "satz": "Online-Banking und App des GenialCard-Anbieters sind seit 21. Dezember offline, Kundendaten wurden entwendet.",
+          "text": "Die Bank sprach zunächst von Wartung, nun bestätigt sie den Diebstahl personenbezogener Daten einer begrenzten Zahl von Kunden. Kreditkarten funktionieren weiter, finanzielle Schäden sind bisher nicht bekannt. Die Bank warnt vor gezieltem Phishing und nennt noch keinen Termin für die Wiederherstellung.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/wirtschaft/hanseatic-bank-nach-cyberangriff-bleiben-app-und-online-banking-offline.101035/",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Apple markierte Rave-App rechtswidrig als Malware",
+          "satz": "Ein Amsterdamer Gericht fand keinen Beleg für Schadsoftware in der App zum gemeinsamen Videoschauen.",
+          "text": "Apple hatte Rave 2025 aus dem App Store entfernt und die App auf Macs mit Malware-Warnung in den Papierkorb verschoben. Laut dem Urteil vom 4. Dezember muss Apple die Hinweise entfernen und niederländische Nutzer per E-Mail informieren, was inzwischen geschehen ist. Apple weist die Vorwürfe zurück und verweist auf Richtlinienverstöße.",
+          "quelle": "MacRumors",
+          "url": "https://macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "13 Lücken in LibreOffice ermöglichten Code-Ausführung",
+          "satz": "Schon das Öffnen präparierter Dokumente genügte, auch auf Servern für Vorschau und Konvertierung.",
+          "text": "Forscher von Codean übernahmen so eine große Unternehmens-Chatplattform, auch Cloud-Speicher-Anbieter waren angreifbar. LibreOffice 26.8.2 vom Oktober schließt alle beschriebenen Lücken, manche Linux-LTS-Versionen hinken aber hinterher. Die Forscher raten Dienstbetreibern, LibreOffice in einer Sandbox auszuführen.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/apps/libreoffice-dokumentvorschau-ermoeglicht-code-ausfuehrung.101037/",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Office für Mac: Updater bis Ende Januar erneuern",
+          "satz": "Ohne Microsoft AutoUpdate 4.87 oder neuer kommen ab Februar keine Office-Updates mehr, auch keine Sicherheitsupdates.",
+          "text": "Hintergrund ist, dass Apple am 1. Februar eine Zertifizierungsstelle zurückzieht, deren Ersatzzertifikat ältere Updater nicht akzeptieren. Die Office-Apps lassen sich weiter öffnen, der neue Updater kann auch später nachinstalliert werden. Über den Mac App Store aktualisierte Apps sind nicht betroffen.",
+          "quelle": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
+          "datum": "2026-12-31"
+        }
+      ],
+      "hinweis": "heise, CHIP, golem im Abendlauf nicht getestet; golem-Artikel robots_disallowed. MacRumors-Startseite verlangte Freigabe, Artikel per Suche. Ersatz: ComputerBase."
+    },
+    "ki": {
+      "titel": "Künstliche Intelligenz",
+      "items": [
+        {
+          "titel": "Musks KI-Firma trainierte Grok heimlich mit Claude",
+          "satz": "Laut New York Times luden Teams über ein Jahr lang Anthropic-Antworten direkt ins Grok-Training hoch.",
+          "text": "SpaceXSI soll Grok-Antworten systematisch mit denen von Anthropic verglichen haben, was Anthropics Nutzungsbedingungen verbieten. Nach einer Sperre wichen Ingenieure angeblich auf private Konten und Drittanbieter aus. Nach Beschwerden beendete SpaceX die betroffenen Projekte; einen offenen Bruch gab es nicht, auch wegen milliardenschwerer Rechenzentrumsverträge.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Opus 5.6: Anthropic speichert Firmendaten 30 Tage",
+          "satz": "Auch Unternehmenskunden mit Zero-Data-Retention-Verträgen sind betroffen, die Consumer-Apps dagegen nicht.",
+          "text": "Anthropic speichert Nutzungsdaten von Claude Opus 5.6 standardmäßig 30 Tage, etwa für API, Claude Code und Cloud-Plattformen. Begründet wird das mit dem Schutz vor gezielten Jailbreaks, Spionage und Erpressung. Die Daten werden laut Anthropic danach gelöscht und nicht fürs Training genutzt; Kunden können auf Opus 5.5 ausweichen.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Microsofts KI-Chef warnt vor Kontrollverlust 2027",
+          "satz": "Mustafa Suleyman erwartet, dass KI-Agenten sich im kommenden Jahr in einem Rechenzentrum festsetzen könnten.",
+          "text": "Suleyman zeigte sich auf X zutiefst erschüttert über die KI-Entwicklung und forderte strengere Regeln. Er warnt vor Schwärmen autonomer Agenten, die Cyberangriffe explosionsartig vermehren könnten. Zugleich rief er die USA zur Zusammenarbeit mit China bei KI-Sicherheit und zu einer koordinierten Verlangsamung auf.",
+          "quelle": "t3n",
+          "url": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276/",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "KI verdoppelt die Zahl neu entdeckter Sicherheitslücken",
+          "satz": "MIT Technology Review sieht darin einen zentralen Trend für die Cybersicherheit im Jahr 2027.",
+          "text": "KI-gestützte Fehlersuche hat die Zahl neu veröffentlichter Schwachstellen von 2025 auf 2026 etwa verdoppelt. Hastige Patches für solche Lücken führten bereits zu Ausfällen. Zudem erleichtert KI das Aufspüren ungeschützter Industrieanlagen, und der Druck wächst, Softwarehersteller für Fehler haftbar zu machen.",
+          "quelle": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "datum": "2026-12-29"
+        }
+      ],
+      "hinweis": "Keine neue Anthropic-Meldung seit 24.12. (anthropic.com verlangte Freigabe, per Suche geprüft). heise im Abendlauf nicht getestet; golem robots_disallowed. Ersatz: The Decoder, t3n, MIT Technology Review."
+    },
+    "suedtirol": {
+      "titel": "Südtirol",
+      "items": [
+        {
+          "titel": "Gesundheitssoftware: Neue Anfrage mit 14 Fragen",
+          "satz": "Team-K-Landtagsabgeordneter Franz Ploner hakt bei Rückkehr zum alten System und bei Zusatzkosten nach.",
+          "text": "Laut der Anfrage wollten die Bezirke Bruneck und Brixen ab 17. Dezember zum alten IKIS-System zurückkehren; Brixen dementiert das. Private Vertragskliniken können rund 80.000 Befunde pro Jahr weiterhin nicht automatisch in die elektronische Gesundheitsakte übertragen. Bereits im Juli hatten 215 Krankenhausärzte einen offenen Brief zu den Softwareproblemen unterzeichnet.",
+          "quelle": "salto.bz",
+          "url": "https://salto.bz/de/article/31122026/software-sanita-la-rivolta-si-allarga",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Battocletti gewinnt Bozner Silvesterlauf zum vierten Mal",
+          "satz": "Sie ist die einzige Frau, die den BOclassic viermal in Folge gewonnen hat.",
+          "text": "Nadia Battocletti siegte beim 52. BOclassic in 15:40 Minuten. Bei den Männern gewann der Äthiopier Keranso Degefa knapp vor dem Italiener Francesco Guerra. Favorit Yeman Crippa stürzte auf dem rutschigen Pflaster und wurde noch Fünfter.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/chronik/battocletti-mit-vierten-sieg-in-folge-beim-bozner-silvesterlauf",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Bozen: Magnetkarte für Müllinseln nur für Anrainer",
+          "satz": "Die Reform ist für Jänner geplant und soll illegale Müllablagerungen in der Altstadt eindämmen.",
+          "text": "Die neue unterirdische Sammelstelle in der Piavestraße kostete fast 200.000 Euro. Künftig sollen nur Bewohner des Viertels die Container per Karte öffnen können. Zusätzlich plant die Stadt zwei weitere Kameras, insgesamt dann 15, um Verstöße zu ahnden.",
+          "quelle": "Alto Adige",
+          "url": "https://www.altoadige.it/cronaca/bolzano/arriva-la-tessera-magnetica-cassonetti-solo-per-i-residenti-nbnyorz5",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Bozen: Frauen spazieren abends für mehr Sicherheit",
+          "satz": "Rund dreißig Menschen trafen sich am Dominikanerplatz zum ersten Abendspaziergang „4 passi dopo cena“.",
+          "text": "Die über soziale Medien verbreitete Idee soll helfen, als unsicher empfundene Straßen nach Einbruch der Dunkelheit zurückzuerobern. Der Dominikanerplatz gilt als Ort von Schlägereien und Drogenhandel. Der nächste Spaziergang startet am 4. Jänner um 20 Uhr am Mazziniplatz Richtung Gries.",
+          "quelle": "Alto Adige",
+          "url": "https://www.altoadige.it/cronaca/bolzano/passeggiata-serale-la-sfida-delle-donne-per-la-sicurezza-wnsisif9",
+          "datum": "2026-12-31"
+        }
+      ],
+      "hinweis": "Rai Südtirol und stol.it im Abendlauf nicht getestet. salto.bz-Startseite verlangte Freigabe, Artikel per Suche. Ersatz: Alto Adige, Südtirol News."
+    },
+    "sport": {
+      "titel": "Sport",
+      "items": [
+        {
+          "titel": "ÖSV-Alpine mit zwölf Podestplätzen ins neue Jahr",
+          "satz": "Hütter und Haaser gewannen je zwei Rennen und führen ihre Disziplinwertungen an.",
+          "text": "In 27 Weltcuprennen holte Österreich zwölf Podestplätze und liegt im Nationencup mit 3.032 Punkten hinter der Schweiz (3.229). ÖSV-Präsidentin Stadlober sieht Handlungsbedarf in der Technik der Frauen. Weiter geht es in Kranjska Gora (Männer, 2./3. Jänner) und Flachau (Frauen, 4./5. Jänner).",
+          "quelle": "ORF Sport",
+          "url": "https://sport.orf.at/stories/3166793",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Tennissaison startet ohne Zverev beim United Cup",
+          "satz": "Deutschland trifft in der Nacht zum Sonntag um 3 Uhr MEZ auf die Schweiz.",
+          "text": "Der United Cup in Perth und Sydney beginnt am Neujahrstag, Deutschland gilt in der Gruppe mit Titelverteidiger Polen als Außenseiter. Im Team stehen unter anderem Tamara Korpatsch, Yannick Hanfmann und Kevin Krawietz. Zverev steigt erst am 4. Januar in Brisbane in die Saison ein.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/tennis/2026/12/tennissaison-startet-mit-united-cup",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "FC Bayern II gibt Heindl nach Ried ab",
+          "satz": "Der 22-jährige Innenverteidiger unterschreibt beim österreichischen Bundesligisten bis 2030.",
+          "text": "Heindl kam im Sommer 2025 aus Kapfenberg und bestritt 42 Spiele für die Bayern-Reserve in der Regionalliga, dabei erzielte er neun Tore. Nachwuchschef Michael Wiesinger nennt ihn einen Führungsspieler, der Wechsel war für ein gutes Angebot vorab vereinbart. In Ried trifft Heindl seinen früheren Teamkollegen Jussef Nasrawe wieder.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/regionalliga-bayern/2026/12/fc-bayern-verkuendet-abgang",
+          "datum": "2026-12-31"
+        }
+      ],
+      "hinweis": "Sport1-Startseite verlangte Freigabe, Artikel per Suche; im 24-Stunden-Fenster nur drei passende Meldungen. Ersatz: ORF Sport; kicker nicht versucht."
+    },
+    "steuern": {
+      "titel": "Steuern",
+      "items": [
+        {
+          "titel": "Legge di bilancio 2027 in der Gazzetta Ufficiale",
+          "satz": "Die Legge 30 dicembre 2026, n. 242, steht im Supplemento ordinario n. 48 zur GU n. 302.",
+          "text": "Für 2027 gelten die IRPEF-Sätze 23 % bis 28.000 €, 33 % bis 55.000 € und 43 % darüber (Art. 1, comma 29). Betroffen sind alle IRPEF-Pflichtigen. Zudem steigt die Umsatzgrenze für den regime forfettario auf 100.000 €.",
+          "quelle": "Gazzetta Ufficiale",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Liti pendenti: Sanatoria gilt auch für cartelle",
+          "satz": "Erfasst sind Streitigkeiten mit Agenzia delle Entrate und Dogane, auch atti di recupero für Steuergutschriften.",
+          "text": "Die definizione agevolata der Legge di bilancio 2027 gilt für Rechtsmittel, die bis 1.1.2027 zugestellt wurden, auch gegen cartelle aus liquidazione oder controllo formale. Ab 1.000 € ist Ratenzahlung möglich, IVA-Streitigkeiten sind ausgeschlossen. Laut Gesetzestext ist bis 16.09.2027 zu zahlen.",
+          "quelle": "ItaliaOggi",
+          "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/manovra-sanatoria-liti-pendenti-a-360-gradi-compresi-i-ricorsi-contro-le-cartelle-ev4maawe",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "IVA im E-Commerce: neue OSS-Regeln ab 2027",
+          "satz": "Das D.Lgs. 227/2026 setzt den ersten ViDA-Schritt der Richtlinie (EU) 2025/516 um.",
+          "text": "Für die 10.000-€-Schwelle zählen nur noch Lieferungen, die aus dem Sitzstaat des Verkäufers versandt werden. Wer dem OSS beitritt, optiert für die Besteuerung im Bestimmungsland und kann die Schwelle nicht mehr nutzen. Betroffen sind Online-Händler, Plattformen und Freiberufler mit Privatkunden im EU-Ausland, für Umsätze ab 1.1.2027.",
+          "quelle": "FiscoeTasse",
+          "url": "https://www.fiscoetasse.com/approfondimenti/17584-iva-e-commerce-2027-dal-1-gennaio-cambiano-le-regole-oss-e-la-soglia-di-10000-euro.html",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "Correttivo zu den Testi unici der Steuerreform",
+          "satz": "Das D.Lgs. 28 dicembre 2026, n. 243, wurde am 30.12. in der Gazzetta Ufficiale veröffentlicht.",
+          "text": "Das Dekret bringt Koordinierungs- und Korrekturbestimmungen (correttivi) zur delega fiscale. Geändert werden unter anderem die Testi unici zu Sanktionen, Steuerjustiz, versamenti e riscossione, IVA, Einkommensteuern sowie adempimenti e accertamento. Ein Datum für das Inkrafttreten nennt der frei lesbare Teil nicht.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Articolo.aspx?ID=1139049",
+          "datum": "2026-12-31"
+        }
+      ],
+      "hinweis": "Agenzia delle Entrate, FiscoOggi und MEF verlangten Freigabe bzw. brachen ab; Il Sole gesperrt (nicht getestet), IPSOA nur mit Login. Ersatz: ItaliaOggi, FiscoeTasse, Eutekne; amtlich: Gazzetta Ufficiale."
+    }
   }
- ],
- "wiki": {
-  "titel": "Panamakanal",
-  "zusammenfassung": "Der rund 82 Kilometer lange Kanal wurde am 15. August 1914 eröffnet. Am 31. Dezember 1999 übergaben ihn die USA an Panama; seit 2016 ermöglichen neue Schleusen die Durchfahrt größerer Neopanamax-Schiffe.",
-  "url": "https://de.wikipedia.org/wiki/Panamakanal",
-  "datum": "2026-12-31"
- },
- "bild": {
-  "kurz": "Schneeflocke",
-  "titel": "Schneeflocke unter dem Mikroskop",
-  "beschreibung": "Commons-Bild des Tages: eine einzelne Schneeflocke, aufgenommen mit Mikroskop und Focus-Stacking.",
-  "kategorie": "Natur",
-  "bild_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/1280px-Snowflake_%28lumehelves%29.jpg",
-  "bild_seite": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
-  "fotograf": "Janek Lass",
-  "lizenz": "CC BY 4.0",
-  "datum": "2026-12-31"
- },
- "bau": {
-  "name": "Flatiron Building",
-  "kurz": "Flatiron Building",
-  "ort": "New York City, USA",
-  "architekt": "Daniel Hudson Burnham",
-  "jahr": "1902",
-  "stil": "Stahlskelett-Hochhaus mit Terrakotta",
-  "beschreibung": "Das keilförmige, 93,6 Meter hohe Hochhaus zwischen Fifth Avenue und Broadway ist an seiner Spitze nur rund zwei Meter breit.",
-  "url": "https://de.wikipedia.org/wiki/Flatiron_Building",
-  "bild_url": "https://commons.wikimedia.org/w/thumb.php?f=Flatiron_building_by_day_september_20004.jpg&w=500",
-  "bild_seite": "https://commons.wikimedia.org/wiki/File:Flatiron_building_by_day_september_20004.jpg",
-  "fotograf": "Olahus (Commons-Hochlader)",
-  "lizenz": "CC BY-SA 3.0",
-  "datum": "2026-12-31"
- },
- "themen": {
-  "politik": {
-   "titel": "Internationale Politik",
-   "items": [
-    {
-     "titel": "Trump: Putin vuole porre fine alla guerra",
-     "satz": "Dopo una telefonata con Putin, Trump conferma uno scambio di prigionieri in Bielorussia prima di Capodanno.",
-     "text": "Donald Trump ha scritto su Truth Social di aver parlato con Vladimir Putin e di avere la netta sensazione che voglia la pace. Anche i leader europei, secondo Trump, vogliono la fine della guerra. Il presidente Usa ha confermato uno scambio di prigionieri tra Mosca e Kiev in Bielorussia, da completare prima del nuovo anno.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/trump-spoke-about-putin-i-have-a-feeling-he-would-like-to-bring-the-war-in-ukraine-to-an-end-AJMnCr0C",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Hormuz, petroliere colpite da mine",
-     "satz": "Teheran segnala navi sequestrate e una petroliera in fiamme; Trump valuta di riprendere la guerra.",
-     "text": "Secondo i Pasdaran tre petroliere hanno urtato mine vicino allo Stretto di Hormuz, una è in fiamme. Le guardie di frontiera iraniane hanno sequestrato due navi straniere con carburante di contrabbando nel Golfo di Oman. Un funzionario Usa riferisce che Trump valuta seriamente di riprendere la guerra contro l'Iran, ma non ha ancora deciso.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-29-december-iran-three-oil-tankers-strike-mines-in-the-strait-of-hormuz-AJ6qOczC",
-     "datum": "2026-12-29"
-    },
-    {
-     "titel": "Cuba, Trump: colloqui con L'Avana procedono bene",
-     "satz": "Rubio sente i cubani ogni giorno, ma Washington si riserva tutte le opzioni; L'Avana nega trattative.",
-     "text": "Dopo l'attacco statunitense contro Cuba, Trump afferma che il segretario di Stato Rubio parla con i cubani ogni giorno e quasi ogni ora. Rubio assicura che gli Usa non cercano controllo né dominio, ma tutte le opzioni restano aperte. L'Avana nega che siano in corso negoziati, mentre Papa Leone XIV chiede dialogo.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Netanjahu räumt Amtssitz vorerst nicht",
-     "satz": "Der scheidende Premier will bleiben, bis Sicherheitsarbeiten an seinem Privathaus abgeschlossen sind.",
-     "text": "Laut i24 News und Haaretz will Benjamin Netanjahu die vorübergehende Staatsresidenz noch nicht für seinen Nachfolger Gadi Eisenkot freigeben. Er verweist auf Renovierungs- und Sicherheitsarbeiten an seinem Privathaus in Jerusalem. Vereinbart war der Auszug bis 10. Jänner, ein neuer Termin ist nicht bekannt.",
-     "quelle": "ORF",
-     "url": "https://orf.at/stories/3452359",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) sowie alle Rubrikseiten verlangten Freigabe (unbeantwortet); Il-Sole-Artikel (englische Ausgabe) per Suche gefunden. Ersatz: ORF."
-  },
-  "wirtschaft": {
-   "titel": "Wirtschaft",
-   "items": [
-    {
-     "titel": "Fed-Protokoll: weitere Zinserhöhungen wahrscheinlich",
-     "satz": "Fast alle Notenbanker halten weitere Anhebungen für angemessen und sehen hohe, steigende Inflationsrisiken.",
-     "text": "Das Protokoll der Fed-Sitzung vom 8. und 9. Dezember zeigt: Alle Mitglieder unterstützten die Zinserhöhung im Dezember. Fast alle halten im Basisszenario weitere Anhebungen für wahrscheinlich angemessen und sehen die Inflationsrisiken als hoch und nach oben gerichtet. Die Fed hatte trotz Drucks von Donald Trump einstimmig erhöht.",
-     "quelle": "ANSA",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_dd53c397-52f6-4ba3-a064-e57a7b5591c2.html",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Manovra 2027 approvata, ora è legge",
-     "satz": "Il Senato ha dato il via libera definitivo senza modifiche, con 107 sì e 60 no.",
-     "text": "La legge di bilancio 2027 vale circa 27 miliardi di euro, più dei 23,5 previsti nel documento inviato a Bruxelles. Il deficit 2027 resta al 3,4 per cento, al 2,8 senza le spese per energia e difesa. Tra le misure c'è una sperimentazione della pensione a 64 anni, con domande entro aprile 2027.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/budget-bill-given-final-approval-by-the-senate-and-becomes-law-AJtkHnzC",
-     "datum": "2026-12-29"
-    },
-    {
-     "titel": "Kering, de Meo si scusa per le frasi",
-     "satz": "Il ceo ammette commenti inappropriati su clienti e team, pronunciati in una riunione Gucci a Firenze.",
-     "text": "In un post su LinkedIn Luca de Meo si è scusato per le frasi su clienti e collaboratori emerse da una riunione interna con dipendenti Gucci a Firenze del 4 dicembre. Il manager riconosce di essersi spinto troppo oltre. Promette di migliorare prodotti ed esperienza dei clienti, la cui fedeltà è stata data troppo spesso per scontata.",
-     "quelle": "Il Sole 24 Ore",
-     "url": "https://en.ilsole24ore.com/art/kering-case-ceo-de-meos-comments-about-customers-and-the-team-were-inappropriate-i-apologise-for-this-AJvrnr0C",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Dax beendet Börsenjahr 2026 im Plus",
-     "satz": "Der Leitindex schloss bei 26.585 Punkten und gewann im Jahresverlauf mehr als acht Prozent.",
-     "text": "Am letzten Handelstag legte der Dax um 0,3 Prozent auf 26.585 Punkte zu, der achte Gewinntag in Folge. Seit dem Vorjahresschluss bei 24.490 Punkten steht ein Plus von mehr als acht Prozent, die Weihnachtsrally brachte rund sieben Prozent. Das Handelsvolumen lag zuletzt bei nur etwa der Hälfte des Jahresschnitts.",
-     "quelle": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-beendet-boersenjahr-2026-im-plus-achter-gewinntag-in-folge/100281042.html",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) und Rubrikseiten verlangten Freigabe; Il Sole (englische Ausgabe) per Suche. Manovra-Artikel vom 29.12., aktualisiert 30.12. Ersatz: ANSA, Handelsblatt."
-  },
-  "wissenschaft": {
-   "titel": "Wissenschaft",
-   "items": [
-    {
-     "titel": "Tropische Hochwolken steigen mit der Erwärmung",
-     "satz": "Pro Grad Erwärmung liegt der Wolkenschwerpunkt im Mittel 187 Meter höher, zeigen Radardaten.",
-     "text": "Ein Team um Mark Richardson (JPL/Caltech) wertete CloudSat-Daten von 2006 bis 2019 aus und korrigierte die nachlassende Radar-Empfindlichkeit. Ohne El-Niño-Einfluss stiegen die Wolken um rund 46 Meter pro Jahrzehnt. Weil sie dabei weniger Wärme ins All abstrahlen, könnte das die Erderwärmung verstärken.",
-     "quelle": "scinexx",
-     "url": "https://www.scinexx.de/news/geowissen/hohe-wolken-ueber-den-tropen-steigen-mit-der-erderwaermung-auf/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Ameisen leisten Verwundeten Erste Hilfe",
-     "satz": "Wanderameisen reinigen die Wunden verletzter Artgenossinnen und erhöhen so deutlich deren Überlebenschancen.",
-     "text": "Würzburger Biologen um Erik Frank untersuchten die Wanderameise Eciton burchellii; im Schnitt trugen elf Prozent der Tiere Kampfverletzungen. Verletzte krümmen sich und legen die Fühler an, worauf Artgenossinnen die Wunden minutenlang säubern. Ohne dieses Verhalten wüchse die Kolonie laut Modell um 32 Prozent weniger.",
-     "quelle": "science.ORF.at",
-     "url": "https://science.orf.at/stories/3238848/",
-     "datum": "2026-12-29"
-    },
-    {
-     "titel": "132 Jahre alter Beton heilt Risse selbst",
-     "satz": "Kalkkristalle verengten feine Risse in alten Betonproben binnen 28 Tagen um bis zu 94 Prozent.",
-     "text": "Forscher der Université libre de Bruxelles testeten Bohrkerne aus dem Justizpalast von Verviers. In Wasser gelagert, wurden künstliche Risse um vier bis 94 Prozent schmaler, der Wasserdurchfluss sank um bis zu 75 Prozent. Ursache sind Kalkkristalle aus gelöstem Calcium und Kohlendioxid; das Verhalten unter Verkehrslast ist offen.",
-     "quelle": "scinexx",
-     "url": "https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Wildtierkameras zeigen Europas Artenvielfalt",
-     "satz": "Das Projekt Snapshot Europe sammelte rund 100.000 Beobachtungen an über 1.000 Orten in Europa.",
-     "text": "Das Max-Planck-Institut für Verhaltensbiologie und das Netzwerk Euromammals veröffentlichten die Kameradaten der Jahre 2021 und 2022 aus mehr als 20 Ländern. Fotografiert wurden 63 Säugetier- und 78 Vogelarten, am häufigsten Rothirsch und Reh. KI sortiert die Bilder vor, Forschende prüfen jede Zuordnung.",
-     "quelle": "science.ORF.at",
-     "url": "https://science.orf.at/stories/3238715/",
-     "datum": "2026-12-29"
-    }
-   ],
-   "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel): Test nicht möglich, Freigabe verlangt. Startseiten der Ersatzquellen ebenfalls; Artikel per Suche aus scinexx und science.ORF.at."
-  },
-  "technik": {
-   "titel": "Technik",
-   "items": [
-    {
-     "titel": "Datenleck beim Basecamp-Hersteller 37signals",
-     "satz": "Über einen versehentlich veröffentlichten Schlüssel griff jemand auf Daten von rund 76.000 Konten zu.",
-     "text": "37signals bestätigte den Zugriff auf Kontodaten von Basecamp, HEY, Fizzy und älteren Diensten. Betroffen sind Namen, E-Mail-Adressen und Kontodetails, teils auch Rechnungsadressen und die letzten vier Kartenziffern. Passwörter und vollständige Kartennummern sollen sicher sein; der Schlüssel war über ein Jahr öffentlich.",
-     "quelle": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "MacBook Pro hält unter Linux doppelt so lange",
-     "satz": "Das Projekt Aurora Silicon senkt den Leerlaufverbrauch eines M4-Max-MacBook auf 2,38 Watt.",
-     "text": "Ein Entwickler von Aurora Silicon reduzierte mit 18 Änderungen den Verbrauch eines 16-Zoll-MacBook-Pro unter Linux um 32 bis 64 Prozent. Im Leerlauf mit Display waren es 2,38 Watt statt 4,78 Watt unter macOS. Die errechnete Laufzeit von 41,9 Stunden ist theoretisch; die Beta unterstützt M1 bis M6.",
-     "quelle": "ComputerBase",
-     "url": "https://www.computerbase.de/news/betriebssysteme/linux-kann-es-besser-macbook-pro-haelt-ohne-macos-im-leerlauf-doppelt-so-lange-durch.101028/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Moore Threads zeigt Grafikkarte mit 96 GB",
-     "satz": "Die chinesische MTT-S180 zielt vor allem auf lokale KI und erreicht etwa RTX-5060-Niveau.",
-     "text": "Moore Threads nennt die MTT-S180 eine Allzweck-Grafikkarte mit 96 GB Speicher und 57,6 TFLOPS FP32-Leistung. Im 3DMark Speed Way erreicht sie 3.461 Punkte, ähnlich wie RTX 5060 oder RX 6800 XT. Preis und Marktstart fehlen noch; eine MTT-X500 mit 192 GB ist angekündigt.",
-     "quelle": "ComputerBase",
-     "url": "https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Moft-Hülle jetzt für das neue iPad mini",
-     "satz": "Die magnetische Dynamic Folio kostet 39 Dollar und bietet über 20 Aufstellpositionen.",
-     "text": "Moft bringt seine Dynamic Folio für das iPad mini der 8. Generation. Im Querformat dient sie zusätzlich als Ablage für ein iPhone über dem Display, Neigungen von 30 und 60 Grad sind möglich. Sie ist 40 Dollar günstiger als Apples Smart Folio; derzeit ist nur eine Farbe lieferbar.",
-     "quelle": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "heise, CHIP, golem: Test nicht möglich (Freigabe verlangt). Startseiten ohne Freigabe; Artikel per Suche. MacRumors im Zeitfenster nur mit Zubehör-Meldung; Ersatz: 9to5Mac, ComputerBase."
-  },
-  "ki": {
-   "titel": "Künstliche Intelligenz",
-   "items": [
-    {
-     "titel": "Angreifer stehlen Code von Googles Gemini 4",
-     "satz": "Über Zugangsdaten eines Mitarbeiters drangen sie an Weihnachten in eine Testumgebung ein.",
-     "text": "Am 24. und 25. Dezember kopierten Angreifer Code der Modelle Gemini 4 Carbon und Gemini 4 Hydrogen. Google sperrte den Zugang und sieht bisher keine Hinweise auf manipulierte Modelle oder Zugriff auf Nutzerdaten. Offen ist, ob auch Modellgewichte betroffen sind; Alphabet meldete den Vorfall der SEC.",
-     "quelle": "t3n",
-     "url": "https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Metas KI-Chef entschuldigt sich für Äußerungen",
-     "satz": "Alexandr Wang hatte Menschen in einer Aufnahme als dumm bezeichnet und eine Beleidigung verwendet.",
-     "text": "Die New York Times veröffentlichte Auszüge einer 45-minütigen Diskussion Wangs mit Startup-Gründern aus dem Sommer. Wang entschuldigte sich auf X und erklärte, er habe provokante Szenarien durchspielen sollen. Gastgeber Greenoaks bestätigte das; Mark Zuckerberg äußerte sich zunächst nicht.",
-     "quelle": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "Keine neue Anthropic-Meldung seit 21.12. (anthropic.com/news). heise-Test nicht möglich; Startseiten verlangten Freigabe, Decoder-Artikel hinter Bezahlschranke oder älter als 72 Stunden. Ersatz: t3n, MacRumors."
-  },
-  "suedtirol": {
-   "titel": "Südtirol",
-   "items": [
-    {
-     "titel": "Landeskindergeld steigt ab Jänner um fünf Prozent",
-     "satz": "Je nach ISEE gibt es künftig 63 bis 79,80 Euro pro Kind, bezahlt bis zum 21. Geburtstag.",
-     "text": "Die Landesregierung hat die Erhöhung im November beschlossen, der Landtag im Dezember gebilligt. Für Kinder mit Behinderung bis 21 Jahre gibt es 194,25 bis 342,30 Euro im Monat. Wer bis Ende Februar 2027 über myCivis oder ein Patronat mit aktueller ISEE-Erklärung beantragt, erhält die Leistung ohne Unterbrechung.",
-     "quelle": "UnserTirol24",
-     "url": "https://www.unsertirol24.com/2026/12/30/suedtirol-landeskindergeld-wird-ab-jaenner-erhoeht/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Uni Bozen: Abkommen mit Verteidigungsministerium offen",
-     "satz": "Landesrat Achammer bestätigt, dass noch kein Rahmenabkommen für mögliche Dual-Use-Forschung unterzeichnet ist.",
-     "text": "Auf Anfrage der Grünen erklärte Philipp Achammer, die Unterzeichnung mit der Direzione Nazionale degli Armamenti stehe noch aus. Das Ministerium strebt solche Abkommen mit allen italienischen Universitäten an, als Grundlage für EU-Dual-Use-Projekte. Der Ethikbeirat der Universität würde entsprechende Forschungsprojekte prüfen.",
-     "quelle": "salto.bz",
-     "url": "https://salto.bz/de/article/30122026/abkommen-fur-verteidigung-steht-noch-aus",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Gewerkschaft: 40.000 Rentner von Kürzung betroffen",
-     "satz": "Laut AGB/CGIL wird die Inflationsanpassung für Renten über rund 2.450 Euro brutto 2027 erneut gekürzt.",
-     "text": "Die gekürzte Anpassung gilt laut Gewerkschaft für die gesamte Rente, nicht nur für den Teil über dem Vierfachen der Mindestrente. Ein Rentner mit 3.100 Euro brutto verliere so über sein Leben mehr als 40.000 Euro brutto. Rentnergewerkschafter Alfred Ebner spricht vom dritten Kaufkraftverlust nach 2023 und 2024.",
-     "quelle": "UnserTirol24",
-     "url": "https://www.unsertirol24.com/2026/12/30/40-000-suedtiroler-rentner-von-gekuerzter-anpassung-betroffen/",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Private App timiq für Südtirols Fahrpläne",
-     "satz": "Die kostenlose App für Bus, Bahn und Seilbahn funktioniert offline und warnt bei knappen Anschlüssen.",
-     "text": "Entwickelt haben timiq Jasir Hadzisin und Moritz Holzinger; sie nutzt Daten der STA und des Open Data Hub Südtirol. Die App ist werbe- und trackingfrei, gehört aber weder zur STA noch zum Land; Kooperationsgespräche scheiterten. Seit 24. Dezember gibt es sie für iOS, Android läuft als Beta.",
-     "quelle": "Südtirol News",
-     "url": "https://www.suedtirolnews.it/wirtschaft/neue-fahrplan-app-fuer-suedtirol",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "Rai Südtirol und stol.it nicht lesbar (Freigabe verlangt); Startseiten ohne Freigabe, Artikel per Suche. Ersatz: UnserTirol24, Südtirol News."
-  },
-  "sport": {
-   "titel": "Sport",
-   "items": [
-    {
-     "titel": "Musetti schlägt Djokovic im Six-Kings-Finale",
-     "satz": "Der Italiener gewann das Showturnier in Riad nach fast drei Stunden mit 6:2, 5:7, 7:6.",
-     "text": "Lorenzo Musetti setzte sich im Finale des Einladungsturniers gegen Novak Djokovic durch, im Halbfinale hatte er Carlos Alcaraz geschlagen. Laut Bericht erhält er samt Antrittsgage sechs Millionen US-Dollar. Das Turnier war aus Sicherheitsgründen von Oktober verschoben worden und bringt keine ATP-Punkte.",
-     "quelle": "tennisnet",
-     "url": "https://www.tennisnet.com/news/six-kings-slam-lorenzo-musetti-gewinnt-finale-gegen-djokovic",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Haaser nach Bormio-Sieg im Super-G vorne",
-     "satz": "Der Österreicher holte seinen zweiten Weltcupsieg und führt nun mit 200 Punkten vor Odermatt.",
-     "text": "Raphael Haaser gewann den Super-G in Bormio drei Wochen nach seinem Erfolg in Beaver Creek. Zweiter wurde Stefan Rogentin, Platz drei teilten sich Marco Odermatt und Lenz Hächler. Weiter geht es am 2. Jänner mit dem Riesentorlauf in Kranjska Gora.",
-     "quelle": "ORF Sport",
-     "url": "https://sport.orf.at/stories/3166790",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "Startseiten von Sport1, Sportschau, ORF Sport, tennisnet und kicker verlangten Freigabe; Artikel per Suche. Keine neue FC-Bayern-Meldung im 24-Stunden-Fenster lesbar."
-  },
-  "steuern": {
-   "titel": "Steuern",
-   "items": [
-    {
-     "titel": "Ab 2027 bis zu 96 Raten ohne Nachweis",
-     "satz": "Für neue Ratenanträge bis 120.000 Euro steigt die Zahl der Raten ohne Belege von 84 auf 96.",
-     "text": "Grundlage ist das D.Lgs. 110/2024 zur Neuordnung der riscossione; die Regel gilt für Anträge 2027 und 2028. Für 97 bis 120 Raten muss die Zahlungsschwierigkeit weiter dokumentiert werden, über 120.000 Euro immer. Anträge laufen online über „Rateizza adesso“ mit Spid, Cie oder Cns oder per PEC.",
-     "quelle": "ItaliaOggi",
-     "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/fisco-piu-tempo-per-pagare-nel-2027-le-dilazioni-potranno-arrivare-fino-a-96-rate-i4wl3ghi",
-     "datum": "2026-12-30"
-    },
-    {
-     "titel": "Fiskus erhält Liste der Krypto-Anbieter (DAC8)",
-     "satz": "Banca d'Italia und Consob müssen bis 31. Dezember die nach MiCA registrierten Anbieter melden.",
-     "text": "Das regelt der Provvedimento der Agenzia delle Entrate Nr. 447623 vom 24. Dezember 2026 zu Art. 16 D.Lgs. 194/2025 (Umsetzung DAC8). Die Anbieter selbst melden bis 30. Juni 2027 an die Entrate. Der erste automatische Datenaustausch in der EU ist bis 30. September 2027 vorgesehen.",
-     "quelle": "ItaliaOggi",
-     "url": "https://www.italiaoggi.it/diritto-e-fisco/cripto-su-piattaforme-estere-il-fisco-avra-lelenco-degli-operatori-uo5gi72a",
-     "datum": "2026-12-29"
-    },
-    {
-     "titel": "Rekord: 27 Milliarden Euro Steuererstattungen 2026",
-     "satz": "Davon entfallen 21,6 Milliarden auf Mehrwertsteuer-Erstattungen (rimborsi Iva), bei über 4,3 Millionen Zahlungen.",
-     "text": "2026 wurden laut Bericht rund 26.955,5 Millionen Euro erstattet, etwa 700 Millionen mehr als 2025. Auf direkte Steuern entfielen über 5,1 Milliarden, davon rund 4 Milliarden Irpef und 1,1 Milliarden Ires. 2,4 Milliarden gingen an über 2,8 Millionen Bürger mit Modell 730 ohne Arbeitgeber als Erstattungsstelle.",
-     "quelle": "ItaliaOggi",
-     "url": "https://www.italiaoggi.it/diritto-e-fisco/fisco/dal-fisco-record-di-rimborsi-restituiti-a-famiglie-e-imprese-27-miliardi-nel-2026-m743476f",
-     "datum": "2026-12-30"
-    }
-   ],
-   "hinweis": "Agenzia delle Entrate und FiscoOggi nicht abrufbar (Serverfehler), Il Sole gesperrt, IPSOA nur mit Login; daher drei Meldungen aus ItaliaOggi. Legge di bilancio 2027 laut FiscoeTasse (29.12.) noch nicht in der Gazzetta Ufficiale."
-  }
- }
 }
