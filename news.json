@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:06:27+01:00",
+  "updated": "2027-01-01T18:49:51+01:00",
   "zitat": {
     "text": "Das Wichtigste im Leben ist nicht der Triumph, sondern der Kampf.",
     "original": "The important thing in life is not the triumph, but the fight.",
@@ -93,72 +93,88 @@
       "titel": "Internationale Politik",
       "items": [
         {
-          "titel": "Iran, Trump valuta nuovi raid aerei",
-          "satz": "Secondo il New York Times la decisione non è presa; Teheran segnala 13 navi colpite da mine.",
-          "text": "Secondo il New York Times, Donald Trump valuta la ripresa di attacchi aerei su larga scala contro l'Iran dopo gli attacchi iraniani nello Stretto di Hormuz. La decisione non è ancora presa e i consiglieri sono divisi, anche per i timori sui prezzi dell'energia. Teheran riferisce che 13 navi hanno urtato mine a est dello Stretto.",
+          "titel": "Cuba, Trump non esclude l'invio di truppe",
+          "satz": "Raúl Castro, 95 anni, assicura che l'isola supererà ogni ostacolo nell'anniversario della rivoluzione.",
+          "text": "Nel 68° anniversario della rivoluzione Raúl Castro ha detto che Cuba supererà ogni ostacolo, senza citare l'operazione militare americana. Intervistato dalla CNN, Trump ha dichiarato che tutte le opzioni restano sul tavolo, anche l'invio di truppe. Secondo lui i membri della famiglia Castro lasceranno l'isola.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/middle-east-war-latest-news-trump-is-considering-a-new-wave-of-attacks-against-iran-AJzCdX1C",
-          "datum": "2026-12-31"
+          "url": "https://en.ilsole24ore.com/art/ral-castro-cuba-has-overcome-every-obstacle-trump-does-not-rule-out-sending-troops-to-the-island-AJqsF91C",
+          "datum": "2027-01-01"
         },
         {
-          "titel": "Valanga in Kashmir, si temono 60 morti",
-          "satz": "Confermati finora 28 morti e 63 dispersi; l'aeronautica indiana evacua la zona e porta viveri.",
-          "text": "Una valanga ha travolto un villaggio nell'area di Gurez, nel distretto di Bandipora, nel Kashmir indiano. Il capo del governo regionale Omar Abdullah parla di circa 60 morti; finora ne sono confermati 28, con 63 dispersi. L'aeronautica evacua la zona e porta viveri, mentre il freddo intenso dovrebbe durare ancora alcuni giorni.",
+          "titel": "Hormuz, due petroliere in fiamme dopo le mine",
+          "satz": "Intanto a Gaza i raid israeliani di Capodanno hanno causato almeno 14 morti.",
+          "text": "Secondo la marina iraniana due petroliere hanno urtato delle mine a est dello Stretto di Hormuz e sono in fiamme. Le navi avrebbero spento i transponder ed entrato in una zona vietata. A Gaza i raid israeliani hanno ucciso almeno 14 persone, tra cui sette membri di una famiglia.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/india-avalanche-in-a-village-in-kashmir-60-feared-dead-AJ0CRc1C",
-          "datum": "2026-12-31"
+          "url": "https://en.ilsole24ore.com/art/iran-war-latest-news-two-oil-tankers-ablaze-after-striking-mines-in-the-strait-of-hormuz-AJKSZ91C",
+          "datum": "2027-01-01"
         },
         {
-          "titel": "Cuba, la Cina chiede lo stop agli USA",
-          "satz": "Pechino vuole la fine immediata delle azioni militari; Lula definisce una menzogna la minaccia cubana.",
-          "text": "Il ministero della Difesa cinese chiede agli Stati Uniti di fermare subito le azioni militari contro Cuba, dopo gli attacchi del 28 dicembre. Il presidente brasiliano Lula definisce una menzogna la presunta minaccia militare dell'isola. L'Avana esclude negoziati in corso e parla soltanto di contatti con Washington.",
+          "titel": "Mattarella: no alla diplomazia delle cannoniere",
+          "satz": "Nel dodicesimo messaggio di fine anno il Presidente denuncia il moltiplicarsi delle guerre e un nuovo colonialismo.",
+          "text": "Nel suo dodicesimo discorso di fine anno Sergio Mattarella ha parlato per la prima volta di un moltiplicarsi delle guerre. Ha respinto la diplomazia delle cannoniere e nuove forme di colonialismo, senza nominare singoli conflitti. Ha ricordato anche la tragedia di Crans-Montana.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/cuba-attack-latest-news-trumps-claim-denied-cia-says-drones-in-havana-do-not-pose-a-threat-to-the-us-AJEjUc1C",
+          "url": "https://en.ilsole24ore.com/art/mattarella-no-to-politics-gunships-and-a-new-form-of-colonialism-AJ5Kys1C",
           "datum": "2026-12-31"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (Spiegel, NZZ, SZ, Economist, Il Sole IT) im Morgen-Test nicht lesbar (Freigabe verlangt). Il-Sole-Rubrikseiten verlangten Freigabe, Artikel (englische Ausgabe) per Suche. Ersatzquellen tagesschau, DLF, ORF, Handelsblatt, Reuters, ANSA nicht erreichbar bzw. ohne frei lesbare Politikmeldung; daher nur 3 Meldungen."
+      "hinweis": "Spiegel, NZZ, SZ, Economist, Il Sole (IT) im Abendlauf nicht getestet. Il-Sole-Rubrikseiten und Ersatzquellen (tagesschau, ORF, Handelsblatt) verlangten Freigabe; Il-Sole-Artikel (englische Ausgabe) per Suche. Nur 3 Meldungen, weitere Iran-/Kuba-Meldungen wären Wiederholungen."
     },
     "wirtschaft": {
       "titel": "Wirtschaft",
       "items": [
         {
-          "titel": "Petrolio in forte rialzo nell'ultima seduta",
-          "satz": "Il Brent sale del 4,3% a 87,91 dollari; nel 2026 il FTSE MIB ha guadagnato quasi il 15%.",
-          "text": "Nell'ultima seduta del 2026 le Borse europee sono deboli, mentre Milano e Francoforte restano chiuse. Il Brent sale del 4,31% a 87,91 dollari e il WTI del 4,47% a 79,87 dollari; l'euro scende sotto 1,06 dollari. Nel 2026 il FTSE MIB ha guadagnato quasi il 15%, mentre Shanghai e Hong Kong chiudono l'anno in calo.",
+          "titel": "Svizzera, disoccupazione record tra i bancari",
+          "satz": "A novembre il tasso nel settore finanziario è salito al 3,8%, il livello più alto dal 1993.",
+          "text": "In Svizzera i disoccupati registrati nei servizi finanziari sono 4.762, con un tasso del 3,8% contro una media nazionale del 3,1%. È il dato più alto dall'inizio delle rilevazioni nel 1993, quasi il doppio rispetto a prima del salvataggio di Credit Suisse da parte di UBS. Il settore bancario vale circa il 5% del Pil.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/tokyo-stock-market-closed-for-new-years-day-hong-kong-and-shanghai-markets-up-AJsVHY1C",
+          "url": "https://en.ilsole24ore.com/art/switzerland-record-unemployment-bankers-and-the-credit-suisse-crisis-AJ8Ew91C",
+          "datum": "2027-01-01"
+        },
+        {
+          "titel": "Il Giappone cerca tecnologie made in Italy",
+          "satz": "Tokyo punta su 17 settori strategici, con investimenti stimati oltre 2.100 miliardi di euro entro il 2040.",
+          "text": "Nel 2025 l'export italiano verso il Giappone è stato di circa 8,4 miliardi di euro, ma nel primo semestre 2026 è calato del 2%. La strategia di crescita giapponese individua 17 settori strategici, dall'aerospazio al biomedicale. Oltre il 66% dell'export italiano riguarda però beni di consumo.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/japans-biomedical-aerospace-sector-is-seeking-italian-made-technologies-AJAVdOQC",
+          "datum": "2027-01-01"
+        },
+        {
+          "titel": "Cina, Xi stima una crescita del 4,6%",
+          "satz": "Il dato per il 2026 rientra nell'obiettivo di Pechino tra il 4,5 e il 5%.",
+          "text": "Il presidente Xi Jinping prevede per il 2026 una crescita dell'economia cinese intorno al 4,6%. Pechino aveva fissato un obiettivo tra il 4,5 e il 5%, il più basso da decenni. La stima rientra quindi nella forchetta ufficiale.",
+          "quelle": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/china-xi-forecasts-46-per-cent-growth-by-2026-AJgtGh1C",
           "datum": "2026-12-31"
         },
         {
-          "titel": "Porto di Taranto, a rischio 140 posti",
-          "satz": "L'Autorità portuale avvia la revoca della concessione a Yilport per traffici sotto il minimo previsto.",
-          "text": "L'Autorità portuale di Taranto ha avviato la revoca della concessione del terminal container a Yilport. Il gruppo turco ha movimentato circa 15.900 TEU in un anno contro un minimo di 245.000 e chiede 73 milioni di danni, accusando la mancata escavazione dei fondali. In caso di chiusura sono a rischio 140 posti di lavoro.",
+          "titel": "Fitch declassa Banca Ifis a BB",
+          "satz": "Anche il viability rating scende a bb, entrambi sotto osservazione con prospettive negative.",
+          "text": "L'agenzia Fitch ha abbassato il rating di Banca Ifis da BB+ a BB. Anche il viability rating passa da bb+ a bb. Entrambi i giudizi restano sotto osservazione con implicazioni negative.",
           "quelle": "Il Sole 24 Ore",
-          "url": "https://en.ilsole24ore.com/art/taranto-port-clash-between-yilport-and-the-port-authority-the-naufraga-terminal-and-140-jobs-are-at-risk-AJSAEi1C",
-          "datum": "2026-12-31"
-        },
-        {
-          "titel": "Trump verhängt Zölle auf Kupfer",
-          "satz": "Seit 1. Januar 2027 gelten 15 Prozent auf raffiniertes Kupfer, ab 2028 sollen es 30 Prozent sein.",
-          "text": "US-Präsident Donald Trump hat einen Zoll von 15 Prozent auf Importe von raffiniertem Kupfer verhängt, der ab 1. Januar 2027 gilt; ab 2028 sind 30 Prozent geplant. Der Kupferpreis in London stieg daraufhin um bis zu neun Prozent. Grundlage ist eine Untersuchung zur nationalen Sicherheit, die im Februar 2025 begann.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
+          "url": "https://en.ilsole24ore.com/art/ifis-bank-fitch-cuts-rating-to-bb-outlook-negative-AJfyRk1C",
           "datum": "2026-12-31"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, SZ, Economist, WSJ, Il Sole IT) im Morgen-Test nicht lesbar (Freigabe verlangt). Il Sole englische Ausgabe per Suche; vom 31.12. nur zwei passende Wirtschaftsmeldungen. Ersatz: Handelsblatt; tagesschau, DLF, ORF, Reuters, ANSA nicht erreichbar."
+      "hinweis": "NZZ, SZ, Economist, WSJ, Il Sole (IT) im Abendlauf nicht getestet. Il-Sole-Rubrikseiten und Ersatzquellen (tagesschau, Handelsblatt, ORF) verlangten Freigabe; Il Sole (englische Ausgabe) über Startseite und Suche."
     },
     "wissenschaft": {
       "titel": "Wissenschaft",
       "items": [
         {
-          "titel": "Bis zu 36 funkende Zivilisationen in der Milchstraße",
-          "satz": "Die nächste wäre laut Modell der Universität Nottingham rund 17.000 Lichtjahre entfernt.",
-          "text": "Forscher der Universität Nottingham schätzen mit Kepler-Daten, wie viele Zivilisationen in der Milchstraße gleichzeitig Funksignale senden könnten. Im strengsten Szenario kommen sie auf rund 36 einschließlich der Menschheit, bei einer Spanne von 4 bis 211. Die nächste wäre etwa 17.000 Lichtjahre entfernt.",
-          "quelle": "scinexx",
-          "url": "https://www.scinexx.de/news/kosmos/in-der-milchstrasse-koennten-35-ausserirdische-zivilisationen-funksignale-senden/",
+          "titel": "KI-Theorie verblüfft die Mathematik",
+          "satz": "Fachleute sind uneins, ob OpenAIs „Arithmetic Tensor Geometry“ ein Durchbruch ist – prüfen kann sie kaum jemand.",
+          "text": "OpenAI hat am 11. Dezember die Theorie „Arithmetic Tensor Geometry“ veröffentlicht, die aus einem KI-Beweis zum Problem VP gegen VNP hervorging. Sie baut auf Ideen von Volker Strassen auf und ergänzt sie um Geometrie. Fachleute wie Steven Strogatz sehen einen möglichen Umbruch, andere halten eine rasche Prüfung für unrealistisch.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/arithmetic-tensor-geometry-ki-entwickelt-neue-mathematik/2360526",
           "datum": "2026-12-28"
+        },
+        {
+          "titel": "Dreikörperproblem noch schwerer als gedacht",
+          "satz": "Ein KI-gestützter Beweis vom MIT ordnet es der Komplexitätsklasse PSPACE zu.",
+          "text": "Ilan Doron-Arad und Elchanan Mossel vom MIT haben mithilfe von KI-Modellen einen 147-seitigen Beweis erstellt. Demnach gehört das Dreikörperproblem zu den schwierigsten Problemen der Klasse PSPACE. Schon Abstände zwischen den Körpern lassen sich nicht effizient berechnen; die Arbeit ist noch nicht begutachtet.",
+          "quelle": "Spektrum",
+          "url": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
+          "datum": "2026-12-27"
         },
         {
           "titel": "Wo Mikroben auf dem Mars überleben könnten",
@@ -167,21 +183,29 @@
           "quelle": "Spektrum",
           "url": "https://spektrum.de/news/astrobiologie-was-braucht-ein-organismus-um-am-mars-zu-ueberleben/2360752",
           "datum": "2026-12-31"
-        },
-        {
-          "titel": "Elf Hirnregionen steuern unseren Orientierungssinn",
-          "satz": "Probanden fuhren im Hirnscanner virtuell durch eine Stadt, acht der Regionen waren bisher unbekannt.",
-          "text": "Forschende um Jack Gallant von der UC Berkeley ließen sechs Personen im MRT mit Lenkrad und Pedalen durch eine virtuelle Stadt steuern. Beteiligt waren Areale im präfrontalen Kortex, im Scheitellappen und im visuellen Kortex, der präfrontale Kortex überraschend stark. Die Ergebnisse in Nature Neuroscience könnten bei der Früherkennung von Alzheimer helfen.",
-          "quelle": "Spektrum",
-          "url": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
-          "datum": "2026-12-30"
         }
       ],
-      "hinweis": "Gesperrte Hauptquellen (NZZ, heise, SZ, Spiegel) im Morgen-Test nicht lesbar (Freigabe verlangt). Startseiten der Ersatzquellen verlangten Freigabe; per Suche keine neue Meldung im 72-Stunden-Fenster. Neu: scinexx (28.12., etwas älter als 72 h); zwei Spektrum-Meldungen aus dem Vorlauf übernommen."
+      "hinweis": "NZZ, heise, SZ, Spiegel im Abendlauf nicht getestet. Startseiten von science.ORF, Spektrum und scinexx verlangten Freigabe; per Suche nur Spektrum-Meldungen, zwei etwas älter als 72 Stunden. Mars-Meldung aus dem Vorlauf übernommen."
     },
     "technik": {
       "titel": "Technik",
       "items": [
+        {
+          "titel": "AMD bringt 22-Kern-APU zur CES",
+          "satz": "Die „Medusa Point“-APU mit 44 Threads soll als Ryzen AI 500 vermarktet werden.",
+          "text": "Ein Teaser des Herstellers Mechrevo deutet an, dass AMDs Flaggschiff-APU Medusa Point mit 22 Kernen und 44 Threads zur CES kommt. Ein Geekbench-Eintrag zeigt zwei Cluster, vermutlich 16 Zen-6- und 6 Zen-6c-Kerne. Die CES läuft vom 6. bis 9. Januar 2027.",
+          "quelle": "ComputerBase",
+          "url": "https://www.computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042/",
+          "datum": "2026-12-30"
+        },
+        {
+          "titel": "iOS 27.4 deutet einfachere Kamerataste an",
+          "satz": "Der Code prüft neu, ob die Camera Control berührungsempfindlich ist – womöglich nicht bei allen iPhones.",
+          "text": "In der Beta von iOS 27.4 fand der Leaker pdfu Hinweise auf eine vereinfachte Camera Control. iOS prüft jetzt, ob die Taste Berührungen erkennt, bevor Apps eigene Steuerungen anbieten. Das könnte auf iPhone 18 oder 18e ohne Touch-Funktion hindeuten; iOS 27.4 wird Ende Januar oder Anfang Februar erwartet.",
+          "quelle": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+          "datum": "2026-12-30"
+        },
         {
           "titel": "iPhone-Exploit im Umlauf: iOS 27.3 installieren",
           "satz": "Laut iVerify könnten bis zu 350 Millionen iPhones noch ohne schützende Version laufen.",
@@ -189,109 +213,133 @@
           "quelle": "MacRumors",
           "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
           "datum": "2026-12-31"
-        },
-        {
-          "titel": "NAND-Flash soll 2027 wieder billiger werden",
-          "satz": "TrendForce erwartet im ersten Quartal 3 bis 8 Prozent niedrigere Preise wegen hoher Lagerbestände.",
-          "text": "Das Marktforschungsinstitut TrendForce erwartet für 2027 erstmals wieder ein Überangebot an NAND-Flash. Im ersten Quartal sollen die Preise um 3 bis 8 Prozent sinken, Gründe sind schwache Nachfrage und hohe Lagerbestände. Arbeitsspeicher wird dagegen teurer: DRAM um 3 bis 8, HBM um 10 bis 15 Prozent.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/wirtschaft/speicherpreise-2027-trendforce-bekraeftigt-prognose-fuer-guenstigeren-flash.101050/",
-          "datum": "2026-12-31"
-        },
-        {
-          "titel": "Zwei RTX 5090 im SLI brechen 3DMark-Rekord",
-          "satz": "Overclocker schalteten SLI auf Nvidias RTX-50-Karten frei und erreichten 61.960 Grafikpunkte.",
-          "text": "Overclocker haben nach eigenen Angaben Nvidias SLI auf der GeForce RTX 5090 aktiviert, obwohl die Karten kein NVLink haben; die Daten laufen über PCIe. Zwei Karten erreichten im Time Spy Extreme 61.960 Grafikpunkte, rund 70 Prozent mehr als eine einzelne. Wie die Freischaltung gelang und ob sie in Spielen hilft, ist offen.",
-          "quelle": "ComputerBase",
-          "url": "https://www.computerbase.de/news/grafikkarten/sli-comeback-zwei-geforce-rtx-5090-brechen-den-3dmark-grafikrekord.101051/",
-          "datum": "2026-12-31"
         }
       ],
-      "hinweis": "heise, CHIP und golem im Morgen-Test nicht lesbar (Freigabe verlangt). MacRumors-Startseite lesbar, zwei weitere Artikel verlangten Freigabe. Ersatz: ComputerBase; 9to5Mac, t3n, The Verge verlangten Freigabe."
+      "hinweis": "heise, CHIP, golem im Abendlauf nicht getestet. MacRumors-Artikel verlangten Freigabe. Ersatz: ComputerBase, 9to5Mac (beide knapp älter als 48 Stunden); MacRumors-Meldung aus dem Vorlauf übernommen."
     },
     "ki": {
       "titel": "Künstliche Intelligenz",
       "items": [
         {
-          "titel": "Code von Gemini-Modellen bei Google gestohlen",
-          "satz": "Laut Google gibt es keine Hinweise auf Zugriff auf Kunden- oder Trainingsdaten.",
-          "text": "Angreifer haben laut Google den Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon kopiert. Gegenüber der US-Börsenaufsicht SEC erklärt Google, es gebe keine Anzeichen für Manipulation oder Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Laut einem Insider hat auch Anthropic ähnliche Angriffe vereitelt.",
-          "quelle": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki/google-hackerangriff-auf-google-alarmiert-die-ki-branche/100280926.html",
+          "titel": "Anthropic wehrt KI-Hackerangriff ab",
+          "satz": "CEO Dario Amodei will Sicherheit im neuen Jahr zur obersten Priorität machen.",
+          "text": "Laut Dario Amodei wurde Anthropic in dieser Woche von KI-gestützten Hackern angegriffen, der Angriff scheiterte. Bei Google erbeuteten Angreifer dagegen Code von Gemini-Modellen. Anthropic hat Top-Entwickler in die Sicherheit versetzt und fordert von der ganzen Branche mehr Investitionen, auch auf Kosten des Tempos.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "USA drängen auf schnellen Krypto-Wechsel",
+          "satz": "Fünf Behörden nennen Verfahren wie DSA und alte Diffie-Hellman-Gruppen, die sofort ersetzt werden sollen.",
+          "text": "ODNI, ONCD, NSA, CISA und NIST listen in einer gemeinsamen Erklärung Verschlüsselungsverfahren auf, die vorrangig durch Post-Quanten-Kryptografie ersetzt werden sollen. Auslöser sind mathematische Erkenntnisse von Anthropic und OpenAI, deren Details geheim bleiben. Browser- und Betriebssystemhersteller müssen nachrüsten, VPN-Nutzer sollten beim Anbieter nachfragen.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/us-behoerden-warnen-erneut-vor-risiken-bei-gaengiger-internet-verschluesselung-und-draengen-auf-schnellen-wechsel/",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Grok heimlich mit Claude-Antworten trainiert",
+          "satz": "Laut New York Times nutzten Teams von Musks KI-Firma über ein Jahr lang Anthropic-Antworten.",
+          "text": "Laut New York Times verglichen Teams von Musks KI-Firma über ein Jahr lang Grok-Antworten mit denen von Claude und luden sie teils direkt hoch, obwohl Anthropics Bedingungen das verbieten. Nach einer Beschwerde beendete das Unternehmen die Projekte, das Grok-Team bleibt ausgesperrt. Ein offener Bruch blieb aus, auch wegen gemeinsamer Rechenzentrumsgeschäfte.",
+          "quelle": "The Decoder",
+          "url": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/",
           "datum": "2026-12-30"
         },
         {
-          "titel": "Anthropic entschuldigt sich für verdeckte Datensammlung",
-          "satz": "Ein Prüfmodul in Claude Desktop erfasste vom 15. bis 27. Dezember Geräte- und Systemdaten.",
-          "text": "Das Prüfmodul „Umber Finch“ lief vom 15. bis 27. Dezember 2026 in Claude Desktop und erfasste Geräte- und Systemdaten. Betroffen waren laut Anthropic weniger als zehn Prozent der Free-, Pro-, Max- und Ultra-Konten; Chats und Dokumente seien nicht gelesen worden. Die Daten werden gelöscht, ähnlicher Code in den Mobil-Apps wird per Update entfernt.",
+          "titel": "Südkorea regelt Anrufe von KI-Agenten",
+          "satz": "Behörden dürfen Gespräche mit KI-Agenten abbrechen, etwa wenn sich diese nicht als KI zu erkennen geben.",
+          "text": "Weil persönliche KI-Agenten massenhaft im Auftrag von Bürgern bei Behörden anrufen, hat Südkorea Notfall-Leitlinien erlassen. Die App Pickle zählte zuletzt rund 1,17 Millionen wöchentliche Nutzer, 50-mal so viele wie Ende Oktober. Ein Verbot ist nicht geplant, empfohlen werden Kennzeichnung und Filter.",
           "quelle": "The Decoder",
-          "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/",
-          "datum": "2026-12-29"
-        },
-        {
-          "titel": "NEJM AI prüft Studien künftig auch mit KI",
-          "satz": "Ab 2027 genügt ein externes Gutachten, ergänzt durch eine KI-gestützte Prüfung der Redaktion.",
-          "text": "Das Fachjournal NEJM AI senkt ab 2027 die Mindestzahl externer Gutachten von zwei auf eines. Ergänzend prüft die Redaktion Einreichungen mit lizenzierten KI-Systemen, deren Verträge Speichern und Training mit den Daten verbieten. Die KI zeigt Fehler auf, gibt aber keine Empfehlung; entscheiden weiterhin Menschen.",
-          "quelle": "The Decoder",
-          "url": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/",
+          "url": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/",
           "datum": "2026-12-30"
         }
       ],
-      "hinweis": "heise im Morgen-Test nicht lesbar. anthropic.com/news lesbar, keine neue Anthropic-Meldung seit 21.12. Ersatz: The Decoder, Handelsblatt; t3n-Treffer älter als 72 h; MIT TR, The Verge, OpenAI, DeepMind, Reuters verlangten Freigabe."
+      "hinweis": "heise im Abendlauf nicht getestet. anthropic.com/news lesbar, keine neue Anthropic-Meldung seit 21.12. Ersatz: The Decoder (mehr als 2 Meldungen, da andere Quellen Freigabe verlangten)."
     },
     "suedtirol": {
       "titel": "Südtirol",
       "items": [
         {
-          "titel": "Generation 60+ wünscht sich leise Silvesternacht",
-          "satz": "Vorsitzender Otto von Dellemann bittet aus Rücksicht auf Ältere, Kinder und Tiere um Verzicht auf Böller.",
-          "text": "Otto von Dellemann, Vorsitzender der Generation 60+, ruft dazu auf, in der Silvesternacht auf Böller und Knallkörper zu verzichten. Er verweist auf Angst und Stress bei älteren Menschen, Kindern sowie Haus- und Wildtieren. Rücksicht sei eine Frage des Anstands und keine Einschränkung der Freiheit.",
+          "titel": "Rund 30 Feuerwehreinsätze zum Jahreswechsel",
+          "satz": "Glatte Straßen verursachten viele Unfälle, darunter ein Busunfall in Natz-Schabs mit zehn Beteiligten.",
+          "text": "Laut Landesfeuerwehrverband rückten Südtirols Freiwillige Feuerwehren in der Silvesternacht und den ersten Stunden des Jahres rund 30 Mal aus. Viele Unfälle gingen auf glatte Fahrbahnen zurück, ein Busunfall in Natz-Schabs endete glimpflich. Dazu kamen Kleinbrände in Astfeld und Meran.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/vorsitzender-der-generation-60-fordert-leise-silvesternacht",
-          "datum": "2026-12-31"
+          "url": "https://www.suedtirolnews.it/chronik/rund-30-einsaetze-fuer-suedtirols-freiwillige-feuerwehren-zum-jahreswechsel",
+          "datum": "2027-01-01"
         },
         {
-          "titel": "2026 war Südtirols wärmstes Jahr seit Messbeginn",
-          "satz": "Laut Landeswetterdienst lag das Jahr rund 1,5 Grad über dem Mittel; Bozen zählte 33 Tropennächte.",
-          "text": "Laut Landeswetterdienst war 2026 in Südtirol das wärmste Jahr seit Messbeginn 1850, rund 1,5 Grad über dem langjährigen Mittel. Der Höchstwert lag bei 38,9 Grad in Bozen und Auer, Bozen verzeichnete mit 33 Tropennächten einen Rekord. Zugleich fiel rund zehn Prozent weniger Niederschlag als im Durchschnitt.",
+          "titel": "Neujahrsbaby 2027 kommt aus dem Vinschgau",
+          "satz": "Der Bub kam um 1.36 Uhr im Krankenhaus Schlanders als erstes Kind seiner Eltern zur Welt.",
+          "text": "Südtirols erstes Baby des Jahres 2027 ist ein Bub, geboren um 1.36 Uhr im Krankenhaus Schlanders. Für die Eltern aus dem Vinschgau ist es das erste Kind. Kurz zuvor kam in Meran das letzte Südtiroler Baby des Jahres 2026 zur Welt.",
           "quelle": "Südtirol News",
-          "url": "https://www.suedtirolnews.it/chronik/suedtirol-2026-war-das-waermste-jahr-seit-messbeginn",
-          "datum": "2026-12-30"
+          "url": "https://www.suedtirolnews.it/chronik/vinschger-eltern-freuen-sich-ueber-suedtirols-neujahrsbaby-2027",
+          "datum": "2027-01-01"
+        },
+        {
+          "titel": "Bruneck: Polizei stellt Feuerwerk sicher",
+          "satz": "Die Ortspolizei verhängte Strafen wegen unerlaubter Knallkörper, bei Minderjährigen wurden die Eltern informiert.",
+          "text": "Die Ortspolizei Bruneck nahm Festbesuchern in der Silvesternacht zahlreiche Feuerwerkskörper ab. Wegen unerlaubter Böller, teils nahe an Unbeteiligten, gab es Verwaltungsstrafen. Das Zentrum blieb weitgehend ruhig, einige stark betrunkene Jugendliche mussten versorgt werden.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/chronik/silvester-in-bruneck-ortspolizei-stellt-feuerwerkskoerper-sicher-und-verhaengt-strafen",
+          "datum": "2027-01-01"
+        },
+        {
+          "titel": "Neues Jahr startet kalt und sonnig",
+          "satz": "In den Tälern gab es bis zu minus sieben Grad, am Ortler sind Sturmböen bis 170 km/h möglich.",
+          "text": "Das Jahr beginnt in Südtirol mit Tiefstwerten von minus 3 bis minus 7 Grad in den Tälern und Höchstwerten bis plus 5 Grad. Am Abend sind örtlich Schneeschauer bis in tiefe Lagen möglich. Im Ahrntal fielen zuletzt 17 Zentimeter Neuschnee.",
+          "quelle": "Südtirol News",
+          "url": "https://www.suedtirolnews.it/chronik/neues-jahr-beginnt-kalt-und-mit-viel-sonne",
+          "datum": "2027-01-01"
         }
       ],
-      "hinweis": "Rai Südtirol und stol.it im Morgen-Test nicht lesbar. salto.bz, UnserTirol24 und ANSA verlangten Freigabe bzw. lieferten per Suche nichts Aktuelles; Alto Adige teils Freigabe verlangt. Ersatz: Südtirol News; eine Meldung ca. 42 Stunden alt."
+      "hinweis": "Rai Südtirol, stol.it im Abendlauf nicht getestet. salto.bz verlangte Freigabe bzw. lieferte per Suche nichts. Ersatz: Südtirol News (alle Meldungen, da andere Quellen nicht erreichbar)."
     },
     "sport": {
       "titel": "Sport",
       "items": [
         {
-          "titel": "Feller vor Comeback in Kranjska Gora",
-          "satz": "Der Slalomspezialist will am Sonntag erstmals seit dem Olympia-Slalom im Februar wieder starten.",
-          "text": "Manuel Feller will beim Weltcup-Slalom am Sonntag in Kranjska Gora sein Comeback geben; die endgültige Entscheidung fällt nach dem Training am Samstag. Sein letztes Rennen war der Olympia-Slalom am 16. Februar. Danach musste der Österreicher zweimal operiert werden, an der Bandscheibe und an der Leiste.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166829/",
-          "datum": "2026-12-31"
+          "titel": "Dreesen: Bayern hat 2027 alle Chancen",
+          "satz": "Der Vorstandschef mahnt im Neujahrsgruß zugleich wirtschaftliche Vernunft auf dem Transfermarkt an.",
+          "text": "Bayern-Vorstandschef Jan-Christian Dreesen sieht den Klub für 2027 gut aufgestellt, alle Ziele seien noch erreichbar. Er verweist auf das Double und das Champions-League-Halbfinale und fordert Unabhängigkeit auf dem Transfermarkt. Weiter geht es am 9. Januar in Mönchengladbach.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2027/01/noch-alle-moeglichkeiten-dreesen-fuer-2027-zuversichtlich",
+          "datum": "2027-01-01"
         },
         {
-          "titel": "Supertalent JJ Gabriel wechselt zu Real Madrid",
-          "satz": "Der 16-jährige Engländer verlässt Manchester United; im Herbst galt auch der FC Bayern als interessiert.",
-          "text": "Der 16-jährige Engländer JJ Gabriel verlässt Manchester United und wechselt in die Jugendakademie von Real Madrid. Im Herbst hatte es Berichte über ein Interesse des FC Bayern gegeben. Sportdirektor Christoph Freund hatte sich damals zurückhaltend geäußert.",
-          "quelle": "ORF Sport",
-          "url": "https://sport.orf.at/stories/3166838/",
-          "datum": "2026-12-31"
+          "titel": "Hoeneß sucht neues Bayern-Aushängeschild",
+          "satz": "Zum 75. Geburtstag lehnt er ein eigenes Denkmal vor der Allianz Arena ab.",
+          "text": "Uli Hoeneß sucht für die Bayern-Gremien weiter Köpfe, die sportliche und wirtschaftliche Kompetenz verbinden, idealerweise Ex-Spieler. Marko Pesic soll im Präsidium frischen Wind bringen. Ein Denkmal für sich lehnt Hoeneß ab; nach Grippe und Covid habe er über zehn Kilo abgenommen.",
+          "quelle": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2027/01/hoeness-ein-denkmal-brauche-ich-nicht",
+          "datum": "2027-01-01"
         }
       ],
-      "hinweis": "Sport1: Startseite verlangte Freigabe, per Suche keine Meldung im 24-Stunden-Fenster. Ersatz: ORF Sport; Sportschau, kicker und tennisnet ohne aktuelle Treffer; keine Tennis-Meldung."
+      "hinweis": "Sport1 lesbar (über Suche). ORF Sport, Sportschau, tennisnet: keine Ski- oder Tennis-Meldung im 24-Stunden-Fenster; daher nur 2 Meldungen."
     },
     "steuern": {
       "titel": "Steuern",
       "items": [
         {
-          "titel": "Verrechnungsverbot greift schon ab 30.000 Euro",
-          "satz": "Seit 1. Januar 2027 sinkt die Schwelle für fällige Steuerrollen (ruoli scaduti) von 50.000 auf 30.000 Euro.",
-          "text": "Seit 1. Januar 2027 ist die Verrechnung (compensazione) schon bei fälligen, unbezahlten Steuerrollen (ruoli scaduti) über 30.000 Euro statt bisher 50.000 Euro gesperrt. Grundlage ist Art. 37 comma 49-quinquies DL 223/2006. Das Verbot soll ab Juli 2027 entfallen, sobald die erste Rate einer Ratenzahlung (dilazione) bezahlt ist.",
+          "titel": "Korrekturdekret zur Steuerreform im Amtsblatt",
+          "satz": "Das D.Lgs. 28.12.2026 n. 243 ändert zahlreiche Durchführungsdekrete der delega fiscale.",
+          "text": "Das D.Lgs. 28 dicembre 2026, n. 243 wurde am 30. Dezember in der Gazzetta Ufficiale veröffentlicht. Es korrigiert und koordiniert Dekrete der Steuerreform, etwa zu Sanktionen (D.Lgs. 173/2024), Steuergerichtsbarkeit (175/2024), Beitreibung (33/2025) und IVA (10/2026). Commercialisti sollten die geänderten Testi unici prüfen.",
           "quelle": "Eutekne",
-          "url": "https://www.eutekne.info/Sezioni/Art_1138553_il_divieto_di_compensazione_con_ruoli_scaduti_scende_a_30_000.aspx",
+          "url": "https://www.eutekne.info/Sezioni/Art_1139049_in_g_u_il_dlgs_con_interventi_di_coordinamento_e_correttivi_di.aspx",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Testo unico IVA gilt ab 1. Januar 2027",
+          "satz": "Der Text (D.Lgs. 10/2026) wurde um neue Zollverweise beim Ausfuhrnachweis ergänzt.",
+          "text": "Seit 1. Januar 2027 gilt das Testo unico IVA (D.Lgs. 10/2026) anstelle der bisherigen Regeln aus DPR 633/1972 und DL 331/1993. Aktualisiert wurden die Verweise auf das Zollrecht, vor allem beim Nachweis der Warenausfuhr. Betroffen sind insbesondere exportierende Unternehmen.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1130926_testo_unico_iva_aggiornato_con_i_nuovi_riferimenti_doganali.aspx",
+          "datum": "2026-12-31"
+        },
+        {
+          "titel": "Iper-ammortamenti: fast 12 Milliarden gebucht",
+          "satz": "Laut MIMIT meldeten 28.241 Unternehmen Investitionen, die Maßnahme läuft bis 30. Juni 2029.",
+          "text": "Laut MIMIT liegen 43.115 gültige Mitteilungen zu den iper-ammortamenti 2026 über 11,95 Milliarden Euro vor, 81 % davon durch Anzahlung bestätigt. Die Förderung wurde bis 30. Juni 2029 verlängert. 65 % der Investitionen entfallen auf den Norden, vorn liegt die Lombardei.",
+          "quelle": "Eutekne",
+          "url": "https://www.eutekne.info/Sezioni/Art_1139008_iper_ammortamenti_2026_investimenti_prenotati_per_quasi_12_miliardi.aspx",
           "datum": "2026-12-31"
         },
         {
@@ -301,17 +349,9 @@
           "quelle": "Gazzetta Ufficiale",
           "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/30/302/so/48/sg/pdf",
           "datum": "2026-12-30"
-        },
-        {
-          "titel": "IVA im E-Commerce: neue OSS-Regeln ab 2027",
-          "satz": "Das D.Lgs. 227/2026 setzt den ersten ViDA-Schritt der Richtlinie (EU) 2025/516 um.",
-          "text": "Für die 10.000-€-Schwelle zählen nur noch Lieferungen, die aus dem Sitzstaat des Verkäufers versandt werden. Wer dem OSS beitritt, optiert für die Besteuerung im Bestimmungsland und kann die Schwelle nicht mehr nutzen. Betroffen sind Online-Händler, Plattformen und Freiberufler mit Privatkunden im EU-Ausland, für Umsätze ab 1.1.2027.",
-          "quelle": "FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/approfondimenti/17584-iva-e-commerce-2027-dal-1-gennaio-cambiano-le-regole-oss-e-la-soglia-di-10000-euro.html",
-          "datum": "2026-12-30"
         }
       ],
-      "hinweis": "Agenzia delle Entrate, FiscoOggi, MEF, Gazzetta Ufficiale und IPSOA verlangten Freigabe bzw. lieferten Fehler; Il Sole (Morgen-Test) nicht lesbar. ItaliaOggi-Artikel verlangten Freigabe; Eutekne nur Vorspann lesbar. Zwei ab 1.1.2027 wirksame Meldungen (Gazzetta Ufficiale, FiscoeTasse) aus dem Vorlauf übernommen."
+      "hinweis": "Il Sole (Norme e tributi) im Abendlauf nicht getestet. Agenzia delle Entrate und FiscoOggi verlangten Freigabe bzw. lieferten Fehler. Ersatz: Eutekne (frei lesbarer Text bzw. Vorspann); Gazzetta-Ufficiale-Meldung aus dem Vorlauf übernommen."
     }
   }
 }
