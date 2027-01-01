@@ -2363,5 +2363,50 @@
   "datum": "2026-12-31",
   "typ": "bau",
   "wert": "Flatiron Building"
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "artikel",
+  "wert": "https://www.scinexx.de/news/technik/kunststoff-laesst-sich-bei-raumtemperatur-direkt-mit-co%e2%82%82-aus-der-luft-herstellen/"
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "ort",
+  "wert": "Dubrovnik"
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "fakt",
+  "wert": "Bevölkerung: Österreich zählte am 1. Oktober 2026 vorläufig 9.228.795 Einwohner, 12.839 mehr als zu Jahresbeginn."
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "fakt",
+  "wert": "Wirtschaft: Die Inflation in Bozen lag im November 2026 bei 4,8 Prozent (FOI ohne Tabak)."
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "fakt",
+  "wert": "Klima: Im November 2026 lag die Erde an zwölf Tagen in Folge mindestens 2 °C über vorindustriell."
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "wiki",
+  "wert": "Ellis Island"
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "bild",
+  "wert": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/1280px-SnowyOwlAmericanBlackDuck.jpg"
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "bildkat",
+  "wert": "Tiere"
+ },
+ {
+  "datum": "2027-01-01",
+  "typ": "bau",
+  "wert": "Burj Khalifa"
  }
 ]
