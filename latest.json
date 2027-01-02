@@ -1,121 +1,85 @@
 {
- "issue": 88,
- "date": "Freitag, 1. Januar 2027",
- "updated": "2027-01-01T05:51:09Z",
+ "issue": 89,
+ "date": "Samstag, 2. Januar 2027",
+ "updated": "2027-01-02T05:51:00Z",
  "items": [
   {
    "block": "Notizie fiscali",
-   "kicker": "LEGGE DI BILANCIO · REDDITO D'IMPRESA",
-   "title": "Manovra 2027 in Gazzetta: auto green degli agenti deducibili al 90%",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138630_deducibilita_al_90_per_le_auto_elettriche_e_ibride_di_agenti_e.aspx"
+   "kicker": "PROFESSIONE · VISTO DI CONFORMITÀ",
+   "title": "Visto di conformità: rinnovo della polizza da comunicare entro 30 giorni",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/visto-di-conformita-rinnovo-della-polizza-assicurativa-con-la-procedura-online-vi.dico.web"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "BÖRSE · ITALIEN",
-   "title": "Mailänder Börse schließt 2026 mit fast 15 Prozent Plus",
-   "url": "https://en.ilsole24ore.com/art/milan-stock-exchange-nears-15-per-cent-amsterdam-20-per-cent-in-2026-AJajG20C"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "ANTHROPIC · SICHERHEIT",
-   "title": "Anthropic wehrte Hackerangriffe ab und macht Sicherheit zur Priorität 2027",
-   "url": "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai"
+   "kicker": "HANDEL · USA/INTERNATIONAL",
+   "title": "Trump verhängt Zölle auf Kupfer – Preise schießen nach oben",
+   "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "RISCOSSIONE · COMPENSAZIONI",
-   "title": "Compensazioni bloccate già oltre 30.000 euro di ruoli scaduti",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138553_il_divieto_di_compensazione_con_ruoli_scaduti_scende_a_30_000.aspx"
+   "kicker": "AGEVOLAZIONI · ISEE",
+   "title": "Nuovo modello DSU per l'ISEE, adeguato al testo unico dei redditi",
+   "url": "https://www.eutekne.info/Sezioni/Art_1139045_rinnovato_il_modello_della_dsu_ai_fini_isee.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "ACCERTAMENTO · CASSETTO FISCALE",
-   "title": "Schemi d'atto e avvisi di accertamento consultabili nel Cassetto fiscale",
-   "url": "https://www.eutekne.info/Sezioni/Art_1139031_nel_cassetto_fiscale_schemi_d_atto_intimazioni_di_pagamento_e.aspx"
+   "kicker": "LAVORO · CAREGIVER",
+   "title": "Caregiver familiari: in vigore la legge 239/2026",
+   "url": "https://www.eutekne.info/Sezioni/Art_1087319_per_i_caregiver_di_minori_con_disabilita_congedo_parentale_fino.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "OPERAZIONI STRAORDINARIE · CONFERIMENTI",
-   "title": "Conferimento d'azienda: crediti dell'impresa minore tassati dalla conferitaria",
-   "url": "https://www.eutekne.info/Sezioni/Art_1139048_credito_commerciale_dell_impresa_minore_tassato_dalla_societa.aspx"
+   "kicker": "PREVIDENZA · PENSIONI",
+   "title": "Pensioni: nessun conguaglio 2026, minimo provvisorio a 631,43 euro",
+   "url": "https://www.eutekne.info/Sezioni/Art_1139027_nessun_conguaglio_di_perequazione_delle_pensioni_per_l_anno_2026.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "IVA · TESTO UNICO",
-   "title": "Testo unico IVA: nuovi riferimenti doganali e prova dell'esportazione",
-   "url": "https://www.eutekne.info/Sezioni/Art_1130926_testo_unico_iva_aggiornato_con_i_nuovi_riferimenti_doganali.aspx"
+   "kicker": "AGEVOLAZIONI · INTERNAZIONALIZZAZIONE",
+   "title": "Marchi collettivi e di certificazione: domande dal 13 gennaio",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/promozione-marchi-collettivi-e-di-certificazione-domande-dal-13-gennaio-2027/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "AGEVOLAZIONI · IPER-AMMORTAMENTO",
-   "title": "Iper-ammortamento 2026: prenotati investimenti per quasi 12 miliardi",
-   "url": "https://www.eutekne.info/Sezioni/Art_1139008_iper_ammortamenti_2026_investimenti_prenotati_per_quasi_12_miliardi.aspx"
+   "kicker": "DIRITTO · REGISTRO IMPRESE",
+   "title": "Imprese culturali e creative: nuovi codici ATECO dal 12 gennaio",
+   "url": "https://www.mysolution.it/fisco/informazioni/news/2026/12/31/imprese-culturali-e-creative-dal-12-gennaio-2027-nuovi-codici-ateco-per-liscrizione-al-registro-delle-imprese/"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "DIRITTO · RESPONSABILITÀ DEGLI ENTI",
-   "title": "Riforma 231: conterà la prova di come il modello ha funzionato",
-   "url": "https://www.eutekne.info/Sezioni/Art_1138660_nella_riforma_231_decisiva_la_prova_di_come_il_modello_ha_funzionato.aspx"
+   "kicker": "FAMIGLIA · ASSEGNO UNICO",
+   "title": "Assegno unico 2027: online il calendario dei pagamenti",
+   "url": "https://www.eutekne.info/Sezioni/Art_1139009_on_line_il_calendario_dei_pagamenti_dell_assegno_unico_per_il.aspx"
   },
   {
    "block": "Notizie fiscali",
-   "kicker": "REDDITI · PROFESSIONISTI SANITARI",
-   "title": "Compensi dei medici: tre interpelli chiariscono la qualificazione fiscale",
-   "url": "https://www.eutekne.info/Sezioni/Art_1139012_chiarita_la_qualificazione_degli_emolumenti_per_alcune_categorie.aspx"
+   "kicker": "PREVIDENZA · CESSIONE DEL QUINTO",
+   "title": "Cessione del quinto della pensione: nuovi oneri INPS per il 2027",
+   "url": "https://www.eutekne.info/Sezioni/Art_1139006_rideterminati_per_il_2027_gli_oneri_per_le_cessioni_fino_a_un.aspx"
+  },
+  {
+   "block": "Wirtschaftsnews",
+   "kicker": "UNTERNEHMEN · ITALIEN",
+   "title": "Gpi: Familienholding und Carlyle wollen Börsenrückzug",
+   "url": "https://en.ilsole24ore.com/art/gpi-a-shareholder-in-fm-carlyle-launches-a-full-takeover-bid-at-1505-leading-to-delisting-AJxsKf1C"
   },
   {
    "block": "Wirtschaftsnews",
    "kicker": "INDUSTRIE · ITALIEN",
-   "title": "Batteriefabrik in Brindisi: 385 Millionen Euro Förderung in Aussicht",
-   "url": "https://en.ilsole24ore.com/art/eni-storage-systems-to-invest-385-million-in-the-gigafactory-AJATey0C"
+   "title": "Technoprobe steigt mit 10 Prozent bei Taiwans Cmat ein",
+   "url": "https://en.ilsole24ore.com/art/technoprobe-agrees-to-acquire-10-per-cent-of-taiwanese-firm-certain-micro-application-technology-AJcBpg1C"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "ENERGIE · ITALIEN",
-   "title": "Strom für schutzbedürftige Haushalte im ersten Quartal 7,6 Prozent billiger",
-   "url": "https://en.ilsole24ore.com/art/76-per-cent-of-vulnerable-households-will-be-unable-to-pay-their-electricity-bills-in-the-second-quarter-of-2027-AJd11r0C"
+   "kicker": "REGIONALPOLITIK · ITALIEN",
+   "title": "Sardinien: fast 2.800 Anträge auf Zuzugsprämie",
+   "url": "https://en.ilsole24ore.com/art/im-moving-to-sardinia-nearly-3000-enquiries-about-the-new-residents-bonus-AJJAYo1C"
   },
   {
    "block": "Wirtschaftsnews",
-   "kicker": "STEUERPOLITIK · DEUTSCHLAND",
-   "title": "Wirtschaftsweiser Truger hält Steuererhöhungen für kaum vermeidbar",
-   "url": "https://www.wiwo.de/politik/deutschland/deutschlands-finanzlage-wirtschaftsweiser-haelt-hoehere-steuern-fuer-kaum-vermeidbar/100280969.html"
-  },
-  {
-   "block": "Wirtschaftsnews",
-   "kicker": "UNTERNEHMEN · EU",
-   "title": "Gucci-Mutter Kering schickte 2025 rund 157.000 Luxusartikel ins Recycling",
-   "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/gucci-mutter-kering-entsorgt-2025-mehr-als-150.000-luxusartikel/100281263.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · RECHENZENTREN",
-   "title": "Italien verzichtet wohl auf Bewerbung um EU-KI-Rechenzentrum",
-   "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-italien-zieht-wohl-bewerbung-um-grosses-ki-rechenzentrum-zurueck/100280907.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · CHIPS",
-   "title": "SK Hynix bestellt Chipanlagen für 6,5 Milliarden Euro bei ASML",
-   "url": "https://www.handelsblatt.com/technik/ki/halbleiter-sk-hynix-bestellt-fuer-65-milliarden-euro-chipanlagen-bei-asml/100281110.html"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · KOSTEN",
-   "title": "2027: KI-Nutzung wird billiger, der Aufbau teurer",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-  },
-  {
-   "block": "KI-News",
-   "kicker": "MARKT · ARBEIT",
-   "title": "Metas KI-Chef Wang: Private Aussagen widersprechen Zuckerbergs Botschaft",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
-  },
-  {
-   "block": "Box",
-   "kicker": "CLAUDE-TIPP FÜR FORTGESCHRITTENE",
-   "title": "Belegte Antworten aus Circolari und Verträgen: die Citations-Funktion der API",
-   "url": "https://platform.claude.com/docs/en/build-with-claude/citations"
+   "kicker": "FINANZMÄRKTE · INTERNATIONAL",
+   "title": "Bitcoin zum Jahresende wieder über 50.000 Dollar",
+   "url": "https://www.wiwo.de/finanzen/geldanlage/jahresend-rally-bitcoin-ueber-50000-dollar-hoffnung-auf-quantenschutz/100281234.html"
   }
  ]
 }
